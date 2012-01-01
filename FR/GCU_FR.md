@@ -1,0 +1,325 @@
+# CONTRAT UNIFORME D'UTILISATION DES WAGONS
+
+Edition du 1 janvier 2012
+
+---
+
+## PREAMBULE
+
+L'utilisation des wagons par les entreprises ferroviaires (EF)[*] comme moyen de transport exige la mise en place de dispositions contractuelles définissant les droits et obligations de chacune des parties.
+
+Afin d'accroître l'efficacité et la compétitivité du fret ferroviaire, les détenteurs de wagons et EF dont les listes sont reprises en Annexe 1 conviennent d'appliquer les dispositions du présent
+
+CONTRAT UNIFORME D'UTILISATION DES WAGONS (CUU).
+
+dans le présent texte, le signe [*] renvoie à l'Annexe 2 "Définitions".
+
+---
+
+## CHAPITRE I : OBJET, CHAMP D'APPLICATION, DENONCIATION, ACTUALISATION DU CONTRAT, EXCLUSION DU CONTRAT
+
+### Article 1 : Objet
+
+1.1 Le présent contrat, les annexes comprises, règle les conditions de remise des wagons pour utilisation en tant que moyen de transport par les EF en trafic national et international dans le champ d'application de la COTIF en vigueur.
+
+Les conditions commerciales d'utilisation de wagons n'entrent pas dans les dispositions du présent contrat.
+
+1.2 Les dispositions du présent contrat s'appliquent aux détenteurs de wagons et EF en tant qu'utilisateurs de wagons.
+
+1.3 L'utilisation englobe le parcours à charge et le parcours à vide, ainsi que les cas dans lesquels le wagon se trouve sous la garde d'une EF adhérente.
+
+1.4 L'utilisation et la garde commencent avec l'acceptation du wagon par l'EF et se terminent avec la remise du wagon au détenteur ou à un autre ayant droit, par exemple à une autre EF adhérente, au destinataire contractuel de la marchandise transportée ou à un embranché habilité à la réception du wagon.
+
+### Article 2 : Champ d'application
+
+2.1 Le présent contrat prime en trafic ferroviaire international sur les Règles uniformes CUV (Appendice D à la COTIF 1999) et en trafic ferroviaire national sur les prescriptions nationales le cas échéant applicables, pour autant que cela est recevable.
+
+2.2 L'admission sera effective à partir du 1er jour du trimestre suivant, pour autant que la demande d'admission ait été reçue par le Bureau CUU au moins un mois au préalable.
+
+2.3 Les dispositions du présent contrat multilatéral s'appliquent entre les adhérents pour autant qu'ils n'aient pas souscrit d'autres dispositions entre eux.
+
+2.4 La liste des adhérents est établie et mise à jour par le Bureau CUU tous les trois mois au 1er janvier, 1er avril, 1er juillet et 1er octobre d'une année.
+
+### Article 3 : Dénonciation
+
+3.1. Chaque adhérent peut dénoncer le présent contrat pour la fin de chaque année civile moyennant un préavis d'au moins six mois par une déclaration écrite adressée au bureau CUU. Une dénonciation ainsi que la date à laquelle elle prend effet sont publiées par le Bureau CUU en même temps que la liste selon l'article 2.4 publiée trimestriellement par le Bureau CUU.
+
+3.2. En outre, tout contractant ayant voté contre une proposition de modification peut dénoncer le contrat dès la mise en vigueur de cette modification, par une déclaration écrite adressée au Bureau CUU dans un délai de six semaines après l'adoption de la modification par la majorité des contractants.
+
+### Article 4 : Actualisation du contrat
+
+Pour l'actualisation du contrat, les parties au CUU se dotent du Règlement intérieur (Annexe 8). Le Bureau CUU reçoit une mission de rédaction et de coordination de l'actualisation du CUU.
+
+### Article 5 : Exclusion du contrat
+
+Un contractant qui, au bout de 6 mois et après s'être vu adresser un rappel de payement, serait, deux mois après ledit rappel, redevable d'un montant supérieur à 100 EUR, dû aux termes de la Section I, art.12 de l'annexe 8, verra son exclusion du contrat publiée dans la liste trimestrielle prévue à l'art. 2.4. Il sera alors considéré comme un tiers au sens des articles 16 et 17.
+
+### Article 6 : réservé
+
+---
+
+## CHAPITRE II : OBLIGATIONS ET DROITS DU DETENTEUR
+
+### Article 7 : Admission technique et maintenance des wagons
+
+7.1 Le détenteur veille à ce que ses wagons soient admis techniquement[*] conformément à la réglementation européenne en vigueur et le restent durant toute leur utilisation.
+
+7.2 Le détenteur doit apporter la preuve aux EF utilisatrices qui le demandent que la maintenance de ses wagons est conforme à la réglementation en vigueur. Pour les besoins du présent contrat et vis-à-vis des autres contractants, le détenteur est considéré comme étant l'entité chargée de l'entretien du wagon, et comme en exerçant les responsabilités.
+
+7.3 Le détenteur doit permettre aux EF d'effectuer toutes opérations de contrôle nécessaires sur ses wagons, notamment celles prévues par l'Annexe 9.
+
+### Article 8 : Inscriptions figurant sur le wagon. Identification du wagon
+
+Sans préjudice des règlements en vigueur, les wagons portent les inscriptions suivantes :
+
+- l'indication du détenteur
+- inscriptions et signes sur les wagons selon Annexe 11
+- le cas échéant la gare ou la zone d'attache[*].
+
+### Article 9 : Droit de disposition du détenteur
+
+9.1 Le détenteur a la maîtrise de ses wagons. Dans le cadre du présent contrat, le détenteur peut agir par des tiers qu'il autorise. En cas de doute, les instructions du détenteur priment toute instruction venant de tiers affirmant être autorisés par le détenteur.
+
+9.2 Sauf impératifs de sécurité, le détenteur est seul autorisé à donner des instructions aux EF pour l'utilisation de ses wagons.
+
+9.3 Le détenteur donne en temps utile aux EF les instructions nécessaires au transport des wagons vides.
+
+9.4 La requête d'un détenteur interdisant la remise de ses wagons à certaines EF adhérentes ou tierces est à satisfaire.
+
+---
+
+## CHAPITRE III : OBLIGATIONS ET DROITS DES EF
+
+### Article 10 : Acceptation des wagons
+
+Sous réserve du respect par le détenteur des obligations mises à sa charge dans le chapitre II, les EF adhérentes acceptent les wagons dans le cadre de leur offre commerciale[*].
+
+### Article 11 : Refus des wagons
+
+Une EF peut refuser des wagons lorsque
+
+- leur acceptation est interdite par les Autorités Publiques ;
+- il est temporairement impossible de les recevoir pour une raison d'exploitation propre à l'EF concernée ;
+- des circonstances exceptionnelles, indépendantes de l'EF (en particulier en cas de force majeure), s'opposent temporairement à leur acceptation ;
+- l'état du wagon n'est pas conforme aux prescriptions techniques et d'entretien ainsi qu'aux directives de chargement en vigueur.
+- d'autres raisons substantielles peuvent compromettre la sécurité liée à l'exploitation des wagons ; ces raisons doivent être notifiées au détenteur.
+
+Une EF ne peut pas refuser ses propres wagons lorsqu'ils sont vides et aptes à circuler.
+
+### Article 12 : Traitement des wagons
+
+Chaque EF traite les wagons avec soin et en bon père de famille et effectue les opérations de contrôle prescrites selon l'Annexe 9. Elle réalise de la même manière, notamment tout contrôle relatif à la sécurité sur tous les wagons, quel qu'en soient les détenteurs. Les frais liés à ces contrôles courants ne sont pas facturés en tant que tels au détenteur.
+
+### Article 13 : Délai de transport des wagons et responsabilité
+
+13.1 Les délais de transport des wagons chargés dépendent du délai de livraison de la marchandise transportée. Les délais de transport des wagons vides font l'objet d'un accord. En l'absence d'un tel accord, ce sont les délais de l'article 16 de la CIM pour les wagons complets qui s'appliquent.
+
+13.2 L'EF utilisatrice est déchargée de sa responsabilité en cas du dépassement du délai de transport lorsque ce dépassement a pour cause :
+
+- une faute du détenteur
+- un ordre de celui-ci ne résultant pas d'une faute de l'EF utilisatrice
+- un vice propre du wagon ou du chargement
+- de circonstances que l'EF utilisatrice ne pouvait pas éviter et aux conséquences desquelles elle ne pouvait pas obvier
+- un refus justifié du wagon ou de l'envoi, relevant de l'art. 11.
+
+13.3 En cas de dépassement de ces délais, imputable à une EF, le détenteur peut réclamer une indemnité pour privation de jouissance du wagon. Sauf convention contraire, le montant de l'indemnité pour privation de jouissance découle de l'Annexe 6. Cette indemnité cumulée avec l'indemnité en cas d'avarie selon l'article 23.2 ne peut dépasser le montant payé en cas de perte du wagon. Elle est comprise dans l'indemnité en cas de perte accordée selon les articles 20.3 ou 23.1.
+
+### Article 14 : Disposition de wagons vides
+
+14.1 L'EF exécute, dans le cadre de son offre commerciale, les instructions données par le détenteur pour l'acheminement de wagons vides.
+
+14.2 L'acheminement de wagons vides se fait sous couvert d'une Lettre Wagon[*] (voir Annexe 3).
+
+Les modalités relatives à l'utilisation de la lettre wagon sont contenues dans le Guide Lettre Wagon CUV (GLW-CUV), édité par le Comité International des Transports ferroviaires (CIT).
+
+14.3 A défaut d'instructions données par le détenteur au plus tard lors de la reprise, par l'EF, du wagon déchargé, celle-ci est obligée de renvoyer le wagon sur sa gare ou zone d'attache ou sur toute autre gare convenue préalablement.
+
+### Article 15 : Informations à fournir au détenteur
+
+15.1 L'EF utilisatrice fournit au détenteur les informations nécessaires à l'exploitation et à l'entretien des wagons.
+
+15.2 Les EF fournissent aux détenteurs des wagons qu'elles utilisent, dans le cadre de leurs systèmes d'exploitation et de saisie, des informations relatives au kilométrage parcouru par les wagons.
+
+### Article 16 : Remise d'un wagon à des tiers
+
+L'EF qui confie un wagon à un tiers sans y avoir été autorisé par le détenteur est responsable vis-à-vis de celui-ci et répond des dommages qui en résultent. La responsabilité du tiers reste inchangée.
+
+### Article 17 : Acceptation de wagons de détenteurs tiers
+
+Le présent contrat s'applique également aux wagons appartenant à des détenteurs non adhérant au CUU et acceptés par une EF adhérente.
+
+Dans ce cas, l'EF qui a accepté le wagon est considérée comme détenteur de celui-ci vis-à-vis des autres parties au contrat.
+
+---
+
+## CHAPITRE IV : CONSTATATION ET TRAITEMENT DES AVARIES AUX WAGONS SOUS LA GARDE D'UNE EF
+
+### Article 18 : Constatation des avaries
+
+18.1 Lorsque l'avarie d'un wagon ou la perte ou l'avarie d'accessoires amovibles mentionnés sur le wagon sont découvertes ou présumées par une EF ou que le détenteur en allègue l'existence, l'EF doit dresser sans délai et, si possible, en présence du détenteur, un procès-verbal de constatation d'avarie du wagon (Annexe 4) constatant la nature du dommage ou de la perte et, autant que possible, sa cause et le moment où il s'est produit.
+
+18.2 Lorsque l'avarie ou la perte d'accessoires n'empêche pas l'exploitation du wagon, on peut renoncer à inviter le détenteur à assister aux constatations.
+
+18.3 Une copie du procès-verbal de constatation d'avarie est remise sans délai au détenteur.
+
+18.4 Si le détenteur n'accepte pas le contenu du constat d'avarie, il peut demander que la nature, la cause et l'étendue du dommage soient constatées, par un expert nommé par les parties au contrat ou par voie judiciaire. La procédure est soumise au droit de l'Etat où la constatation a lieu.
+
+18.5 Lorsqu'un wagon subit une avarie ou une perte de pièces empêchant sa circulation ou son utilisation, l'EF en outre informe aussitôt le détenteur en lui donnant au moins les informations suivantes:
+
+- le numéro du wagon
+- l'état du wagon (chargé ou vide)
+- la date et le lieu de la réforme
+- le motif de la réforme
+- les coordonnées du service à contacter
+- la durée prévisible d'indisponibilité du wagon (jusqu'à 6 jours ouvrables; supérieure à 6 jours ouvrables).
+
+### Article 19 : Traitement des avaries
+
+19.1 L'EF fait assurer la remise en état de circuler du wagon, conformément aux dispositions de l'Annexe 10. Si le coût des réparations excède le montant de 750 EUR, l'accord du détenteur doit être préalablement demandé, à l'exception du remplacement des semelles de frein, ou si l'Annexe 13 est appliquée par l'EF. Si le détenteur ne réagit pas dans les 2 jours ouvrables (samedis exclus), les travaux de réparation sont effectués.
+
+19.2 Si les coûts de réparation du wagon avarié dépassent l'indemnité calculée selon l'Annexe 5, le wagon est considéré comme économiquement non réparable.
+
+19.3 Lorsque les dommages n'altèrent pas l'aptitude à circuler du wagon mais rendent toutefois difficile son utilisation, l'EF peut effectuer sans l'accord du détenteur des travaux de remise en état d'utilisation jusqu'à un montant de 750 EUR. L'EF peut, en concertation avec le détenteur, être autorisée à effectuer des travaux supplémentaires.
+
+19.4 A la fin des travaux de remise en état, et à défaut d'instructions particulières données par le détenteur, l'EF achemine le wagon vers sa gare destinataire initialement prévue.
+
+19.5 Dans tous les cas dans lesquels l'EF effectue ou fait effectuer d'elle-même des travaux de réparation en appliquant les dispositions de l'Annexe 10 ou de l'Annexe 13, elle le fait avec tout le soin qui s'impose en recourant à des ateliers et/ou à du personnel agréés et en utilisant des matériaux homologués. L'EF remet au détenteur une information sur le détail des travaux effectués.
+
+19.6 La gestion des pièces de rechange est réglée dans l'Annexe 7.
+
+19.7 La prise en charge des frais de réparation est déterminée dans le Chapitre V.
+
+### Article 20 : Traitement de wagons et accessoires amovibles perdus
+
+20.1 Un wagon est considéré comme perdu si le wagon n'est pas mis à disposition du détenteur dans les trois mois qui suivent le jour d'arrivée de la demande de recherche auprès de l'EF à laquelle il l'a mis à disposition, ou bien lorsqu'il n'a reçu aucune indication sur le lieu où se trouve le wagon. Ce délai est augmenté de la durée d'immobilisation du wagon pour toute cause non imputable à l'EF ou pour avarie.
+
+20.2 Un accessoire amovible mentionné sur le wagon est considéré comme perdu s'il n'est pas restitué avec celui-ci.
+
+20.3 Si une EF est responsable, elle paie au détenteur :
+
+- pour un wagon perdu, une indemnité calculée conformément à l'Annexe 5
+- pour les accessoires perdus, une indemnité dont le montant correspond à la valeur des accessoires.
+
+20.4 Le détenteur, en recevant l'indemnité, peut demander par écrit à être avisé sans délai lorsque le wagon (ou l'accessoire amovible) est retrouvé. Dans ce cas, le détenteur peut exiger dans les six mois qui suivent la réception de l'avis, que le wagon (ou l'élément amovible) lui soit remis contre restitution de l'indemnité reçue. La période comprise entre le paiement de l'indemnité pour perte du wagon et la restitution de celle-ci par le détenteur ne donne lieu à aucune indemnité pour privation de jouissance.
+
+### Article 21 : Traitement des bogies
+
+Les dispositions du présent chapitre sont applicables de la même manière au traitement des bogies.
+
+---
+
+## CHAPITRE V : RESPONSABILITE EN CAS DE PERTE OU AVARIE D'UN WAGON
+
+### Article 22 : Responsabilité de l'EF utilisatrice
+
+22.1 L'EF sous la garde de laquelle se trouve un wagon est responsable vis-à-vis du détenteur du dommage causé par la perte ou l'avarie du wagon ou de ses accessoires dans la mesure où elle n'apporte pas la preuve de ce que le dommage n'a pas été provoqué par sa faute.
+
+22.2 Il n'y a pas faute de l'EF si elle en apporte la preuve notamment en présence d'un des motifs suivants :
+
+- circonstances que l'EF n'était pas en mesure d'éviter et dont elle ne pouvait éviter les conséquences
+- faute d'un tiers
+- entretien insuffisant par le détenteur lorsque l'EF prouve qu'elle a utilisé le wagon et l'a contrôlé sans commettre d'erreur
+- faute du détenteur.
+
+En cas de responsabilité partagée de l'EF, le dommage est supporté par les responsables en fonction de leur part de responsabilité respective.
+
+Le détenteur ne peut arguer de la présence d'un vice caché de son wagon pour prouver que l'avarie ne résulte pas de sa faute.
+
+22.3 L'EF n'est pas responsable :
+
+- de la perte et de la détérioration d'accessoires amovibles qui ne sont pas inscrits sur les deux côtés du wagon
+- de la perte et de la détérioration d'agrès d'outillage (tuyaux de remplissage, outils, etc...)
+
+pour autant qu'aucune faute lui est prouvée.
+
+22.4 Pour faciliter le traitement des avaries et pour tenir compte de l'usure normale du wagon, de la qualité de son entretien et de son utilisation par des tiers, le catalogue des avaries figurant à l'Annexe 12 est appliqué comme suit :
+
+- les avaries affectées au détenteur sont supportées par celui-ci ; toutefois, le détenteur a le droit en cas d'avaries dont le montant dépasse la somme de 750 EUR, d'exercer un recours contre une EF s'il peut prouver que cette EF a commis une faute dans l'avarie en cause ;
+- les avaries affectées à l'EF dont le montant ne dépasse pas la somme de 750 EUR sont supportées par l'EF utilisatrice ;
+- les avaries affectées à l'EF dont le montant dépasse la somme de 750 EUR sont traitées selon les modalités de l'article 22.1.
+
+### Article 23 : Montant de l'indemnité
+
+23.1 En cas de perte du wagon ou de ses accessoires, le montant de l'indemnité est calculé conformément à l'Annexe 5.
+
+23.2 En cas d'avarie du wagon ou de ses accessoires, l'indemnité est limitée aux frais de remise en état. Le dédommagement de la privation de jouissance est accordé conformément à l'article 13.3. En cas de demande de pièces de rechange adressée au détenteur pour des travaux de remise en état, la privation de jouissance est interrompue entre la date de la demande et la date de réception des pièces. L'indemnité ne peut dépasser le montant qui serait à payer en cas de perte.
+
+### Article 24 : Responsabilité d'utilisateurs précédents
+
+24.1 Lorsque l'EF sous la garde de laquelle se trouve le wagon est déchargée de la responsabilité, tout utilisateur précédent de la chaîne d'utilisation en cours (parcours à charge ou à vide) répond vis-à-vis du détenteur des dommages aux wagons ainsi que de la perte ou des dommages aux accessoires selon l'article 22 si les EF qui lui ont succédé dans la chaîne d'utilisation ont pu s'exonérer en vertu de l'article 22.
+
+24.2 En dehors de la chaîne d'utilisation en cours, un utilisateur précédent ne répond vis-à-vis du détenteur que si le détenteur prouve qu'il a causé l'avarie et s'il ne peut pas se décharger selon l'article 22.
+
+### Article 25 : Obligation de minoration du dommage
+
+Pour régler les dommages causés à des wagons, les parties au contrat respecteront les principes généraux liés à l'obligation de minoration du dommage.
+
+### Article 26 : Règlement des dommages
+
+L'EF utilisatrice ou l'atelier en tant que son auxiliaire d'exécution facture les frais de remise en état du wagon au détenteur, à l'exclusion des coûts dont l'EF utilisatrice est responsable en vertu de l'art. 22. Lorsque l'utilisateur précédent est responsable de l'avarie, le détenteur adresse à celle-ci une facture correspondant aux frais de remise en état qui lui ont été facturés par l'EF utilisatrice ou l'atelier. Le détenteur peut demander une indemnité de privation de jouissance conformément à l'article 13.
+
+---
+
+## CHAPITRE VI : RESPONSABILITE EN CAS DE DOMMAGES CAUSES PAR UN WAGON
+
+### Article 27 : Principe de responsabilité
+
+27.1 Le détenteur ou un utilisateur précédent soumis au présent contrat répond des dommages causés par le wagon lorsqu'une faute lui est imputable. Le responsable garantit l'EF utilisatrice contre toute action de tiers si aucune faute n'est imputable à l'EF utilisatrice.
+
+27.2 En cas de responsabilité partagée de l'EF utilisatrice, l'indemnité est supportée par chacun en fonction de sa part de responsabilité.
+
+27.3 Lorsqu'un tiers est responsable ou coresponsable du dommage, les parties au contrat conviennent de rechercher prioritairement la responsabilité de ce tiers pour le règlement du dommage.
+
+27.4 Pour simplifier et pour accélérer la procédure dans le cas de dommages de moindre importance, l'EF utilisatrice peut, dans ses conditions générales de vente, indiquer le montant[1] par sinistre jusqu'à hauteur duquel elle renonce à faire valoir ses droits à l'encontre du détenteur ou de l'utilisateur précédent, même si ceux-ci en sont responsables. Ceci ne s'applique pas en cas de dol ou faute lourde de la part du détenteur ou de l'utilisateur précédent.
+
+27.5 Une EF peut proposer de couvrir un détenteur dans sa propre assurance de responsabilité civile d'exploitation.
+
+27.6 Pour autant que la responsabilité du détenteur ne soit pas couverte dans le cadre des articles 27.4 et 27.5, le détenteur est tenu de justifier d'une assurance de responsabilité civile conformément aux législations nationales.
+
+[1] Il est recommandé aux EF de fixer ce montant à hauteur de 17 000 EUR.
+
+---
+
+## CHAPITRE VII : RESPONSABILITE POUR LES AGENTS ET AUTRES PERSONNES
+
+### Article 28 : Principe de responsabilité
+
+Les parties au contrat sont responsables de leurs agents et des autres personnes au service desquelles elles recourent pour l'exécution du contrat, lorsque ces agents ou ces autres personnes agissent dans l'exercice de leurs fonctions.
+
+---
+
+## CHAPITRE VIII : DISPOSITIONS DIVERSES
+
+### Article 29 : Directives de chargement
+
+Les EF sont tenues de faire respecter par les expéditeurs les directives de chargement de l'UIC en vigueur.
+
+### Article 30 : Décomptes et paiements
+
+L'EURO (code ISO : EUR) est à utiliser comme unité monétaire pour tous les décomptes et paiements.
+
+### Article 31 : Obligation à dommages-intérêts
+
+Lorsqu'un adhérent enfreint par sa faute une obligation mise à sa charge par le présent contrat, il est tenu de réparer le dommage direct subi par l'adhérent lésé.
+
+### Article 32 : Juridictions compétentes
+
+Sauf accord contraire conclu entre les parties, la juridiction compétente est celle où le défendeur a son siège.
+
+### Article 33 : Prescription
+
+33.1 Les actions fondées sur le chapitre III sont prescrites par un an. Les actions fondées sur les chapitres V et VI sont prescrites par trois ans.
+
+33.2 La prescription court :
+
+- a) pour les actions fondées sur le chapitre III, du jour où les délais convenus ou les délais prévus par la CIM expirent
+- b) pour les actions fondées sur le chapitre V, du jour où la perte ou le dommage subi par le wagon a été constatée ou du jour où le détenteur pouvait considérer le wagon ou les accessoires comme perdus conformément à l'article 20
+- c) pour les actions fondées sur le chapitre VI, du jour où le dommage s'est produit.
+
+### Article 34 : Langues de rédaction
+
+Le présent contrat est rédigé en français, allemand et anglais, chacune de ces trois versions ayant un caractère obligatoire.
+
+### Article 35 : Entrée en vigueur
+
+Le présent contrat entre en vigueur le 01.07.2006.
