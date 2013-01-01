@@ -1,6 +1,6 @@
 # CONTRAT UNIFORME D'UTILISATION DES WAGONS
 
-Edition du 1 janvier 2012
+Edition du 1 janvier 2013
 
 ---
 
@@ -34,25 +34,25 @@ Les conditions commerciales d'utilisation de wagons n'entrent pas dans les dispo
 
 2.1 Le présent contrat prime en trafic ferroviaire international sur les Règles uniformes CUV (Appendice D à la COTIF 1999) et en trafic ferroviaire national sur les prescriptions nationales le cas échéant applicables, pour autant que cela est recevable.
 
-2.2 L'admission sera effective à partir du 1er jour du trimestre suivant, pour autant que la demande d'admission ait été reçue par le Bureau CUU au moins un mois au préalable.
+2.2 L'admission sera effective à partir du premier jour du mois suivant, pour autant que la demande d'admission ait été reçue par le bureau CUU au moins quinze jours au préalable.
 
 2.3 Les dispositions du présent contrat multilatéral s'appliquent entre les adhérents pour autant qu'ils n'aient pas souscrit d'autres dispositions entre eux.
 
-2.4 La liste des adhérents est établie et mise à jour par le Bureau CUU tous les trois mois au 1er janvier, 1er avril, 1er juillet et 1er octobre d'une année.
+2.4 La liste des adhérents (annexe 1 reprise sur site internet à l'adresse www.gcubureau.org) est établie et mise à jour parle Bureau CUU tous les mois, au premier jour du calendrier du mois concerné.
 
 ### Article 3 : Dénonciation
 
-3.1. Chaque adhérent peut dénoncer le présent contrat pour la fin de chaque année civile moyennant un préavis d'au moins six mois par une déclaration écrite adressée au bureau CUU. Une dénonciation ainsi que la date à laquelle elle prend effet sont publiées par le Bureau CUU en même temps que la liste selon l'article 2.4 publiée trimestriellement par le Bureau CUU.
+3.1. Chaque adhérent peut dénoncer le présent contrat pour la fin de chaque année civile moyennant un préavis d'au moins six mois par une déclaration écrite adressée au bureau CUU. Une dénonciation ainsi que la date à laquelle elle prend effet sont communiqués aux adhérents dans la liste selon l'article 2.4 publiée mensuellement par le Bureau CUU.
 
 3.2. En outre, tout contractant ayant voté contre une proposition de modification peut dénoncer le contrat dès la mise en vigueur de cette modification, par une déclaration écrite adressée au Bureau CUU dans un délai de six semaines après l'adoption de la modification par la majorité des contractants.
 
 ### Article 4 : Actualisation du contrat
 
-Pour l'actualisation du contrat, les parties au CUU se dotent du Règlement intérieur (Annexe 8). Le Bureau CUU reçoit une mission de rédaction et de coordination de l'actualisation du CUU.
+Pour l'actualisation du contrat, les parties au CUU se dotent d'un règlement intérieur (Annexe 8). Le Bureau CUU reçoit une mission de rédaction et de coordination de l'actualisation du CUU.
 
 ### Article 5 : Exclusion du contrat
 
-Un contractant qui, au bout de 6 mois et après s'être vu adresser un rappel de payement, serait, deux mois après ledit rappel, redevable d'un montant supérieur à 100 EUR, dû aux termes de la Section I, art.12 de l'annexe 8, verra son exclusion du contrat publiée dans la liste trimestrielle prévue à l'art. 2.4. Il sera alors considéré comme un tiers au sens des articles 16 et 17.
+Un contractant qui, au bout de 6 mois et après s'être vu adresser un rappel de payement, serait, deux mois après ledit rappel, redevable d'un montant supérieur à 100 EUR, dû aux termes de la Section I, art.12 de l'annexe 8, verra son exclusion du contrat publiée dans la liste mensuelle prévue à l'article 2.4. Il sera alors considéré comme un tiers au sens des articles 16 et 17.
 
 ### Article 6 : réservé
 
@@ -67,6 +67,8 @@ Un contractant qui, au bout de 6 mois et après s'être vu adresser un rappel de
 7.2 Le détenteur doit apporter la preuve aux EF utilisatrices qui le demandent que la maintenance de ses wagons est conforme à la réglementation en vigueur. Pour les besoins du présent contrat et vis-à-vis des autres contractants, le détenteur est considéré comme étant l'entité chargée de l'entretien du wagon, et comme en exerçant les responsabilités.
 
 7.3 Le détenteur doit permettre aux EF d'effectuer toutes opérations de contrôle nécessaires sur ses wagons, notamment celles prévues par l'Annexe 9.
+
+7.4 Avant l'utilisation de wagons / composants de wagons neufs ou transformés, le détenteur doit fournir le plus rapidement possible aux EF utilisatrices concernées sous forme électronique les informations utiles pour garantir la sécurité de l'exploitation. Ces informations comprennent les données techniques du wagon ainsi qu'un bref descriptif de toute consigne destinée aux visiteurs et agents d'exploitation. Ces informations sont toujours requises, si les wagons / composants ne sont pas conformes à l'annexe 9 du CUU.
 
 ### Article 8 : Inscriptions figurant sur le wagon. Identification du wagon
 
@@ -88,7 +90,7 @@ Sans préjudice des règlements en vigueur, les wagons portent les inscriptions 
 
 ---
 
-## CHAPITRE III : OBLIGATIONS ET DROITS DES EF
+## CHAPITRE III : OBLIGATIONS ET DROITS DES ENTREPRISES FERROVIAIRES
 
 ### Article 10 : Acceptation des wagons
 
@@ -128,9 +130,15 @@ Chaque EF traite les wagons avec soin et en bon père de famille et effectue les
 
 14.1 L'EF exécute, dans le cadre de son offre commerciale, les instructions données par le détenteur pour l'acheminement de wagons vides.
 
-14.2 L'acheminement de wagons vides se fait sous couvert d'une Lettre Wagon[*] (voir Annexe 3).
+14.2 Pour l'acheminement des wagons vides, il est fait usage des documents suivants, repris à l'annexe 3 :
 
-Les modalités relatives à l'utilisation de la lettre wagon sont contenues dans le Guide Lettre Wagon CUV (GLW-CUV), édité par le Comité International des Transports ferroviaires (CIT).
+- lettre wagon,
+- bulletin d'affranchissement,
+- ordres ultérieurs,
+- avis d'empêchement à l'acheminement,
+- avis d'empêchement à la remise.
+
+Les modalités relatives au traitement de ces documents sont contenues dans le Guide lettre wagon CUV (GLW-CUV), édité par le Comité international des transports ferroviaires (CIT).
 
 14.3 A défaut d'instructions données par le détenteur au plus tard lors de la reprise, par l'EF, du wagon déchargé, celle-ci est obligée de renvoyer le wagon sur sa gare ou zone d'attache ou sur toute autre gare convenue préalablement.
 
@@ -175,11 +183,11 @@ Dans ce cas, l'EF qui a accepté le wagon est considérée comme détenteur de c
 
 ### Article 19 : Traitement des avaries
 
-19.1 L'EF fait assurer la remise en état de circuler du wagon, conformément aux dispositions de l'Annexe 10. Si le coût des réparations excède le montant de 750 EUR, l'accord du détenteur doit être préalablement demandé, à l'exception du remplacement des semelles de frein, ou si l'Annexe 13 est appliquée par l'EF. Si le détenteur ne réagit pas dans les 2 jours ouvrables (samedis exclus), les travaux de réparation sont effectués.
+19.1 L'EF fait assurer la remise en état de circuler du wagon, conformément aux dispositions de l'Annexe 10. Si le coût des réparations excède le montant de 750 EUR[^1], l'accord du détenteur doit être préalablement demandé, à l'exception du remplacement des semelles de frein, ou si l'Annexe 13 est appliquée par l'EF. Si le détenteur ne réagit pas dans les 2 jours ouvrables (samedis exclus), les travaux de réparation sont effectués.
 
 19.2 Si les coûts de réparation du wagon avarié dépassent l'indemnité calculée selon l'Annexe 5, le wagon est considéré comme économiquement non réparable.
 
-19.3 Lorsque les dommages n'altèrent pas l'aptitude à circuler du wagon mais rendent toutefois difficile son utilisation, l'EF peut effectuer sans l'accord du détenteur des travaux de remise en état d'utilisation jusqu'à un montant de 750 EUR. L'EF peut, en concertation avec le détenteur, être autorisée à effectuer des travaux supplémentaires.
+19.3 Lorsque les dommages n'altèrent pas l'aptitude à circuler du wagon mais rendent toutefois difficile son utilisation, l'EF peut effectuer sans l'accord du détenteur des travaux de remise en état d'utilisation jusqu'à un montant de 750 EUR[^1]. L'EF peut, en concertation avec le détenteur, être autorisée à effectuer des travaux supplémentaires.
 
 19.4 A la fin des travaux de remise en état, et à défaut d'instructions particulières données par le détenteur, l'EF achemine le wagon vers sa gare destinataire initialement prévue.
 
@@ -234,9 +242,9 @@ pour autant qu'aucune faute lui est prouvée.
 
 22.4 Pour faciliter le traitement des avaries et pour tenir compte de l'usure normale du wagon, de la qualité de son entretien et de son utilisation par des tiers, le catalogue des avaries figurant à l'Annexe 12 est appliqué comme suit :
 
-- les avaries affectées au détenteur sont supportées par celui-ci ; toutefois, le détenteur a le droit en cas d'avaries dont le montant dépasse la somme de 750 EUR, d'exercer un recours contre une EF s'il peut prouver que cette EF a commis une faute dans l'avarie en cause ;
-- les avaries affectées à l'EF dont le montant ne dépasse pas la somme de 750 EUR sont supportées par l'EF utilisatrice ;
-- les avaries affectées à l'EF dont le montant dépasse la somme de 750 EUR sont traitées selon les modalités de l'article 22.1.
+- les avaries affectées au détenteur sont supportées par celui-ci ; toutefois, le détenteur a le droit en cas d'avaries dont le montant dépasse la somme de 750 EUR[^2], d'exercer un recours contre une EF s'il peut prouver que cette EF a commis une faute dans l'avarie en cause ;
+- les avaries affectées à l'EF dont le montant ne dépasse pas la somme de 750 EUR[^2] sont supportées par l'EF utilisatrice ;
+- les avaries affectées à l'EF dont le montant dépasse la somme de 750 EUR[^2] sont traitées selon les modalités de l'article 22.1.
 
 ### Article 23 : Montant de l'indemnité
 
@@ -270,13 +278,11 @@ L'EF utilisatrice ou l'atelier en tant que son auxiliaire d'exécution facture l
 
 27.3 Lorsqu'un tiers est responsable ou coresponsable du dommage, les parties au contrat conviennent de rechercher prioritairement la responsabilité de ce tiers pour le règlement du dommage.
 
-27.4 Pour simplifier et pour accélérer la procédure dans le cas de dommages de moindre importance, l'EF utilisatrice peut, dans ses conditions générales de vente, indiquer le montant[1] par sinistre jusqu'à hauteur duquel elle renonce à faire valoir ses droits à l'encontre du détenteur ou de l'utilisateur précédent, même si ceux-ci en sont responsables. Ceci ne s'applique pas en cas de dol ou faute lourde de la part du détenteur ou de l'utilisateur précédent.
+27.4 Pour simplifier et pour accélérer la procédure dans le cas de dommages de moindre importance, l'EF utilisatrice peut, dans ses conditions générales de vente, indiquer le montant[^3] par sinistre jusqu'à hauteur duquel elle renonce à faire valoir ses droits à l'encontre du détenteur ou de l'utilisateur précédent, même si ceux-ci en sont responsables. Ceci ne s'applique pas en cas de dol ou faute lourde de la part du détenteur ou de l'utilisateur précédent.
 
 27.5 Une EF peut proposer de couvrir un détenteur dans sa propre assurance de responsabilité civile d'exploitation.
 
 27.6 Pour autant que la responsabilité du détenteur ne soit pas couverte dans le cadre des articles 27.4 et 27.5, le détenteur est tenu de justifier d'une assurance de responsabilité civile conformément aux législations nationales.
-
-[1] Il est recommandé aux EF de fixer ce montant à hauteur de 17 000 EUR.
 
 ---
 
@@ -323,3 +329,7 @@ Le présent contrat est rédigé en français, allemand et anglais, chacune de c
 ### Article 35 : Entrée en vigueur
 
 Le présent contrat entre en vigueur le 01.07.2006.
+
+[^1]: A partir du 01.04.2013 le montant devient 850 EUR.
+[^2]: A partir du 01.04.2013 le montant devient 850 EUR.
+[^3]: Il est recommandé aux EF de fixer ce montant à hauteur de 17 000 EUR.
