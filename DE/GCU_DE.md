@@ -1,6 +1,6 @@
 # ALLGEMEINER VERTRAG FÜR DIE VERWENDUNG VON GÜTERWAGEN
 
-Ausgabe vom 1. Januar 2012
+Ausgabe vom 1. Januar 2013
 
 ---
 
@@ -34,15 +34,15 @@ Die kommerziellen Bedingungen der Wagenverwendung sind nicht Gegenstand dieses V
 
 2.1 Der Vertrag geht im internationalen Eisenbahnverkehr den Einheitlichen Rechtsvorschriften CUV (Anhang D zum COTIF 1999) und in nationalen Eisenbahnverkehren den gegebenen falls anwendbaren nationalen Vorschriften vor, soweit dies jeweils zulässig ist.
 
-2.2 Ein Beitritt wird zum ersten Tag des nächsten Quartals wirksam, wenn die Beitrittserklärung dem AVV-Büro mindestens einen Monat vorher zugegangen ist.
+2.2 Ein Beitritt wird zum ersten Tag des nächsten Monats wirksam, wenn die Beitrittserklärung dem AVV-Büro mindestens 2 Wochen vorher zugegangen ist.
 
 2.3 Die Bestimmungen dieses multilateralen Vertrags gelten zwischen den Vertragsparteien, soweit sie untereinander nichts anderes vereinbart haben.
 
-2.4 Das AVV-Büro veröffentlicht ein Verzeichnis der Vertragsparteien und aktualisiert es alle drei Monate zum 1. Januar, 1. April, 1. Juli und 1. Oktober eines Jahres.
+2.4 Das AVV-Büro erstellt ein Verzeichnis der Vertragsparteien (Anlage 1 auf der Webseite www.gcubureau.org) und aktualisiert es monatlich, jeweils zum 01. des betreffenden Monats.
 
 ### Artikel 3: Kündigung
 
-3.1 Jede Vertragspartei kann ihre Teilnahme an dem Vertrag durch schriftliche Erklärung gegenüber dem AVV-Büro mit einer Frist von mindestens sechs Monaten zum Ende eines Kalenderjahres kündigen. Das AVV-Büro veröffentlicht eine eingegangene Kündigung und das Datum ihres Wirksamwerdens zusammen mit dem vierteljährlichen Verzeichnis gemäß Artikel 2.4.
+3.1 Jede Vertragspartei kann ihre Teilnahme an dem Vertrag durch schriftliche Erklärung gegenüber dem AVV-Büro mit einer Frist von mindestens sechs Monaten zum Ende eines Kalenderjahres kündigen. Das AVV-Büro veröffentlicht eine eingegangene Kündigung und das Datum ihres Wirksamwerdens für die Vertragsparteien der Liste aus Artikel 2.4, die monatlich vom AVV-Büro herausgegeben wird.
 
 3.2 Darüber hinaus kann jede Vertragspartei, die einem Antrag auf Änderung des Vertrages widersprochen hat, mit einer Frist von sechs Wochen seit Annahme des Änderungsantrages durch die Mehrheit der Vertragsparteien durch schriftliche Erklärung gegenüber dem AVV-Büro ihre Teilnahme an dem Vertrag mit Wirkung zum Inkrafttreten der Änderung kündigen.
 
@@ -52,7 +52,7 @@ Die Vertragsparteien des AVV geben sich zur Weiterentwicklung des Vertrages eine
 
 ### Artikel 5: Ausscheiden als Vertragspartei
 
-Wenn eine Vertragspartei mit der Bezahlung der nach Anlage 8, Abschnitt I Ziffer 12, auf sie entfallenden Vorauszahlungen und Kosten des AVV-Büros mit einem Betrag von mehr als 100 EUR trotz Zahlungsaufforderung länger als sechs Monate im Rückstand ist und nach einer erneuten Zahlungsaufforderung den ausstehenden Betrag nicht binnen zwei Monaten nach Absendung dieser Aufforderung ausgleicht, wird ihr Ausscheiden aus dem Kreis der Vertragsparteien im vierteljährlichen Verzeichnis gemäß Artikel 2.4 bekannt gegeben. Damit ist sie Dritter im Sinne der Artikel 16 und 17.
+Wenn eine Vertragspartei mit der Bezahlung der nach Anlage 8, Abschnitt I Ziffer 12, auf sie entfallenden Vorauszahlungen und Kosten des AVV-Büros mit einem Betrag von mehr als 100 EUR trotz Zahlungsaufforderung länger als sechs Monate im Rückstand ist und nach einer erneuten Zahlungsaufforderung den ausstehenden Betrag nicht binnen zwei Monaten nach Absendung dieser Aufforderung ausgleicht, wird ihr Ausscheiden aus dem Kreis der Vertragsparteien im monatlichen Verzeichnis gemäß Artikel 2.4 bekannt gegeben. Damit ist sie Dritter im Sinne der Artikel 16 und 17. Das AVV-Büro veröffentlicht eine eingegangene Kündigung und das Datum ihres Wirksamwerdens für die Vertragsparteien der Liste aus Artikel 2.4, die monatlich vom AVV-Büro herausgegeben wird. Damit ist sie Dritter im Sinne der Artikel 16 und 17.
 
 ### Artikel 6: bleibt frei
 
@@ -67,6 +67,8 @@ Wenn eine Vertragspartei mit der Bezahlung der nach Anlage 8, Abschnitt I Ziffer
 7.2 Der Halter hat den verwendenden EVU auf Verlangen den Nachweis zu erbringen, dass die Instandhaltung seiner Wagen den geltenden Regelwerken entspricht. Für Zwecke dieses Vertrages und gegenüber den übrigen Vertragsparteien wird der Halter eines Wagens als die für die Instandhaltung des Wagens zuständige Stelle angesehen und hat deren Verantwortlichkeiten.
 
 7.3 Der Halter ermächtigt die EVU, alle erforderlichen Kontrollen, insbesondere die in Anlage 9 vorgesehenen, an seinen Wagen vorzunehmen.
+
+7.4 Der Halter muss rechtzeitig vor dem Einsatz neuer oder umgebauter Güterwagen / Komponenten an Güterwagen den betroffenen Verwendern die für den sicheren Eisenbahnbetrieb nötigen Informationen in elektronischer Form bereitstellen. Diese Informationen umfassen die technischen Daten des Wagens, die Kurzbeschreibung von allfälligen Handlungsanweisungen für den Technischen Wagendienst und den Betrieb. Nötig sind die Informationen immer dann, wenn die Güterwagen /Komponenten nicht der Anlage 9 AVV entsprechen.
 
 ### Artikel 8: Wagenanschriften. Identifizierung der Wagen
 
@@ -108,7 +110,7 @@ Seine eigenen Wagen darf ein EVU nicht zurückweisen, wenn diese leer und lauff�
 
 ### Artikel 12: Behandlung der Wagen
 
-Jedes EVU hat die Wagen sorgfältig und pfleglich zu behandeln und die vorgeschriebenen Kontrollen gemäß Anlage 9 vorzunehmen. Es hat insbesondere sicherheitsrelevante Kontrollen in demselben Umfang an allen Wagen, unabhängig von deren Halter, durchzuführen. Die Kosten dieser üblichen Kontrollen wer- den dem Halter nicht gesondert in Rechnung gestellt.
+Jedes EVU hat die Wagen sorgfältig und pfleglich zu behandeln und die vorgeschriebenen Kontrollen gemäß Anlage 9 vorzunehmen. Es hat insbesondere sicherheitsrelevante Kontrollen in demselben Umfang an allen Wagen, unabhängig von deren Halter, durchzuführen. Die Kosten dieser üblichen Kontrollen werden dem Halter nicht gesondert in Rechnung gestellt.
 
 ### Artikel 13: Beförderungsfrist der Wagen und Haftung
 
@@ -128,9 +130,15 @@ Jedes EVU hat die Wagen sorgfältig und pfleglich zu behandeln und die vorgeschr
 
 14.1 Das EVU führt im Rahmen seines kommerziellen Angebots die Anweisungen des Halters für die Beförderung leerer Wagen aus.
 
-14.2 Die Beförderung leerer Wagen erfolgt mit einem Wagenbrief[*] (siehe Anlage 3).
+14.2 Für die Beförderung leerer Wagen werden folgende Dokumente nach Anlage 3 verwendet:
 
-Die Benutzungsmodalitäten zum Wagenbrief sind in dem vom Internationalen Eisenbahntransportkomitee (CIT) herausgegebenen Handbuch CUV-Wagenbrief (GLW-CUV) enthalten.
+- Wagenbrief,
+- Frankaturrechnung,
+- Nachträgliche Verfügung,
+- Benachrichtigung über ein Beförderungshindernis,
+- Benachrichtigung über ein Übergabehindernis
+
+Die Behandlungsmodalitäten dieser Dokumente sind in dem vom Internationalen Eisenbahntransportkomitee (CIT) herausgegebenen Handbuch CUV-Wagenbrief (GLW-CUV) enthalten.
 
 14.3 Hat der Halter nicht spätestens bis zur Rücknahme eines entladenen Wagens durch das EVU Anweisungen erteilt, ist das EVU verpflichtet, den Wagen an seinen Heimatbahnhof oder eine geographische Zone oder an einen im Voraus vereinbarten Bahnhof zurückzusenden.
 
@@ -156,7 +164,7 @@ In diesem Falle gilt das EVU, das den Wagen übernommen hat, den anderen Vertrag
 
 ### Artikel 18: Schadensfeststellung
 
-18.1 Wird die Beschädigung eines Wagens oder der Verlust bzw. die Beschädigung von am Wagen an- geschriebenen losen Wagenbestandteilen von einem EVU entdeckt oder vermutet oder vom Halter behauptet, so hat das EVU die Art der Beschädigung oder des Verlustes und, soweit möglich, die Ursache des Schadens sowie den Zeitpunkt seines Entstehens unverzüglich und nach Möglichkeit in Gegenwart des Halters in einem Schadensprotokoll (Anlage 4) festzuhalten.
+18.1 Wird die Beschädigung eines Wagens oder der Verlust bzw. die Beschädigung von am Wagen angeschriebenen losen Wagenbestandteilen von einem EVU entdeckt oder vermutet oder vom Halter behauptet, so hat das EVU die Art der Beschädigung oder des Verlustes und, soweit möglich, die Ursache des Schadens sowie den Zeitpunkt seines Entstehens unverzüglich und nach Möglichkeit in Gegenwart des Halters in einem Schadensprotokoll (Anlage 4) festzuhalten.
 
 18.2 Kann der Wagen trotz der Beschädigung bzw. des Verlusts von Teilen weiterhin genutzt werden, so kann auf die Anwesenheit des Halters bei den Feststellungen verzichtet werden.
 
@@ -175,11 +183,11 @@ In diesem Falle gilt das EVU, das den Wagen übernommen hat, den anderen Vertrag
 
 ### Artikel 19: Behandlung der Schäden
 
-19.1 Das EVU sorgt für die Herstellung der Lauffähigkeit des Wagens nach den Bestimmungen der Anlage 10. Wenn die Kosten den Betrag von 750 EUR übersteigen, ist vorher, außer bei Bremssohlenwechsel oder bei Anwendung von Anlage 13 durch das EVU, die Zustimmung des Halters einzuholen. Äußert sich der Halter nicht innerhalb von 2 Werktagen (ausgenommen Samstage), wird die Reparatur durchgeführt.
+19.1 Das EVU sorgt für die Herstellung der Lauffähigkeit des Wagens nach den Bestimmungen der Anlage 10. Wenn die Kosten den Betrag von 750 EUR[^1] übersteigen, ist vorher, außer bei Bremssohlenwechsel oder bei Anwendung von Anlage 13 durch das EVU, die Zustimmung des Halters einzuholen. Äußert sich der Halter nicht innerhalb von 2 Werktagen (ausgenommen Samstage), wird die Reparatur durchgeführt.
 
 19.2 Wenn die Reparaturkosten die nach Anlage 5 berechnete Entschädigung überschreiten, gilt der Wagen als wirtschaftlich nicht reparabel.
 
-19.3 Wenn die Schäden die Lauffähigkeit des Wagens nicht beeinträchtigen, aber seine Verwendung er- schweren, kann das EVU Arbeiten zur Wiederherstellung der Verwendungsfähigkeit bis zu einem Höchstbetrag von 750 EUR ohne Zustimmung des Halters ausführen. Das EVU kann durch Vereinbarung mit dem Halter ermächtigt werden, zusätzliche Arbeiten auszuführen.
+19.3 Wenn die Schäden die Lauffähigkeit des Wagens nicht beeinträchtigen, aber seine Verwendung erschweren, kann das EVU Arbeiten zur Wiederherstellung der Verwendungsfähigkeit bis zu einem Höchstbetrag von 750 EUR1 ohne Zustimmung des Halters ausführen. Das EVU kann durch Vereinbarung mit dem Halter ermächtigt werden, zusätzliche Arbeiten auszuführen.
 
 19.4 Nach Beendigung der Instandsetzungsarbeiten und sofern der Halter keine besonderen Anweisungen erteilt hat, sendet das EVU den Wagen an seinen ursprünglich vorgesehenen Bestimmungsbahnhof.
 
@@ -191,7 +199,7 @@ In diesem Falle gilt das EVU, das den Wagen übernommen hat, den anderen Vertrag
 
 ### Artikel 20: Behandlung verlorener Wagen und verlorener loser Bestandteile
 
-20.1 Ein Wagen gilt als verloren, wenn er dem Halter nicht innerhalb von drei Monaten nach Eingang seines Nachforschungsverlangens bei dem EVU, dem er den Wagen zur Verfügung gestellt hat, bereitgestellt wird oder wenn er keinen Hinweis auf den Standort des Wagens erhält. Diese Frist verlängert sich um die Dauer der Stilllegung des Wagens, die durch einen vom EVU nicht zu vertreten- den Umstand oder durch Beschädigung entstanden ist.
+20.1 Ein Wagen gilt als verloren, wenn er dem Halter nicht innerhalb von drei Monaten nach Eingang seines Nachforschungsverlangens bei dem EVU, dem er den Wagen zur Verfügung gestellt hat, bereitgestellt wird oder wenn er keinen Hinweis auf den Standort des Wagens erhält. Diese Frist verlängert sich um die Dauer der Stilllegung des Wagens, die durch einen vom EVU nicht zu vertretenden Umstand oder durch Beschädigung entstanden ist.
 
 20.2 Ein am Wagen angeschriebenes, loses Bestandteil gilt als verloren, wenn es nicht mit dem Wagen zurückgegeben wird.
 
@@ -234,9 +242,9 @@ sofern ihm nicht Verschulden nachgewiesen wird.
 
 22.4 Zur Erleichterung der Schadensabwicklung und um dem normalen Verschleiß der Güterwagen, der Qualität ihrer Instandhaltung und ihrer Verwendung durch Dritte Rechnung zu tragen, wird der Schadenskatalog für Güterwagen gemäß Anlage 12 wie folgt angewendet:
 
-- Schäden, die dem Halter zugeordnet sind, werden vom Halter getragen; unabhängig davon ist der Halter berechtigt, bei Schäden, die den Betrag von 750 EUR übersteigen, ein EVU in Regress zu nehmen, wenn er dem EVU ein Verschulden an dem Schaden nachweisen kann,
-- Schäden, die den EVU zugeordnet sind und den Betrag von 750 EUR nicht übersteigen, werden vom verwendenden EVU getragen,
-- Schäden, die den EVU zugeordnet sind und den Betrag von 750 EUR übersteigen, werden nach Artikel 22.1 abgewickelt.
+- Schäden, die dem Halter zugeordnet sind, werden vom Halter getragen; unabhängig davon ist der Halter berechtigt, bei Schäden, die den Betrag von 750 EUR[^2] übersteigen, ein EVU in Regress zu nehmen, wenn er dem EVU ein Verschulden an dem Schaden nachweisen kann,
+- Schäden, die den EVU zugeordnet sind und den Betrag von 750 EUR2 nicht übersteigen, werden vom verwendenden EVU getragen,
+- Schäden, die den EVU zugeordnet sind und den Betrag von 750 EUR2 übersteigen, werden nach Artikel 22.1 abgewickelt.
 
 ### Artikel 23: Höhe der Entschädigung
 
@@ -270,13 +278,11 @@ Das verwendende EVU oder die Werkstatt als sein Erfüllungsgehilfe stellt dem Ha
 
 27.3 Ist ein Dritter für den Schaden allein oder mitverantwortlich, so werden die Vertragsparteien sich bei der Regulierung des Schadensfalles in erster Linie an den Dritten halten.
 
-27.4 Zur Vereinfachung und Beschleunigung der Abläufe kann das verwendende EVU von einer Kleinschadenregelung Gebrauch machen und in seinen allgemeinen Geschäftsbedingungen einen Betrag[1] per Schadenereignis nennen, bis zu dem Schäden nicht gegenüber dem Halter oder dem Vorverwender geltend gemacht werden, auch wenn diese für den Schaden verantwortlich sind. Dies gilt nicht, wenn dem Halter oder Vorverwender Vorsatz oder grobe Fahrlässigkeit zur Last fällt.
+27.4 Zur Vereinfachung und Beschleunigung der Abläufe kann das verwendende EVU von einer Kleinschadenregelung Gebrauch machen und in seinen allgemeinen Geschäftsbedingungen einen Betrag[^3] per Schadenereignis nennen, bis zu dem Schäden nicht gegenüber dem Halter oder dem Vorverwender geltend gemacht werden, auch wenn diese für den Schaden verantwortlich sind. Dies gilt nicht, wenn dem Halter oder Vorverwender Vorsatz oder grobe Fahrlässigkeit zur Last fällt.
 
 27.5 Ein EVU kann die Mitversicherung von Haltern in seiner Betriebshaftpflichtversicherung ermöglichen.
 
 27.6 Soweit die Haftung des Halters nicht im Rahmen des Artikels 27.4 und 27.5 gedeckt ist, ist der Halter verpflichtet, eine Haftpflichtversicherung entsprechend den nationalen Gesetzgebungen nachzuweisen.
-
-[1] Den EVU wird empfohlen, diesen Betrag auf 17 000 EUR festzulegen.
 
 ---
 
@@ -323,3 +329,7 @@ Dieser Vertrag wird in deutscher, englischer und französischer Sprache abgefass
 ### Artikel 35: Inkrafttreten
 
 Dieser Vertrag tritt am 01.07.2006 in Kraft.
+
+[^1]: Ab dem 01.04.2013 erhöht sich der Betrag auf 850 EUR
+[^2]: Ab dem 01.04.2013 erhöht sich der Betrag auf 850 EUR
+[^3]: Den EVU wird empfohlen, diesen Betrag auf 17 000 EUR festzulegen.
