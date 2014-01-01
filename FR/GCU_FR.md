@@ -1,6 +1,6 @@
 # CONTRAT UNIFORME D'UTILISATION DES WAGONS
 
-Edition du 1 janvier 2013
+Edition du 1 janvier 2014
 
 ---
 
@@ -90,7 +90,7 @@ Sans préjudice des règlements en vigueur, les wagons portent les inscriptions 
 
 ---
 
-## CHAPITRE III : OBLIGATIONS ET DROITS DES ENTREPRISES FERROVIAIRES
+## CHAPITRE III : OBLIGATIONS ET DROITS DES EF
 
 ### Article 10 : Acceptation des wagons
 
@@ -183,11 +183,11 @@ Dans ce cas, l'EF qui a accepté le wagon est considérée comme détenteur de c
 
 ### Article 19 : Traitement des avaries
 
-19.1 L'EF fait assurer la remise en état de circuler du wagon, conformément aux dispositions de l'Annexe 10. Si le coût des réparations excède le montant de 750 EUR[^1], l'accord du détenteur doit être préalablement demandé, à l'exception du remplacement des semelles de frein, ou si l'Annexe 13 est appliquée par l'EF. Si le détenteur ne réagit pas dans les 2 jours ouvrables (samedis exclus), les travaux de réparation sont effectués.
+19.1 L'EF fait assurer la remise en état de circuler du wagon, conformément aux dispositions de l'Annexe 10. Si le coût des réparations excède le montant de 850 EUR, l'accord du détenteur doit être préalablement demandé, à l'exception du remplacement des semelles de frein, ou si l'Annexe 13 est appliquée par l'EF. Si le détenteur ne réagit pas dans les 2 jours ouvrables (samedis exclus), les travaux de réparation sont effectués.
 
 19.2 Si les coûts de réparation du wagon avarié dépassent l'indemnité calculée selon l'Annexe 5, le wagon est considéré comme économiquement non réparable.
 
-19.3 Lorsque les dommages n'altèrent pas l'aptitude à circuler du wagon mais rendent toutefois difficile son utilisation, l'EF peut effectuer sans l'accord du détenteur des travaux de remise en état d'utilisation jusqu'à un montant de 750 EUR[^1]. L'EF peut, en concertation avec le détenteur, être autorisée à effectuer des travaux supplémentaires.
+19.3 Lorsque les dommages n'altèrent pas l'aptitude à circuler du wagon mais rendent toutefois difficile son utilisation, l'EF peut effectuer sans l'accord du détenteur des travaux de remise en état d'utilisation jusqu'à un montant de 850 EUR. L'EF peut, en concertation avec le détenteur, être autorisée à effectuer des travaux supplémentaires.
 
 19.4 A la fin des travaux de remise en état, et à défaut d'instructions particulières données par le détenteur, l'EF achemine le wagon vers sa gare destinataire initialement prévue.
 
@@ -242,9 +242,9 @@ pour autant qu'aucune faute lui est prouvée.
 
 22.4 Pour faciliter le traitement des avaries et pour tenir compte de l'usure normale du wagon, de la qualité de son entretien et de son utilisation par des tiers, le catalogue des avaries figurant à l'Annexe 12 est appliqué comme suit :
 
-- les avaries affectées au détenteur sont supportées par celui-ci ; toutefois, le détenteur a le droit en cas d'avaries dont le montant dépasse la somme de 750 EUR[^2], d'exercer un recours contre une EF s'il peut prouver que cette EF a commis une faute dans l'avarie en cause ;
-- les avaries affectées à l'EF dont le montant ne dépasse pas la somme de 750 EUR[^2] sont supportées par l'EF utilisatrice ;
-- les avaries affectées à l'EF dont le montant dépasse la somme de 750 EUR[^2] sont traitées selon les modalités de l'article 22.1.
+- les avaries affectées au détenteur sont supportées par celui-ci ; toutefois, le détenteur a le droit en cas d'avaries dont le montant dépasse la somme de 850 EUR, d'exercer un recours contre une EF s'il peut prouver que cette EF a commis une faute dans l'avarie en cause ;
+- les avaries affectées à l'EF dont le montant ne dépasse pas la somme de 850 EUR sont supportées par l'EF utilisatrice ;
+- les avaries affectées à l'EF dont le montant dépasse la somme de 850 EUR sont traitées selon les modalités de l'article 22.1.
 
 ### Article 23 : Montant de l'indemnité
 
@@ -278,11 +278,13 @@ L'EF utilisatrice ou l'atelier en tant que son auxiliaire d'exécution facture l
 
 27.3 Lorsqu'un tiers est responsable ou coresponsable du dommage, les parties au contrat conviennent de rechercher prioritairement la responsabilité de ce tiers pour le règlement du dommage.
 
-27.4 Pour simplifier et pour accélérer la procédure dans le cas de dommages de moindre importance, l'EF utilisatrice peut, dans ses conditions générales de vente, indiquer le montant[^3] par sinistre jusqu'à hauteur duquel elle renonce à faire valoir ses droits à l'encontre du détenteur ou de l'utilisateur précédent, même si ceux-ci en sont responsables. Ceci ne s'applique pas en cas de dol ou faute lourde de la part du détenteur ou de l'utilisateur précédent.
+27.4 Pour simplifier et pour accélérer la procédure dans le cas de dommages de moindre importance, l'EF utilisatrice peut, dans ses conditions générales de vente, indiquer le montant[1] par sinistre jusqu'à hauteur duquel elle renonce à faire valoir ses droits à l'encontre du détenteur ou de l'utilisateur précédent, même si ceux-ci en sont responsables. Ceci ne s'applique pas en cas de dol ou faute lourde de la part du détenteur ou de l'utilisateur précédent.
 
 27.5 Une EF peut proposer de couvrir un détenteur dans sa propre assurance de responsabilité civile d'exploitation.
 
 27.6 Pour autant que la responsabilité du détenteur ne soit pas couverte dans le cadre des articles 27.4 et 27.5, le détenteur est tenu de justifier d'une assurance de responsabilité civile conformément aux législations nationales.
+
+[1] Il est recommandé aux EF de fixer ce montant à hauteur de 17 000 EUR.
 
 ---
 
@@ -324,12 +326,10 @@ Sauf accord contraire conclu entre les parties, la juridiction compétente est c
 
 ### Article 34 : Langues de rédaction
 
-Le présent contrat est rédigé en français, allemand et anglais, chacune de ces trois versions ayant un caractère obligatoire.
+Le présent contrat est rédigé en anglais, en allemand et en français, chacune des trois versions ayant la même valeur contractuelle.
+
+Les correspondances entre deux membres du CUU de langues nationales différentes doivent être transmises dans une des langues officielles du CUU. Les champs du formulaire de l'annexe 4 doivent ainsi être rédigés dans au moins une de ces trois langues. Les factures peuvent aussi être émises dans la langue nationale du lieu d'émission.
 
 ### Article 35 : Entrée en vigueur
 
 Le présent contrat entre en vigueur le 01.07.2006.
-
-[^1]: A partir du 01.04.2013 le montant devient 850 EUR.
-[^2]: A partir du 01.04.2013 le montant devient 850 EUR.
-[^3]: Il est recommandé aux EF de fixer ce montant à hauteur de 17 000 EUR.

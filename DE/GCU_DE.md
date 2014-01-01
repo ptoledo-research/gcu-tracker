@@ -1,6 +1,6 @@
 # ALLGEMEINER VERTRAG FÜR DIE VERWENDUNG VON GÜTERWAGEN
 
-Ausgabe vom 1. Januar 2013
+Ausgabe vom 1. Januar 2014
 
 ---
 
@@ -183,11 +183,11 @@ In diesem Falle gilt das EVU, das den Wagen übernommen hat, den anderen Vertrag
 
 ### Artikel 19: Behandlung der Schäden
 
-19.1 Das EVU sorgt für die Herstellung der Lauffähigkeit des Wagens nach den Bestimmungen der Anlage 10. Wenn die Kosten den Betrag von 750 EUR[^1] übersteigen, ist vorher, außer bei Bremssohlenwechsel oder bei Anwendung von Anlage 13 durch das EVU, die Zustimmung des Halters einzuholen. Äußert sich der Halter nicht innerhalb von 2 Werktagen (ausgenommen Samstage), wird die Reparatur durchgeführt.
+19.1 Das EVU sorgt für die Herstellung der Lauffähigkeit des Wagens nach den Bestimmungen der Anlage 10. Wenn die Kosten den Betrag von 850 EUR übersteigen, ist vorher, außer bei Bremssohlenwechsel oder bei Anwendung von Anlage 13 durch das EVU, die Zustimmung des Halters einzuholen. Äußert sich der Halter nicht innerhalb von 2 Werktagen (ausgenommen Samstage), wird die Reparatur durchgeführt.
 
 19.2 Wenn die Reparaturkosten die nach Anlage 5 berechnete Entschädigung überschreiten, gilt der Wagen als wirtschaftlich nicht reparabel.
 
-19.3 Wenn die Schäden die Lauffähigkeit des Wagens nicht beeinträchtigen, aber seine Verwendung erschweren, kann das EVU Arbeiten zur Wiederherstellung der Verwendungsfähigkeit bis zu einem Höchstbetrag von 750 EUR1 ohne Zustimmung des Halters ausführen. Das EVU kann durch Vereinbarung mit dem Halter ermächtigt werden, zusätzliche Arbeiten auszuführen.
+19.3 Wenn die Schäden die Lauffähigkeit des Wagens nicht beeinträchtigen, aber seine Verwendung erschweren, kann das EVU Arbeiten zur Wiederherstellung der Verwendungsfähigkeit bis zu einem Höchstbetrag von 850 EUR ohne Zustimmung des Halters ausführen. Das EVU kann durch Vereinbarung mit dem Halter ermächtigt werden, zusätzliche Arbeiten auszuführen.
 
 19.4 Nach Beendigung der Instandsetzungsarbeiten und sofern der Halter keine besonderen Anweisungen erteilt hat, sendet das EVU den Wagen an seinen ursprünglich vorgesehenen Bestimmungsbahnhof.
 
@@ -242,9 +242,9 @@ sofern ihm nicht Verschulden nachgewiesen wird.
 
 22.4 Zur Erleichterung der Schadensabwicklung und um dem normalen Verschleiß der Güterwagen, der Qualität ihrer Instandhaltung und ihrer Verwendung durch Dritte Rechnung zu tragen, wird der Schadenskatalog für Güterwagen gemäß Anlage 12 wie folgt angewendet:
 
-- Schäden, die dem Halter zugeordnet sind, werden vom Halter getragen; unabhängig davon ist der Halter berechtigt, bei Schäden, die den Betrag von 750 EUR[^2] übersteigen, ein EVU in Regress zu nehmen, wenn er dem EVU ein Verschulden an dem Schaden nachweisen kann,
-- Schäden, die den EVU zugeordnet sind und den Betrag von 750 EUR2 nicht übersteigen, werden vom verwendenden EVU getragen,
-- Schäden, die den EVU zugeordnet sind und den Betrag von 750 EUR2 übersteigen, werden nach Artikel 22.1 abgewickelt.
+- Schäden, die dem Halter zugeordnet sind, werden vom Halter getragen; unabhängig davon ist der Halter berechtigt, bei Schäden, die den Betrag von 850 EUR übersteigen, ein EVU in Regress zu nehmen, wenn er dem EVU ein Verschulden an dem Schaden nachweisen kann,
+- Schäden, die den EVU zugeordnet sind und den Betrag von 850 EUR nicht übersteigen, werden vom verwendenden EVU getragen,
+- Schäden, die den EVU zugeordnet sind und den Betrag von 850 EUR übersteigen, werden nach Artikel 22.1 abgewickelt.
 
 ### Artikel 23: Höhe der Entschädigung
 
@@ -278,11 +278,13 @@ Das verwendende EVU oder die Werkstatt als sein Erfüllungsgehilfe stellt dem Ha
 
 27.3 Ist ein Dritter für den Schaden allein oder mitverantwortlich, so werden die Vertragsparteien sich bei der Regulierung des Schadensfalles in erster Linie an den Dritten halten.
 
-27.4 Zur Vereinfachung und Beschleunigung der Abläufe kann das verwendende EVU von einer Kleinschadenregelung Gebrauch machen und in seinen allgemeinen Geschäftsbedingungen einen Betrag[^3] per Schadenereignis nennen, bis zu dem Schäden nicht gegenüber dem Halter oder dem Vorverwender geltend gemacht werden, auch wenn diese für den Schaden verantwortlich sind. Dies gilt nicht, wenn dem Halter oder Vorverwender Vorsatz oder grobe Fahrlässigkeit zur Last fällt.
+27.4 Zur Vereinfachung und Beschleunigung der Abläufe kann das verwendende EVU von einer Kleinschadenregelung Gebrauch machen und in seinen allgemeinen Geschäftsbedingungen einen Betrag[1] per Schadenereignis nennen, bis zu dem Schäden nicht gegenüber dem Halter oder dem Vorverwender geltend gemacht werden, auch wenn diese für den Schaden verantwortlich sind. Dies gilt nicht, wenn dem Halter oder Vorverwender Vorsatz oder grobe Fahrlässigkeit zur Last fällt.
 
 27.5 Ein EVU kann die Mitversicherung von Haltern in seiner Betriebshaftpflichtversicherung ermöglichen.
 
 27.6 Soweit die Haftung des Halters nicht im Rahmen des Artikels 27.4 und 27.5 gedeckt ist, ist der Halter verpflichtet, eine Haftpflichtversicherung entsprechend den nationalen Gesetzgebungen nachzuweisen.
+
+[1] Den EVU wird empfohlen, diesen Betrag auf 17 000 EUR festzulegen.
 
 ---
 
@@ -324,12 +326,10 @@ Haben die Parteien nichts anderes vereinbart, sind die Gerichte am Sitz des Bekl
 
 ### Artikel 34: Sprachen
 
-Dieser Vertrag wird in deutscher, englischer und französischer Sprache abgefasst, wobei jede Fassung gleichermaßen verbindlich ist.
+Der vorliegende Vertrag ist in Englisch, Deutsch und Französisch abgefasst, wobei jede Fassung gleichermaßen verbindlich ist.
+
+Die Korrespondenz zwischen zwei AVV-Parteien mit unterschiedlichen Landessprachen muss in einer der offiziellen AVV-Sprachen erstellt werden. Die Felder des Formulars aus Anlage 4 müssen daher in mindestens einer der drei o.g. Sprachen abgefasst sein. Rechnungen können auch in der Landessprache des Ausgabeortes erstellt werden.
 
 ### Artikel 35: Inkrafttreten
 
 Dieser Vertrag tritt am 01.07.2006 in Kraft.
-
-[^1]: Ab dem 01.04.2013 erhöht sich der Betrag auf 850 EUR
-[^2]: Ab dem 01.04.2013 erhöht sich der Betrag auf 850 EUR
-[^3]: Den EVU wird empfohlen, diesen Betrag auf 17 000 EUR festzulegen.
