@@ -1,6 +1,6 @@
 # GENERAL CONTRACT OF USE FOR WAGONS
 
-Edition dated 1 January 2012
+Edition dated 1 January 2014
 
 ---
 
@@ -34,15 +34,15 @@ Commercial conditions for the use of wagons are outside the scope of this contra
 
 2.1 This contract shall take precedence in international rail traffic over the CUV Uniform Rules (Annex D to the 1999 COTIF) and in domestic rail traffic over any national regulations that may be applicable, to the extent that this is admissible.
 
-2.2 Admission shall be effective from the first day of the following quarter of the year, provided that the application has been received by the GCU Bureau at least one month before.
+2.2 Admission shall be effective from the first day of the following month, provided that the application has been received by the GCU Bureau at least fifteen days before.
 
 2.3 The provisions of this multilateral contract shall apply between the signatories to the extent that they have not concluded other provisions between themselves.
 
-2.4 The GCU Bureau shall publish an updated list of signatories every three months on 1 January, 1 April, 1 July and 1 October of each year.
+2.4 The GCU Bureau shall publish an updated list of signatories (Appendix 1, available on the website at www.gcubureau.org) every month, on the first day of the calendar month in question.
 
 ### Article 3: Termination
 
-3.1 Any signatory may withdraw from this contract at the end of each calendar year subject to notice of at least six months in a written declaration to be sent to the GCU Bureau. Termination and the date from which it becomes effective shall be published by the GCU Bureau together with the quarterly list referred to in Article 2.4.
+3.1 Any signatory may withdraw from this contract at the end of each calendar year subject to notice of at least six months in a written declaration to be sent to the GCU Bureau. Termination and the date from which it becomes effective shall be published monthly by the GCU Bureau together with the list referred to in article 2.4.
 
 3.2 In addition, any signatory having voted against a proposed modification of the contract may withdraw from the contract as of the entering into force of such modification by a written declaration to be sent to the GCU Bureau within six weeks after adoption of the modification by the majority of the signatories.
 
@@ -52,7 +52,7 @@ The parties to the GCU shall adopt an Internal Regulation (Appendix 8) for the f
 
 ### Article 5: Discontinuance of being a signatory
 
-If due amounts of more than 100 EUR owed by a signatory according to section I point 12 of Appendix 8 have been outstanding for more than six months and after an additional request for payment are not paid by the signatory within two months after the request has been sent, the discontinuance of its being a signatory shall be published in the quarterly list of signatories according to article 2.4. From then on it shall be considered to be a third party according to articles 16 and 17.
+If due amounts of more than 100 EUR owed by a signatory according to section I point 12 of Appendix 8 have been outstanding for more than six months and after an additional request for payment are not paid by the signatory within two months after the request has been sent, the discontinuance of its being a signatory shall be published in the monthly list according to article 2.4. From then on it shall be considered to be a third party according to articles 16 and 17.
 
 ### Article 6: in abeyance
 
@@ -67,6 +67,8 @@ If due amounts of more than 100 EUR owed by a signatory according to section I p
 7.2 The keeper must furnish proof to user RUs on request that the maintenance of his wagons is compliant with the legislation in force. For the purposes of this contract and vis-à-vis the other signatories, the keeper is considered to be, and have the responsibilities of, the entity in charge of maintenance for the wagon.
 
 7.3 The keeper must allow the RUs to conduct any inspections on wagons that may be necessary, in particular those referred to in Appendix 9.
+
+7.4 The keeper must provide the impacted user RUs with the information required for safe railway operations in electronic format as soon as possible before the use of new or retrofitted wagons / wagon components. This information shall include the technical data of the wagon and a brief description of any instructions destined for technical inspectors and operational staff. Information is always required if the wagons / components do not comply with Appendix 9 to the GCU.
 
 ### Article 8: Inscriptions and signs on the wagon. Identification of the wagon
 
@@ -128,9 +130,15 @@ Each RU shall handle wagons with care and due diligence and shall carry out the 
 
 14.1 The RU shall execute the instructions given by the keeper for the carriage of empty wagons within the scope of their commercial services offered.
 
-14.2 Empty wagons shall be forwarded under cover of a Wagon Note[*] (see Appendix 3).
+14.2 The documents listed below, included in Appendix 3, shall be used when forwarding empty wagons:
 
-The arrangements for the use of the Wagon Note are set out in the Wagon Note Guide of the CUV (GLW-CUV), published by the International Railway Transport Committee (CIT).
+- wagon note,
+- charges note,
+- subsequent orders,
+- notification of circumstances preventing carriage,
+- notification of circumstances preventing delivery.
+
+The arrangements for handling these documents are set out in the Wagon Note Guide of the CUV (GLW-CUV), published by the International Railway Transport Committee (CIT).
 
 14.3 If the keeper has failed to issue instructions by the time the RU takes the wagon back after unloading at the latest, the RU shall be obliged to send the wagon back to its home station or region or to any other previously agreed station.
 
@@ -175,11 +183,11 @@ In this case, the RU that has accepted the wagon is considered to be its keeper 
 
 ### Article 19: Handling of damage
 
-19.1 The RU shall arrange for the wagon to be put back to running order in accordance with the provisions of Appendix 10. If the cost of repairs is more than 750 EUR, the agreement of the keeper must first be sought, except in the case of brake block replacements or if Appendix 13 is applied by the RU. If the keeper does not respond after 2 working days (not including Saturdays) the repair work shall go ahead.
+19.1 The RU shall arrange for the wagon to be put back to running order in accordance with the provisions of Appendix 10. If the cost of repairs is more than 850 EUR, the agreement of the keeper must first be sought, except in the case of brake block replacements or if Appendix 13 is applied by the RU. If the keeper does not respond after 2 working days (not including Saturdays) the repair work shall go ahead.
 
 19.2 If the cost of repairing the damaged wagon is greater than the compensation calculated according to Appendix 5, the wagon shall be considered beyond repair from an economic point of view.
 
-19.3 When the damage does not affect the wagon's suitability to run, but makes its use difficult, the RU may carry out work to make the wagon fit for use again without the keeper's agreement, up to an amount of 750 EUR. By agreement with the keeper, the RU may be authorised to carry out additional work.
+19.3 When the damage does not affect the wagon's suitability to run, but makes its use difficult, the RU may carry out work to make the wagon fit for use again without the keeper's agreement, up to an amount of 850 EUR. By agreement with the keeper, the RU may be authorised to carry out additional work.
 
 19.4 On completion of the repairs and failing any specific instructions from the keeper, the RU shall forward the wagon to the destination station for which it was initially bound.
 
@@ -234,9 +242,9 @@ provided that it cannot be shown to be at fault.
 
 22.4 To facilitate the handling of damage and take account of the normal wear and tear of the wagon, the quality of its maintenance and its use by third parties, the damage catalogue in Appendix 12 shall be applied as follows:
 
-- damage assigned to the keeper shall be borne by the keeper; independently of this, the keeper may, for damage in excess of 750 EUR, seek recourse against an RU, if he can bring proof that the RU in question was at fault,
-- damage assigned to the RU shall be borne by the user RU up to a maximum of 750 EUR,
-- damage assigned to the RU in excess of 750 EUR shall be handled in accordance with the provisions of Article 22.1.
+- damage assigned to the keeper shall be borne by the keeper; independently of this, the keeper may, for damage in excess of 850 EUR, seek recourse against an RU, if he can bring proof that the RU in question was at fault,
+- damage assigned to the RU shall be borne by the user RU up to a maximum of 850 EUR,
+- damage assigned to the RU in excess of 850 EUR shall be handled in accordance with the provisions of Article 22.1.
 
 ### Article 23: Amount of compensation
 
@@ -318,7 +326,9 @@ Unless otherwise agreed between the parties, the competent jurisdiction shall be
 
 ### Article 34: Languages
 
-This contract is drawn up in English, French and German, each of the three versions being equally binding.
+The present contract exists in English, German and French; each language version has the same contractual value.
+
+Two GCU members with different national languages must carry out their correspondence in one of the official GCU languages. The fields in the form in Appendix 4 must thus be written in at least one of those three languages. Invoices may also be issued in the national language of the place of issue.
 
 ### Article 35: Entry into force
 
