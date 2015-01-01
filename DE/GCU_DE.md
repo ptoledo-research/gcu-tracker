@@ -1,6 +1,6 @@
 # ALLGEMEINER VERTRAG FÜR DIE VERWENDUNG VON GÜTERWAGEN
 
-Ausgabe vom 1. Januar 2014
+Ausgabe vom 1. Januar 2015
 
 ---
 
@@ -154,9 +154,9 @@ Das EVU, das einem Dritten einen Wagen ohne Zustimmung des Halters zur Verfügun
 
 ### Artikel 17: Übernahme von Wagen dritter Halter
 
-Dieser Vertrag gilt auch für Wagen, die nicht dem AVV beigetretenen Haltern gehören und von einem vertraglichen EVU übernommen werden.
+Dieser Vertrag gilt für Wagen, deren Halter nicht dem AVV angehören, sofern diese von einem ersten, dem AVV angehörenden vertraglichen EVU (für Übernahme oder Austausch) akzeptiert wurden.
 
-In diesem Falle gilt das EVU, das den Wagen übernommen hat, den anderen Vertragsparteien gegenüber als Halter des Wagens.
+In diesem Falle gilt das EVU, das den Wagen übernommen hat, für diesen Lauf und die anschließende leere Rückführung den anderen AVV-Parteien gegenüber als Halter des Wagens. Dies wird im CUV-Wagenbrief entsprechend vermerkt.
 
 ---
 
@@ -191,7 +191,9 @@ In diesem Falle gilt das EVU, das den Wagen übernommen hat, den anderen Vertrag
 
 19.4 Nach Beendigung der Instandsetzungsarbeiten und sofern der Halter keine besonderen Anweisungen erteilt hat, sendet das EVU den Wagen an seinen ursprünglich vorgesehenen Bestimmungsbahnhof.
 
-19.5 In allen Fällen, in denen das EVU die Instandsetzungsarbeiten in Anwendung der Bestimmungen der Anlage 10 oder der Anlage 13 selbst ausführt oder ausführen lässt, muss es dies mit der gebotenen Sorgfalt tun und auf zugelassene Werkstätten und/oder Mitarbeiter zurückgreifen und zugelassene Materialien verwenden. Das EVU muss den Halter über die ausgeführten Arbeiten unterrichten.
+19.5 In allen Fällen, in denen das EVU die Instandsetzungsarbeiten in Anwendung der Bestimmungen der Anlage 10 oder der Anlage 13 selbst ausführt oder ausführen lässt, muss es dies mit der gebotenen Sorgfalt tun und auf zugelassene Werkstätten und/oder Mitarbeiter zurückgreifen und zugelassene Materialien verwenden.
+
+Zugelassene Werkstätten und/oder Mitarbeiter bedeutet, dass das EVU für die Instandsetzungsarbeiten gemäß Anlage 10 Werkstätten und/oder Mitarbeiter beauftragt, welche mittels „Safety Management System“ des EVU abgesichert sind.
 
 19.6 Das Ersatzeilmanagement ist in Anlage 7 geregelt.
 

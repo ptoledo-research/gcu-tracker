@@ -1,6 +1,6 @@
 # CONTRAT UNIFORME D'UTILISATION DES WAGONS
 
-Edition du 1 janvier 2014
+Edition du 1 janvier 2015
 
 ---
 
@@ -154,9 +154,9 @@ L'EF qui confie un wagon à un tiers sans y avoir été autorisé par le détent
 
 ### Article 17 : Acceptation de wagons de détenteurs tiers
 
-Le présent contrat s'applique également aux wagons appartenant à des détenteurs non adhérant au CUU et acceptés par une EF adhérente.
+Le présent contrat s'applique aux wagons de détenteurs non adhérents au CUU, à partir du moment où ils ont été acceptés, à la remise ou à l'échange, par une première EF adhérente.
 
-Dans ce cas, l'EF qui a accepté le wagon est considérée comme détenteur de celui-ci vis-à-vis des autres parties au contrat.
+Dans ce cas, l'EF qui a accepté le wagon est considérée comme détenteur de celui-ci vis-à-vis des autres parties au CUU, pour ce parcours, et pour celui du retour à vide qui lui fait suite. Une mention correspondante est portée en lettre wagon CUV.
 
 ---
 
@@ -191,7 +191,9 @@ Dans ce cas, l'EF qui a accepté le wagon est considérée comme détenteur de c
 
 19.4 A la fin des travaux de remise en état, et à défaut d'instructions particulières données par le détenteur, l'EF achemine le wagon vers sa gare destinataire initialement prévue.
 
-19.5 Dans tous les cas dans lesquels l'EF effectue ou fait effectuer d'elle-même des travaux de réparation en appliquant les dispositions de l'Annexe 10 ou de l'Annexe 13, elle le fait avec tout le soin qui s'impose en recourant à des ateliers et/ou à du personnel agréés et en utilisant des matériaux homologués. L'EF remet au détenteur une information sur le détail des travaux effectués.
+19.5 Dans tous les cas dans lesquels l'EF effectue ou fait effectuer d'elle-même des travaux de réparation en appliquant les dispositions de l'Annexe 10 ou de l'Annexe 13, elle le fait avec tout le soin qui s'impose en recourant à des ateliers et/ou à du personnel agréés et en utilisant des matériaux homologués.
+
+Ateliers et / ou personnel agréés signifient que l'EF fait appel pour les travaux de réparation selon l'Annexe 10 à des ateliers et / ou du personnel qui sont couverts par le « Safety Management System » de l'EF.
 
 19.6 La gestion des pièces de rechange est réglée dans l'Annexe 7.
 
