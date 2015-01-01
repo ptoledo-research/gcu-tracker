@@ -1,6 +1,6 @@
 # GENERAL CONTRACT OF USE FOR WAGONS
 
-Edition dated 1 January 2014
+Edition dated 1 January 2015
 
 ---
 
@@ -154,9 +154,9 @@ An RU that hands over a wagon to a third party without the authorization of the 
 
 ### Article 17: Acceptance of wagons from third party keepers
 
-This contract shall also apply to wagons belonging to keepers that are not signatories of the GCU but are accepted by a signatory RU.
+The present contract shall apply to wagons whose keepers are not GCU signatories from the moment they are accepted by a signatory RU as part of a handover or exchange.
 
-In this case, the RU that has accepted the wagon is considered to be its keeper vis-à-vis the other parties to the contract.
+In such cases, the RU which accepts the wagon is considered as its keeper vis-à-vis the other parties to the GCU for this run and for the empty return run following it. This is to be indicated in the CUV wagon note.
 
 ---
 
@@ -191,7 +191,9 @@ In this case, the RU that has accepted the wagon is considered to be its keeper 
 
 19.4 On completion of the repairs and failing any specific instructions from the keeper, the RU shall forward the wagon to the destination station for which it was initially bound.
 
-19.5 In all cases where the RU carries out - or arranges to have carried out - repair work in application of the provisions of Appendix 10 or Appendix 13, it shall do so with all due care, making use of approved workshops and/or staff and approved materials. The RU shall provide detailed information of the work carried out to the keeper.
+19.5 In all cases where the RU carries out - or arranges to have carried out - repair work in application of the provisions of Appendix 10 or Appendix 13, it shall do so with all due care, making use of approved workshops and/or staff and approved materials.
+
+Approved workshops and/or staff mean that an RU has requested repair work in accordance with Appendix 10 from workshops and/or staff covered by the "safety management system" of the RU.
 
 19.6 Management of spare parts is covered in Appendix 7.
 
