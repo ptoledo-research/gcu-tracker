@@ -138,7 +138,11 @@ Chaque EF traite les wagons avec soin et en bon père de famille et effectue les
 - avis d'empêchement à l'acheminement,
 - avis d'empêchement à la remise.
 
-Les modalités relatives au traitement de ces documents sont contenues dans le Guide lettre wagon CUV (GLW-CUV), édité par le Comité international des transports ferroviaires (CIT).
+Ces documents peuvent être établis sous forme papier ou d'enregistrement électronique.
+
+Le procédé convenu entre les parties au contrat d'utilisation pour l'établissement de ces documents sous forme électronique doit garantir l'intégrité et la fiabilité des indications qu'ils contiennent à compter du moment où ils ont été établis. Le procédé convenu entre les parties au contrat d'utilisation pour compléter ou modifier la lettre wagon électronique doit permettre de détecter les modifications apportées. Il doit également permettre de préserver les indications originales contenues dans la lettre wagon électronique. La lettre wagon électronique doit être authentifiée. L'authentification peut être effectuée au moyen d'une signature électronique ou d'un autre procédé approprié.
+
+Les modalités relatives au traitement de ces documents sous forme papier ou d'enregistrement électronique sont contenues dans le Guide lettre wagon CUV (GLW-CUV), édité par le Comité international des transports ferroviaires (CIT).
 
 14.3 A défaut d'instructions données par le détenteur au plus tard lors de la reprise, par l'EF, du wagon déchargé, celle-ci est obligée de renvoyer le wagon sur sa gare ou zone d'attache ou sur toute autre gare convenue préalablement.
 

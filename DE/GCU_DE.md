@@ -138,7 +138,11 @@ Jedes EVU hat die Wagen sorgfältig und pfleglich zu behandeln und die vorgeschr
 - Benachrichtigung über ein Beförderungshindernis,
 - Benachrichtigung über ein Übergabehindernis
 
-Die Behandlungsmodalitäten dieser Dokumente sind in dem vom Internationalen Eisenbahntransportkomitee (CIT) herausgegebenen Handbuch CUV-Wagenbrief (GLW-CUV) enthalten.
+Diese Dokumente können in Papierform oder elektronischer Form erstellt werden.
+
+Der Frachtbrief und die beigegebenen Begleitdokumente sind in elektronischen Datenaufzeichnungen zu erstellen. Das Verfahren, das zwischen den Parteien des Beförderungsvertrages vereinbart wird, um den elektronischen Frachtbrief und die beigegebenen elektronischen Begleitdokumente zu erstellen, muss gewährleisten, dass die darin enthaltenen Angaben vom Zeitpunkt der Ausstellung vollständig und unversehrt sind. Das Verfahren, das zwischen den Parteien des Beförderungsvertrages vereinbart wird, um den elektronischen Frachtbrief zu ergänzen oder zu ändern, muss die vorgenommenen Veränderungen erkenntlich machen. Desgleichen muss es auch die ursprünglichen Angaben, die im elektronischen Frachtbrief enthalten sind, erhalten können. Der elektronische Frachtbrief ist zu authentifizieren. Die Authentifizierung kann durch die elektronische Signatur oder ein anderes geeignetes Verfahren erfolgen.
+
+Die Behandlungsmodalitäten dieser Dokumente in Papierform oder in elektronischer Form sind in dem vom Internationalen Eisenbahntransportkomitee (CIT) herausgegebenen Handbuch CUV-Wagenbrief (GLW-CUV) enthalten.
 
 14.3 Hat der Halter nicht spätestens bis zur Rücknahme eines entladenen Wagens durch das EVU Anweisungen erteilt, ist das EVU verpflichtet, den Wagen an seinen Heimatbahnhof oder eine geographische Zone oder an einen im Voraus vereinbarten Bahnhof zurückzusenden.
 
