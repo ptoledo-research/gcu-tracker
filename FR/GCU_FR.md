@@ -160,7 +160,7 @@ L'EF qui confie un wagon à un tiers sans y avoir été autorisé par le détent
 
 Le présent contrat s'applique aux wagons de détenteurs non adhérents au CUU, à partir du moment où ils ont été acceptés, à la remise ou à l'échange, par une première EF adhérente.
 
-Dans ce cas, l'EF qui a accepté le wagon est considérée comme détenteur de celui-ci vis-à-vis des autres parties au CUU, pour ce parcours, et pour celui du retour à vide qui lui fait suite. Une mention correspondante est portée en lettre wagon CUV.
+Dans ce cas, l'EF qui a accepté le wagon est considérée comme détenteur de celui-ci vis-à-vis des autres parties au CUU, pour ce parcours, et pour celui du retour à vide qui lui fait suite. Une mention correspondante est portée en lettre wagon CUU.
 
 ---
 
