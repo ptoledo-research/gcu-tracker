@@ -1,6 +1,6 @@
 # CONTRAT UNIFORME D'UTILISATION DES WAGONS
 
-Edition du 1 janvier 2015
+Edition du 1 janvier 2016
 
 ---
 
@@ -138,7 +138,11 @@ Chaque EF traite les wagons avec soin et en bon père de famille et effectue les
 - avis d'empêchement à l'acheminement,
 - avis d'empêchement à la remise.
 
-Les modalités relatives au traitement de ces documents sont contenues dans le Guide lettre wagon CUV (GLW-CUV), édité par le Comité international des transports ferroviaires (CIT).
+Ces documents peuvent être établis sous forme papier ou d'enregistrement électronique.
+
+Le procédé convenu entre les parties au contrat d'utilisation pour l'établissement de ces documents sous forme électronique doit garantir l'intégrité et la fiabilité des indications qu'ils contiennent à compter du moment où ils ont été établis. Le procédé convenu entre les parties au contrat d'utilisation pour compléter ou modifier la lettre wagon électronique doit permettre de détecter les modifications apportées. Il doit également permettre de préserver les indications originales contenues dans la lettre wagon électronique. La lettre wagon électronique doit être authentifiée. L'authentification peut être effectuée au moyen d'une signature électronique ou d'un autre procédé approprié.
+
+Les modalités relatives au traitement de ces documents sous forme papier ou d'enregistrement électronique sont contenues dans le Guide lettre wagon CUV (GLW-CUV), édité par le Comité international des transports ferroviaires (CIT).
 
 14.3 A défaut d'instructions données par le détenteur au plus tard lors de la reprise, par l'EF, du wagon déchargé, celle-ci est obligée de renvoyer le wagon sur sa gare ou zone d'attache ou sur toute autre gare convenue préalablement.
 
@@ -156,7 +160,7 @@ L'EF qui confie un wagon à un tiers sans y avoir été autorisé par le détent
 
 Le présent contrat s'applique aux wagons de détenteurs non adhérents au CUU, à partir du moment où ils ont été acceptés, à la remise ou à l'échange, par une première EF adhérente.
 
-Dans ce cas, l'EF qui a accepté le wagon est considérée comme détenteur de celui-ci vis-à-vis des autres parties au CUU, pour ce parcours, et pour celui du retour à vide qui lui fait suite. Une mention correspondante est portée en lettre wagon CUV.
+Dans ce cas, l'EF qui a accepté le wagon est considérée comme détenteur de celui-ci vis-à-vis des autres parties au CUU, pour ce parcours, et pour celui du retour à vide qui lui fait suite. Une mention correspondante est portée en lettre wagon CUU.
 
 ---
 
@@ -191,9 +195,7 @@ Dans ce cas, l'EF qui a accepté le wagon est considérée comme détenteur de c
 
 19.4 A la fin des travaux de remise en état, et à défaut d'instructions particulières données par le détenteur, l'EF achemine le wagon vers sa gare destinataire initialement prévue.
 
-19.5 Dans tous les cas dans lesquels l'EF effectue ou fait effectuer d'elle-même des travaux de réparation en appliquant les dispositions de l'Annexe 10 ou de l'Annexe 13, elle le fait avec tout le soin qui s'impose en recourant à des ateliers et/ou à du personnel agréés et en utilisant des matériaux homologués.
-
-Ateliers et / ou personnel agréés signifient que l'EF fait appel pour les travaux de réparation selon l'Annexe 10 à des ateliers et / ou du personnel qui sont couverts par le « Safety Management System » de l'EF.
+19.5 Dans tous les cas dans lesquels l'EF effectue elle-même ou fait effectuer des travaux de réparation en appliquant les dispositions de l'Annexe 10 ou de l'Annexe 13, elle le fait avec tout le soin qui s'impose en recourant à des ateliers et/ou à du personnel agréés et en utilisant des matériaux homologués. L'EF ou son auxiliaire d'exécution remet au détenteur une information sur le détail des travaux effectués, en utilisant la codification de l'annexe 10, appendice 6.
 
 19.6 La gestion des pièces de rechange est réglée dans l'Annexe 7.
 

@@ -1,6 +1,6 @@
 # GENERAL CONTRACT OF USE FOR WAGONS
 
-Edition dated 1 January 2015
+Edition dated 1 January 2016
 
 ---
 
@@ -138,7 +138,11 @@ Each RU shall handle wagons with care and due diligence and shall carry out the 
 - notification of circumstances preventing carriage,
 - notification of circumstances preventing delivery.
 
-The arrangements for handling these documents are set out in the Wagon Note Guide of the CUV (GLW-CUV), published by the International Railway Transport Committee (CIT).
+These documents may be issued in paper format or recorded electronically.
+
+The procedure agreed on among parties to the contract of use for issuing these documents in electronic format must ensure the integrity and reliability of the information they contain as of the moment they are issued. The procedure agreed on among parties to the contract of use for completing or amending the electronic wagon note must ensure amendments are identifiable. It must also ensure that the original information contained in the electronic wagon note is preserved. The electronic wagon note must be authenticated. Authentication must take the form of an electronic signature or other suitable procedure.
+
+The arrangements for handling these documents in paper or electronic format are set out in the Wagon Note Guide of the CUV (GLW-CUV), published by the International Railway Transport Committee (CIT).
 
 14.3 If the keeper has failed to issue instructions by the time the RU takes the wagon back after unloading at the latest, the RU shall be obliged to send the wagon back to its home station or region or to any other previously agreed station.
 
@@ -191,9 +195,7 @@ In such cases, the RU which accepts the wagon is considered as its keeper vis-à
 
 19.4 On completion of the repairs and failing any specific instructions from the keeper, the RU shall forward the wagon to the destination station for which it was initially bound.
 
-19.5 In all cases where the RU carries out - or arranges to have carried out - repair work in application of the provisions of Appendix 10 or Appendix 13, it shall do so with all due care, making use of approved workshops and/or staff and approved materials.
-
-Approved workshops and/or staff mean that an RU has requested repair work in accordance with Appendix 10 from workshops and/or staff covered by the "safety management system" of the RU.
+19.5 In all cases where the RU carries out - or arranges to have carried out - repair work in application of the provisions of Appendix 10 or Appendix 13, it shall do so with all due care, making use of approved workshops and/or staff and approved materials. The RU or its auxiliary performing the work shall provide detailed information of the work carried out, using the codes supplied in Appendix 10, Annexe 6.
 
 19.6 Management of spare parts is covered in Appendix 7.
 
