@@ -1,6 +1,6 @@
 # ALLGEMEINER VERTRAG FÜR DIE VERWENDUNG VON GÜTERWAGEN
 
-Ausgabe vom 1. Januar 2015
+Ausgabe vom 1. Januar 2016
 
 ---
 
@@ -138,7 +138,11 @@ Jedes EVU hat die Wagen sorgfältig und pfleglich zu behandeln und die vorgeschr
 - Benachrichtigung über ein Beförderungshindernis,
 - Benachrichtigung über ein Übergabehindernis
 
-Die Behandlungsmodalitäten dieser Dokumente sind in dem vom Internationalen Eisenbahntransportkomitee (CIT) herausgegebenen Handbuch CUV-Wagenbrief (GLW-CUV) enthalten.
+Diese Dokumente können in Papierform oder elektronischer Form erstellt werden.
+
+Der Wagenbrief und die beigegebenen Begleitdokumente sind in elektronischen Datenaufzeichnungen zu erstellen. Das Verfahren, das zwischen den Parteien des Beförderungsvertrages vereinbart wird, um den elektronischen Wagenbrief und die beigegebenen elektronischen Begleitdokumente zu erstellen, muss gewährleisten, dass die darin enthaltenen Angaben vom Zeitpunkt der Ausstellung vollständig und unversehrt sind. Das Verfahren, das zwischen den Parteien des Beförderungsvertrages vereinbart wird, um den elektronischen Wagenbrief zu ergänzen oder zu ändern, muss die vorgenommenen Veränderungen erkenntlich machen. Desgleichen muss es auch die ursprünglichen Angaben, die im elektronischen Wagenbrief enthalten sind, erhalten können. Der elektronische Wagenbrief ist zu authentifizieren. Die Authentifizierung kann durch die elektronische Signatur oder ein anderes geeignetes Verfahren erfolgen.
+
+Die Behandlungsmodalitäten dieser Dokumente in Papierform oder in elektronischer Form sind in dem vom Internationalen Eisenbahntransportkomitee (CIT) herausgegebenen Handbuch CUV-Wagenbrief (GLW-CUV) enthalten.
 
 14.3 Hat der Halter nicht spätestens bis zur Rücknahme eines entladenen Wagens durch das EVU Anweisungen erteilt, ist das EVU verpflichtet, den Wagen an seinen Heimatbahnhof oder eine geographische Zone oder an einen im Voraus vereinbarten Bahnhof zurückzusenden.
 
@@ -191,9 +195,7 @@ In diesem Falle gilt das EVU, das den Wagen übernommen hat, für diesen Lauf un
 
 19.4 Nach Beendigung der Instandsetzungsarbeiten und sofern der Halter keine besonderen Anweisungen erteilt hat, sendet das EVU den Wagen an seinen ursprünglich vorgesehenen Bestimmungsbahnhof.
 
-19.5 In allen Fällen, in denen das EVU die Instandsetzungsarbeiten in Anwendung der Bestimmungen der Anlage 10 oder der Anlage 13 selbst ausführt oder ausführen lässt, muss es dies mit der gebotenen Sorgfalt tun und auf zugelassene Werkstätten und/oder Mitarbeiter zurückgreifen und zugelassene Materialien verwenden.
-
-Zugelassene Werkstätten und/oder Mitarbeiter bedeutet, dass das EVU für die Instandsetzungsarbeiten gemäß Anlage 10 Werkstätten und/oder Mitarbeiter beauftragt, welche mittels „Safety Management System“ des EVU abgesichert sind.
+19.5 In allen Fällen, in denen das EVU die Instandsetzungsarbeiten in Anwendung der Bestimmungen der Anlage 10 oder der Anlage 13 selbst ausführt oder ausführen lässt, muss es dies mit der gebotenen Sorgfalt tun und auf zugelassene Werkstätten und/oder Mitarbeiter zurückgreifen und zugelassene Materialien verwenden. Das EVU oder sein Erfüllungsgehilfe muss den Halter über die ausgeführten Arbeiten, unter Verwendung der Codierung laut Anlage 10, Anhang 6, unterrichten.
 
 19.6 Das Ersatzeilmanagement ist in Anlage 7 geregelt.
 
