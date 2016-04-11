@@ -146,11 +146,15 @@ The arrangements for handling these documents in paper or electronic format are 
 
 14.3 If the keeper has failed to issue instructions by the time the RU takes the wagon back after unloading at the latest, the RU shall be obliged to send the wagon back to its home station or region or to any other previously agreed station.
 
-### Article 15: Information to be supplied to the keeper
+### Article 15: Information to be supplied to the keeper (applicable until 31/03/2017)
 
 15.1 The user RU shall provide the keeper with all the information necessary for operation and maintenance of the wagons.
 
 15.2 The RUs shall provide the keepers of the wagons they use with information from their operating and data recording systems on the kilometric performance actually carried out by the wagons.
+
+### Article 15: Information to be supplied to the keeper (applicable as from 1/04/2017)
+
+User RUs shall supply the keeper with information on the use of his wagons in a timely manner, in accordance with the national and international laws and regulations in force.
 
 ### Article 16: Handover of a wagon to third parties
 

@@ -146,11 +146,15 @@ Die Behandlungsmodalitäten dieser Dokumente in Papierform oder in elektronische
 
 14.3 Hat der Halter nicht spätestens bis zur Rücknahme eines entladenen Wagens durch das EVU Anweisungen erteilt, ist das EVU verpflichtet, den Wagen an seinen Heimatbahnhof oder eine geographische Zone oder an einen im Voraus vereinbarten Bahnhof zurückzusenden.
 
-### Artikel 15: Informationen an den Halter
+### Artikel 15: Informationen an den Halter (Gültig bis zum 31.03.2017)
 
 15.1 Das verwendende EVU liefert dem Halter Informationen, die für den Betrieb und die Instandhaltung der Wagen erforderlich sind.
 
 15.2 Die EVU liefern den Haltern der von ihnen verwendeten Wagen im Rahmen ihrer jeweiligen Betriebs- und Erfassungssysteme Informationen über die tatsächliche Laufleistung der Wagen.
+
+### Artikel 15: Informationen an den Halter (Gültig ab 01.04.2017)
+
+Die verwendenden EVU übermitteln dem Halter rechtzeitig die Informationen zum Betrieb seiner Wagen, gemäß den geltenden nationalen und internationalen Gesetzen und Vorschriften.
 
 ### Artikel 16: Übergabe eines Wagens an Dritte
 
