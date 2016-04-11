@@ -146,11 +146,15 @@ Les modalités relatives au traitement de ces documents sous forme papier ou d'e
 
 14.3 A défaut d'instructions données par le détenteur au plus tard lors de la reprise, par l'EF, du wagon déchargé, celle-ci est obligée de renvoyer le wagon sur sa gare ou zone d'attache ou sur toute autre gare convenue préalablement.
 
-### Article 15 : Informations à fournir au détenteur
+### Article 15 : Informations à fournir au détenteur (applicable jusqu'au 31/03/2017)
 
 15.1 L'EF utilisatrice fournit au détenteur les informations nécessaires à l'exploitation et à l'entretien des wagons.
 
 15.2 Les EF fournissent aux détenteurs des wagons qu'elles utilisent, dans le cadre de leurs systèmes d'exploitation et de saisie, des informations relatives au kilométrage parcouru par les wagons.
+
+### Article 15 : Informations à fournir au détenteur (applicable à partir de 01/04/2017)
+
+Les EF utilisatrices doivent en temps voulu fournir au détenteur les informations sur l'utilisation de ses wagons, conformément aux lois et règlementations nationales et internationales en vigueur.
 
 ### Article 16 : Remise d'un wagon à des tiers
 
