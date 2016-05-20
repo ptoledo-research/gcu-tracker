@@ -62,9 +62,13 @@ If due amounts of more than 100 EUR owed by a signatory according to section I p
 
 ### Article 7: Technical admission and maintenance of wagons
 
-7.1 The keeper shall ensure that his wagons are technically admitted[*] in accordance with the European legislation in force and that they remain so throughout the period of their use.
+7.1 The keeper shall ensure that his wagons are technically admitted[*] in accordance with the national and international laws and regulations in force at the time of admission and that they remain technically admitted throughout the period of their use.
 
-7.2 The keeper must furnish proof to user RUs on request that the maintenance of his wagons is compliant with the legislation in force. For the purposes of this contract and vis-à-vis the other signatories, the keeper is considered to be, and have the responsibilities of, the entity in charge of maintenance for the wagon.
+7.2 The keeper shall ensure that his wagons are maintained in accordance with the laws, regulations and mandatory standards in force. In particular, he shall appoint a certified Entity in Charge of Maintenance (ECM) and ensure that the latter performs all of its assigned tasks.
+
+Upon request, the keeper shall make available to any user RU without delay reliable information about maintenance (including Maintenance File and Maintenance Record File) and restrictions affecting operations, necessary and sufficient to support safe operations.
+
+For the purposes of this contract and vis-à-vis the other signatories, the keeper is considered to be, and have the responsibilities of, the ECM for his wagons.
 
 7.3 The keeper must allow the RUs to conduct any inspections on wagons that may be necessary, in particular those referred to in Appendix 9.
 
@@ -280,19 +284,15 @@ The user RU or workshop acting as its auxiliary shall invoice the cost of repair
 
 ### Article 27: Principle of liability
 
-27.1 The keeper or a previous user subject to this contract shall be liable for damage caused by the wagon when they can be shown to be at fault. The liable party shall indemnify the user RU against any third party claims if the user RU is not at fault.
+27.1 The keeper or a previous user subject to this contract shall be liable for damage caused by the wagon when they can be shown to be at fault. The keeper shall be presumed to be at fault if he has not correctly fulfilled his duties as these arise from Article 7, unless this breach of duty did not cause or contribute to the damage.
 
-27.2 Where the user RU is partly responsible, the compensation shall be borne by each party in proportion to its respective share of responsibility.
+27.2 The liable party shall indemnify the user RU against any third party claims if the user RU is not at fault.
 
-27.3 When a third party is responsible or partly responsible for the damage, the parties to the contract shall claim compensation for the damage primarily from this third party.
+27.3 Where the user RU is partly responsible, the compensation shall be borne by each party in proportion to its respective share of responsibility.
 
-27.4 To simplify and speed up the procedure in cases of less significant damage, the user RU may, in its general conditions of sale, specify an amount[1] per occurrence of damage up to which it will waive it rights vis-à-vis the keeper or the previous user even when they are at fault. This shall not apply in cases of wrongful intend or gross negligence on the part of the keeper or previous user.
+27.4 When a third party is responsible or partly responsible for the damage, the parties to the contract shall claim compensation for the damage primarily from this third party. In particular the signatory which has a contract with the third party shall pursue the claim vis-à-vis the third party as a matter of priority.
 
-27.5 An RU may propose to co-insure a keeper under its own civil liability insurance.
-
-27.6 Where the liability of the keeper is not covered under Articles 27.4 and 27.5, the keeper shall be required to provide proof of civil liability insurance in accordance with national legislations.
-
-[1] It is recommended that RUs set this amount at 17 000 EUR.
+27.5 Upon request, the keeper shall be required to provide proof of his civil liability insurance in accordance with applicable laws.
 
 ---
 
