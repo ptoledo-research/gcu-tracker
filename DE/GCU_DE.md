@@ -62,11 +62,15 @@ Wenn eine Vertragspartei mit der Bezahlung der nach Anlage 8, Abschnitt I Ziffer
 
 ### Artikel 7: Technische Zulassung und Instandhaltung der Wagen
 
-7.1 Der Halter hat dafür zu sorgen, dass seine Wagen nach den geltenden europäischen Vorschriften technisch zugelassen[*] sind und während ihrer Einsatzzeit technisch zugelassen bleiben.
+7.1 Der Halter hat dafür zu sorgen, dass seine Wagen den zum Zeitpunkt der Zulassung geltenden nationalen und internationalen Gesetzen und Vorschriften technisch zugelassen[*] sind und während ihrer Einsatzzeit technisch zugelassen bleiben.
 
-7.2 Der Halter hat den verwendenden EVU auf Verlangen den Nachweis zu erbringen, dass die Instandhaltung seiner Wagen den geltenden Regelwerken entspricht. Für Zwecke dieses Vertrages und gegenüber den übrigen Vertragsparteien wird der Halter eines Wagens als die für die Instandhaltung des Wagens zuständige Stelle angesehen und hat deren Verantwortlichkeiten.
+7.2 Der Halter hat dafür zu sorgen, dass seine Wagen entsprechend den geltenden Gesetzen, Vorschriften und verbindlichen Normen instand gehalten werden. Er hat insbesondere eine zertifizierte für die Instandhaltung zuständige Stelle (ECM) zu bestimmen und sicherzustellen, dass die ECM alle ihr obliegenden Aufgaben erledigt.
 
-7.3 Der Halter ermächtigt die EVU, alle erforderlichen Kontrollen, insbesondere die in Anlage 9 vorgesehenen, an seinen Wagen vorzunehmen.
+Der Halter stellt den verwendenden EVU auf Verlangen unverzüglich verlässliche Informationen über Instandhaltung (einschließlich Instandhaltungsunterlagen und Instandhaltungsnachweis) und Betriebsbeschränkungen zur Verfügung, die für den sicheren Betrieb notwendig und ausreichend sind.
+
+Für die Zwecke dieses Vertrages und gegenüber den übrigen Vertragsparteien wird der Halter als die ECM für seine Wagen angesehen und hat deren Verantwortlichkeiten.
+
+7.3 Der Halter gestattet den EVU, alle erforderlichen Kontrollen, insbesondere die in Anlage 9 vorgesehenen, an seinen Wagen vorzunehmen.
 
 7.4 Der Halter muss rechtzeitig vor dem Einsatz neuer oder umgebauter Güterwagen / Komponenten an Güterwagen den betroffenen Verwendern die für den sicheren Eisenbahnbetrieb nötigen Informationen in elektronischer Form bereitstellen. Diese Informationen umfassen die technischen Daten des Wagens, die Kurzbeschreibung von allfälligen Handlungsanweisungen für den Technischen Wagendienst und den Betrieb. Nötig sind die Informationen immer dann, wenn die Güterwagen /Komponenten nicht der Anlage 9 AVV entsprechen.
 
@@ -280,19 +284,15 @@ Das verwendende EVU oder die Werkstatt als sein Erfüllungsgehilfe stellt dem Ha
 
 ### Artikel 27: Haftungsprinzip
 
-27.1 Der Halter oder ein diesem Vertrag unterliegender Vorverwender des Wagens haftet für die durch den Wagen verursachten Schäden, sofern ihn ein Verschulden trifft. Der Schuldige stellt das verwendende EVU von Ansprüchen Dritter frei, wenn das verwendende EVU kein Verschulden trifft.
+27.1 Der Halter oder ein diesem Vertrag unterliegender Vorverwender des Wagens haftet für die durch den Wagen verursachten Schäden, sofern ihn ein Verschulden trifft. Ein Verschulden des Halters wird vermutet, wenn er seine Pflichten aus Artikel 7 nicht ordnungsgemäß erfüllt hat, es sei denn, dass die Pflichtverletzung den Schaden nicht verursacht oder nicht mitverursacht hat.
 
-27.2 Bei Mitverschulden des verwendenden EVU wird die Entschädigung von den Verantwortlichen gemäß ihrem jeweiligen Anteil an der Schadensverursachung getragen.
+27.2 Der Schuldige stellt das verwendende EVU von Ansprüchen Dritter frei, wenn das verwendende EVU kein Verschulden trifft.
 
-27.3 Ist ein Dritter für den Schaden allein oder mitverantwortlich, so werden die Vertragsparteien sich bei der Regulierung des Schadensfalles in erster Linie an den Dritten halten.
+27.3 Bei Mitverschulden des verwendenden EVU wird die Entschädigung von den Verantwortlichen gemäß ihrem jeweiligen Anteil an der Schadensverursachung getragen.
 
-27.4 Zur Vereinfachung und Beschleunigung der Abläufe kann das verwendende EVU von einer Kleinschadenregelung Gebrauch machen und in seinen allgemeinen Geschäftsbedingungen einen Betrag[1] per Schadenereignis nennen, bis zu dem Schäden nicht gegenüber dem Halter oder dem Vorverwender geltend gemacht werden, auch wenn diese für den Schaden verantwortlich sind. Dies gilt nicht, wenn dem Halter oder Vorverwender Vorsatz oder grobe Fahrlässigkeit zur Last fällt.
+27.4 Ist ein Dritter für den Schaden allein oder mitverantwortlich, so werden die Vertragsparteien sich bei der Regulierung des Schadensfalles in erster Linie an den Dritten halten. Insbesondere wird die Vertragspartei, die einen Vertrag mit dem Dritten hat, Schadensersatzansprüche vorrangig gegenüber dem Dritten geltend machen.
 
-27.5 Ein EVU kann die Mitversicherung von Haltern in seiner Betriebshaftpflichtversicherung ermöglichen.
-
-27.6 Soweit die Haftung des Halters nicht im Rahmen des Artikels 27.4 und 27.5 gedeckt ist, ist der Halter verpflichtet, eine Haftpflichtversicherung entsprechend den nationalen Gesetzgebungen nachzuweisen.
-
-[1] Den EVU wird empfohlen, diesen Betrag auf 17 000 EUR festzulegen.
+27.5 Der Halter ist verpflichtet, auf Verlangen das Bestehen einer Haftpflichtversicherung entsprechend den geltenden Gesetzen nachzuweisen.
 
 ---
 

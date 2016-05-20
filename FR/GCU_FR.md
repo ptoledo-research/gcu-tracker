@@ -62,9 +62,11 @@ Un contractant qui, au bout de 6 mois et après s'être vu adresser un rappel de
 
 ### Article 7 : Admission technique et maintenance des wagons
 
-7.1 Le détenteur veille à ce que ses wagons soient admis techniquement[*] conformément à la réglementation européenne en vigueur et le restent durant toute leur utilisation.
+7.1 Le détenteur veille à ce que ses wagons soient admis techniquement[*] conformément aux lois et réglementations nationales et internationales en vigueur au moment de l'admission et restent techniquement admis tout au long de leur utilisation.
 
-7.2 Le détenteur doit apporter la preuve aux EF utilisatrices qui le demandent que la maintenance de ses wagons est conforme à la réglementation en vigueur. Pour les besoins du présent contrat et vis-à-vis des autres contractants, le détenteur est considéré comme étant l'entité chargée de l'entretien du wagon, et comme en exerçant les responsabilités.
+7.2 Le détenteur veille à ce que ses wagons soient entretenus conformément aux lois, réglementations et aux normes obligatoires en vigueur. Il doit en particulier désigner une entité chargée de l'entretien certifiée(ECE) et s'assurer que celle-ci assume toutes les tâches qui lui sont conférées.
+
+Le détenteur doit remettre sans délai aux EF utilisatrices qui le demandent des informations fiables concernant la maintenance (y compris le « dossier d'entretien » et le « registre d'entretien exécuté ») et les restrictions d'utilisation, nécessaires et suffisantes pour garantir la sécurité d'exploitation. Pour les besoins du présent contrat et vis-à-vis des autres contractants, le détenteur est considéré comme étant l'ECE de ses wagons, et comme en exerçant les responsabilités.
 
 7.3 Le détenteur doit permettre aux EF d'effectuer toutes opérations de contrôle nécessaires sur ses wagons, notamment celles prévues par l'Annexe 9.
 
@@ -280,19 +282,15 @@ L'EF utilisatrice ou l'atelier en tant que son auxiliaire d'exécution facture l
 
 ### Article 27 : Principe de responsabilité
 
-27.1 Le détenteur ou un utilisateur précédent soumis au présent contrat répond des dommages causés par le wagon lorsqu'une faute lui est imputable. Le responsable garantit l'EF utilisatrice contre toute action de tiers si aucune faute n'est imputable à l'EF utilisatrice.
+27.1 Le détenteur ou un utilisateur précédent soumis au présent contrat répond des dommages causés par le wagon lorsqu'une faute lui est imputable. Une faute du détenteur est présumée si celui-ci n'a pas rempli correctement les obligations qui lui incombent en vertu de l'article 7, à moins que le manquement à ces obligations n'ait pas été la cause ou l'une des causes du dommage.
 
-27.2 En cas de responsabilité partagée de l'EF utilisatrice, l'indemnité est supportée par chacun en fonction de sa part de responsabilité.
+27.2 Le responsable garantit l'EF utilisatrice contre toute action de tiers si aucune faute n'est imputable à l'EF utilisatrice.
 
-27.3 Lorsqu'un tiers est responsable ou coresponsable du dommage, les parties au contrat conviennent de rechercher prioritairement la responsabilité de ce tiers pour le règlement du dommage.
+27.3 En cas de responsabilité partagée de l'EF utilisatrice, l'indemnité est supportée par chacun en fonction de sa part de responsabilité.
 
-27.4 Pour simplifier et pour accélérer la procédure dans le cas de dommages de moindre importance, l'EF utilisatrice peut, dans ses conditions générales de vente, indiquer le montant[1] par sinistre jusqu'à hauteur duquel elle renonce à faire valoir ses droits à l'encontre du détenteur ou de l'utilisateur précédent, même si ceux-ci en sont responsables. Ceci ne s'applique pas en cas de dol ou faute lourde de la part du détenteur ou de l'utilisateur précédent.
+27.4 Lorsqu'un tiers est responsable ou co-responsable du dommage, les parties recherchent prioritairement la responsabilité de ce tiers pour le règlement du dommage. En particulier, il appartient à la partie qui détient un contrat avec le tiers d'actionner en premier lieu celui-ci en dommages et intérêts.
 
-27.5 Une EF peut proposer de couvrir un détenteur dans sa propre assurance de responsabilité civile d'exploitation.
-
-27.6 Pour autant que la responsabilité du détenteur ne soit pas couverte dans le cadre des articles 27.4 et 27.5, le détenteur est tenu de justifier d'une assurance de responsabilité civile conformément aux législations nationales.
-
-[1] Il est recommandé aux EF de fixer ce montant à hauteur de 17 000 EUR.
+27.5 Sur demande le détenteur est tenu de justifier d'une assurance en responsabilité civile conforme aux législations en vigueur.
 
 ---
 
