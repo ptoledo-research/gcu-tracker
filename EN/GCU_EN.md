@@ -336,7 +336,7 @@ Unless otherwise agreed between the parties, the competent jurisdiction shall be
 
 The present contract exists in English, German and French; each language version has the same contractual value.
 
-Two GCU members with different national languages must carry out their correspondence in one of the official GCU languages. The fields in the form in Appendix 4 must thus be written in at least one of those three languages. Invoices may also be issued in the national language of the place of issue.
+Two GCU members with different national languages must carry out their correspondence in one of the official GCU languages. The fields in the form in Appendix 4 must thus be written in at least one of those three languages. Invoices may be issued in the national language of the place of issue. The provisions of Annex 6 of Appendix 10 (coding of interventions) remain unaffected.
 
 ### Article 35: Entry into force
 

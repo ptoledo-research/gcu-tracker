@@ -334,7 +334,7 @@ Sauf accord contraire conclu entre les parties, la juridiction compétente est c
 
 Le présent contrat est rédigé en anglais, en allemand et en français, chacune des trois versions ayant la même valeur contractuelle.
 
-Les correspondances entre deux membres du CUU de langues nationales différentes doivent être transmises dans une des langues officielles du CUU. Les champs du formulaire de l'annexe 4 doivent ainsi être rédigés dans au moins une de ces trois langues. Les factures peuvent aussi être émises dans la langue nationale du lieu d'émission.
+Les correspondances entre deux membres du CUU de langues nationales différentes doivent être transmises dans une des langues officielles du CUU. Les champs du formulaire de l'annexe 4 doivent ainsi être rédigés dans au moins une de ces trois langues. Les factures peuvent aussi être émises dans la langue nationale du lieu d'émission, en suivant les dispositions de l'appendice 6 de l'annexe 10 (codification des interventions).
 
 ### Article 35 : Entrée en vigueur
 

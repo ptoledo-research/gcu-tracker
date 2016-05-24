@@ -336,7 +336,7 @@ Haben die Parteien nichts anderes vereinbart, sind die Gerichte am Sitz des Bekl
 
 Der vorliegende Vertrag ist in Englisch, Deutsch und Französisch abgefasst, wobei jede Fassung gleichermaßen verbindlich ist.
 
-Die Korrespondenz zwischen zwei AVV-Parteien mit unterschiedlichen Landessprachen muss in einer der offiziellen AVV-Sprachen erstellt werden. Die Felder des Formulars aus Anlage 4 müssen daher in mindestens einer der drei o.g. Sprachen abgefasst sein. Rechnungen können auch in der Landessprache des Ausgabeortes erstellt werden.
+Die Korrespondenz zwischen zwei AVV-Parteien mit unterschiedlichen Landessprachen muss in einer der offiziellen AVV-Sprachen erstellt werden. Die Felder des Formulars aus Anlage 4 müssen daher in mindestens einer der drei o.g. Sprachen abgefasst sein. Rechnungen können in der Landessprache des Ausgabeortes erstellt werden. Die Bestimmungen des Anhangs 6 der Anlage 10 (Codierung der Instandsetzungsschritte) bleiben unberührt.
 
 ### Artikel 35: Inkrafttreten
 
