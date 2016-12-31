@@ -8,7 +8,7 @@ Edition du 1 janvier 2016
 
 L'utilisation des wagons par les entreprises ferroviaires (EF)[*] comme moyen de transport exige la mise en place de dispositions contractuelles définissant les droits et obligations de chacune des parties.
 
-Afin d'accroître l'efficacité et la compétitivité du fret ferroviaire, les détenteurs de wagons et EF dont les listes sont reprises en Annexe 1 conviennent d'appliquer les dispositions du présent
+Afin de garantir la sécurité et d'accroître l'efficacité et la compétitivité du fret ferroviaire, les détenteurs de wagons et EF dont les listes sont reprises en Annexe 1 conviennent d'appliquer les dispositions du présent
 
 CONTRAT UNIFORME D'UTILISATION DES WAGONS (CUU).
 
@@ -92,7 +92,7 @@ Sans préjudice des règlements en vigueur, les wagons portent les inscriptions 
 
 ---
 
-## CHAPITRE III : OBLIGATIONS ET DROITS DES EF
+## CHAPITRE III : OBLIGATIONS ET DROITS DES ENTREPRISES FERROVIAIRES
 
 ### Article 10 : Acceptation des wagons
 

@@ -8,7 +8,7 @@ Ausgabe vom 1. Januar 2016
 
 Die Verwendung von Güterwagen als Beförderungsmittel durch Eisenbahnverkehrsunternehmen (EVU)[*] erfordert die Schaffung von Vertragsbestimmungen, die die Rechte und Pflichten der Vertragspartner festlegen.
 
-Zum Zwecke der Steigerung der Effizienz und der Wettbewerbsfähigkeit des Schienengüterverkehrs vereinbaren die in der Anlage 1 genannten Halter und EVU die Anwendung der Bestimmungen des nachstehenden
+Zur Gewährleistung der Sicherheit sowie zur Steigerung der Effizienz und der Wettbewerbsfähigkeit des Schienengüterverkehrs vereinbaren die in der Anlage 1 genannten Halter und EVU die Anwendung der Bestimmungen des nachstehenden
 
 ALLGEMEINEN VERTRAGES FÜR DIE VERWENDUNG VON GÜTERWAGEN (AVV).
 

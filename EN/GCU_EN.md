@@ -8,7 +8,7 @@ Edition dated 1 January 2016
 
 The use of wagons by railway undertakings (RU)[*] as a means of transport necessitates the adoption of contractual provisions setting out the rights and obligations of each party.
 
-To improve the efficiency and competitiveness of railway freight traffic, the wagon keepers and RUs listed in Appendix 1 hereby agree to apply the provisions of this
+In order to ensure the safety and to improve the efficiency and competitiveness of railway freight traffic, the wagon keepers and RUs listed in Appendix 1 hereby agree to apply the provisions of this
 
 GENERAL CONTRACT OF USE (GCU).
 
