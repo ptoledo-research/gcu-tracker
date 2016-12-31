@@ -144,7 +144,7 @@ Each RU shall handle wagons with care and due diligence and shall carry out the 
 
 These documents may be issued in paper format or recorded electronically.
 
-The procedure agreed on among parties to the contract of use for issuing these documents in electronic format must ensure the integrity and reliability of the information they contain as of the moment they are issued. The procedure agreed on among parties to the contract of use for completing or amending the electronic wagon note must ensure amendments are identifiable. It must also ensure that the original information contained in the electronic wagon note is preserved. The electronic wagon note must be authenticated. Authentication must take the form of an electronic signature or other suitable procedure.
+The procedure agreed on among parties to the contract of use for issuing these documents in electronic format must ensure the integrity and reliability of the information they contain as of the moment they are issued. The procedure agreed on among parties to the contract of use for completing or amending the electronic wagon note must ensure amendments are identifiable. It must also ensure that the original information contained in the electronic wagon note is preserved. The electronic wagon note must be authenticated. Authentication may take the form of an electronic signature or other suitable procedure.
 
 The arrangements for handling these documents in paper or electronic format are set out in the Wagon Note Guide of the CUV (GLW-CUV), published by the International Railway Transport Committee (CIT).
 
