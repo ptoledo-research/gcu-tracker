@@ -1,6 +1,6 @@
 # GENERAL CONTRACT OF USE FOR WAGONS
 
-Edition dated 1 January 2016
+Edition dated 1 January 2017
 
 ---
 
@@ -8,7 +8,7 @@ Edition dated 1 January 2016
 
 The use of wagons by railway undertakings (RU)[*] as a means of transport necessitates the adoption of contractual provisions setting out the rights and obligations of each party.
 
-To improve the efficiency and competitiveness of railway freight traffic, the wagon keepers and RUs listed in Appendix 1 hereby agree to apply the provisions of this
+In order to ensure the safety and to improve the efficiency and competitiveness of railway freight traffic, the wagon keepers and RUs listed in Appendix 1 hereby agree to apply the provisions of this
 
 GENERAL CONTRACT OF USE (GCU).
 
@@ -62,9 +62,13 @@ If due amounts of more than 100 EUR owed by a signatory according to section I p
 
 ### Article 7: Technical admission and maintenance of wagons
 
-7.1 The keeper shall ensure that his wagons are technically admitted[*] in accordance with the European legislation in force and that they remain so throughout the period of their use.
+7.1 The keeper shall ensure that his wagons are technically admitted[*] in accordance with the national and international laws and regulations in force at the time of admission and that they remain technically admitted throughout the period of their use.
 
-7.2 The keeper must furnish proof to user RUs on request that the maintenance of his wagons is compliant with the legislation in force. For the purposes of this contract and vis-à-vis the other signatories, the keeper is considered to be, and have the responsibilities of, the entity in charge of maintenance for the wagon.
+7.2 The keeper shall ensure that his wagons are maintained in accordance with the laws, regulations and mandatory standards in force. In particular, he shall appoint a certified Entity in Charge of Maintenance (ECM) and ensure that the latter performs all of its assigned tasks.
+
+Upon request, the keeper shall make available to any user RU without delay reliable information about maintenance (including Maintenance File and Maintenance Record File) and restrictions affecting operations, necessary and sufficient to support safe operations.
+
+For the purposes of this contract and vis-à-vis the other signatories, the keeper is considered to be, and have the responsibilities of, the ECM for his wagons.
 
 7.3 The keeper must allow the RUs to conduct any inspections on wagons that may be necessary, in particular those referred to in Appendix 9.
 
@@ -140,17 +144,21 @@ Each RU shall handle wagons with care and due diligence and shall carry out the 
 
 These documents may be issued in paper format or recorded electronically.
 
-The procedure agreed on among parties to the contract of use for issuing these documents in electronic format must ensure the integrity and reliability of the information they contain as of the moment they are issued. The procedure agreed on among parties to the contract of use for completing or amending the electronic wagon note must ensure amendments are identifiable. It must also ensure that the original information contained in the electronic wagon note is preserved. The electronic wagon note must be authenticated. Authentication must take the form of an electronic signature or other suitable procedure.
+The procedure agreed on among parties to the contract of use for issuing these documents in electronic format must ensure the integrity and reliability of the information they contain as of the moment they are issued. The procedure agreed on among parties to the contract of use for completing or amending the electronic wagon note must ensure amendments are identifiable. It must also ensure that the original information contained in the electronic wagon note is preserved. The electronic wagon note must be authenticated. Authentication may take the form of an electronic signature or other suitable procedure.
 
 The arrangements for handling these documents in paper or electronic format are set out in the Wagon Note Guide of the CUV (GLW-CUV), published by the International Railway Transport Committee (CIT).
 
 14.3 If the keeper has failed to issue instructions by the time the RU takes the wagon back after unloading at the latest, the RU shall be obliged to send the wagon back to its home station or region or to any other previously agreed station.
 
-### Article 15: Information to be supplied to the keeper
+### Article 15: Information to be supplied to the keeper (applicable until 31/03/2017)
 
 15.1 The user RU shall provide the keeper with all the information necessary for operation and maintenance of the wagons.
 
 15.2 The RUs shall provide the keepers of the wagons they use with information from their operating and data recording systems on the kilometric performance actually carried out by the wagons.
+
+### Article 15: Information to be supplied to the keeper (applicable as from 1/04/2017)
+
+User RUs shall supply the keeper with information on the use of his wagons in a timely manner, in accordance with the national and international laws and regulations in force.
 
 ### Article 16: Handover of a wagon to third parties
 
@@ -195,7 +203,7 @@ In such cases, the RU which accepts the wagon is considered as its keeper vis-à
 
 19.4 On completion of the repairs and failing any specific instructions from the keeper, the RU shall forward the wagon to the destination station for which it was initially bound.
 
-19.5 In all cases where the RU carries out - or arranges to have carried out - repair work in application of the provisions of Appendix 10 or Appendix 13, it shall do so with all due care, making use of approved workshops and/or staff and approved materials. The RU or its auxiliary performing the work shall provide detailed information of the work carried out, using the codes supplied in Appendix 10, Annexe 6.
+19.5 In all cases where the RU carries out - or arranges to have carried out - repair work in application of the provisions of Appendix 10 or Appendix 13, it shall do so with all due care, making use of approved workshops and/or staff and approved materials. Approved workshops and/or staff mean that an RU has requested repair work in accordance with Appendix 10 from workshops and/or staff covered by the “safety management system” of the RU. The RU or its auxiliary performing the work shall provide detailed information of the work carried out, using the codes supplied in Appendix 10, Annexe 6.
 
 19.6 Management of spare parts is covered in Appendix 7.
 
@@ -276,19 +284,15 @@ The user RU or workshop acting as its auxiliary shall invoice the cost of repair
 
 ### Article 27: Principle of liability
 
-27.1 The keeper or a previous user subject to this contract shall be liable for damage caused by the wagon when they can be shown to be at fault. The liable party shall indemnify the user RU against any third party claims if the user RU is not at fault.
+27.1 The keeper or a previous user subject to this contract shall be liable for damage caused by the wagon when they can be shown to be at fault. The keeper shall be presumed to be at fault if he has not correctly fulfilled his duties as these arise from Article 7, unless this breach of duty did not cause or contribute to the damage.
 
-27.2 Where the user RU is partly responsible, the compensation shall be borne by each party in proportion to its respective share of responsibility.
+27.2 The liable party shall indemnify the user RU against any third party claims if the user RU is not at fault.
 
-27.3 When a third party is responsible or partly responsible for the damage, the parties to the contract shall claim compensation for the damage primarily from this third party.
+27.3 Where the user RU is partly responsible, the compensation shall be borne by each party in proportion to its respective share of responsibility.
 
-27.4 To simplify and speed up the procedure in cases of less significant damage, the user RU may, in its general conditions of sale, specify an amount[1] per occurrence of damage up to which it will waive it rights vis-à-vis the keeper or the previous user even when they are at fault. This shall not apply in cases of wrongful intend or gross negligence on the part of the keeper or previous user.
+27.4 When a third party is responsible or partly responsible for the damage, the parties to the contract shall claim compensation for the damage primarily from this third party. In particular the signatory which has a contract with the third party shall pursue the claim vis-à-vis the third party as a matter of priority.
 
-27.5 An RU may propose to co-insure a keeper under its own civil liability insurance.
-
-27.6 Where the liability of the keeper is not covered under Articles 27.4 and 27.5, the keeper shall be required to provide proof of civil liability insurance in accordance with national legislations.
-
-[1] It is recommended that RUs set this amount at 17 000 EUR.
+27.5 Upon request, the keeper shall be required to provide proof of his civil liability insurance in accordance with applicable laws.
 
 ---
 
@@ -332,7 +336,7 @@ Unless otherwise agreed between the parties, the competent jurisdiction shall be
 
 The present contract exists in English, German and French; each language version has the same contractual value.
 
-Two GCU members with different national languages must carry out their correspondence in one of the official GCU languages. The fields in the form in Appendix 4 must thus be written in at least one of those three languages. Invoices may also be issued in the national language of the place of issue.
+Two GCU members with different national languages must carry out their correspondence in one of the official GCU languages. The fields in the form in Appendix 4 must thus be written in at least one of those three languages. Invoices may be issued in the national language of the place of issue. The provisions of Annex 6 of Appendix 10 (coding of interventions) remain unaffected.
 
 ### Article 35: Entry into force
 

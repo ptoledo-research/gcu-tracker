@@ -1,6 +1,6 @@
 # CONTRAT UNIFORME D'UTILISATION DES WAGONS
 
-Edition du 1 janvier 2016
+Edition du 1 janvier 2017
 
 ---
 
@@ -8,7 +8,7 @@ Edition du 1 janvier 2016
 
 L'utilisation des wagons par les entreprises ferroviaires (EF)[*] comme moyen de transport exige la mise en place de dispositions contractuelles définissant les droits et obligations de chacune des parties.
 
-Afin d'accroître l'efficacité et la compétitivité du fret ferroviaire, les détenteurs de wagons et EF dont les listes sont reprises en Annexe 1 conviennent d'appliquer les dispositions du présent
+Afin de garantir la sécurité et d'accroître l'efficacité et la compétitivité du fret ferroviaire, les détenteurs de wagons et EF dont les listes sont reprises en Annexe 1 conviennent d'appliquer les dispositions du présent
 
 CONTRAT UNIFORME D'UTILISATION DES WAGONS (CUU).
 
@@ -62,9 +62,11 @@ Un contractant qui, au bout de 6 mois et après s'être vu adresser un rappel de
 
 ### Article 7 : Admission technique et maintenance des wagons
 
-7.1 Le détenteur veille à ce que ses wagons soient admis techniquement[*] conformément à la réglementation européenne en vigueur et le restent durant toute leur utilisation.
+7.1 Le détenteur veille à ce que ses wagons soient admis techniquement[*] conformément aux lois et réglementations nationales et internationales en vigueur au moment de l'admission et restent techniquement admis tout au long de leur utilisation.
 
-7.2 Le détenteur doit apporter la preuve aux EF utilisatrices qui le demandent que la maintenance de ses wagons est conforme à la réglementation en vigueur. Pour les besoins du présent contrat et vis-à-vis des autres contractants, le détenteur est considéré comme étant l'entité chargée de l'entretien du wagon, et comme en exerçant les responsabilités.
+7.2 Le détenteur veille à ce que ses wagons soient entretenus conformément aux lois, réglementations et aux normes obligatoires en vigueur. Il doit en particulier désigner une entité chargée de l'entretien certifiée(ECE) et s'assurer que celle-ci assume toutes les tâches qui lui sont conférées.
+
+Le détenteur doit remettre sans délai aux EF utilisatrices qui le demandent des informations fiables concernant la maintenance (y compris le « dossier d'entretien » et le « registre d'entretien exécuté ») et les restrictions d'utilisation, nécessaires et suffisantes pour garantir la sécurité d'exploitation. Pour les besoins du présent contrat et vis-à-vis des autres contractants, le détenteur est considéré comme étant l'ECE de ses wagons, et comme en exerçant les responsabilités.
 
 7.3 Le détenteur doit permettre aux EF d'effectuer toutes opérations de contrôle nécessaires sur ses wagons, notamment celles prévues par l'Annexe 9.
 
@@ -90,7 +92,7 @@ Sans préjudice des règlements en vigueur, les wagons portent les inscriptions 
 
 ---
 
-## CHAPITRE III : OBLIGATIONS ET DROITS DES EF
+## CHAPITRE III : OBLIGATIONS ET DROITS DES ENTREPRISES FERROVIAIRES
 
 ### Article 10 : Acceptation des wagons
 
@@ -146,11 +148,15 @@ Les modalités relatives au traitement de ces documents sous forme papier ou d'e
 
 14.3 A défaut d'instructions données par le détenteur au plus tard lors de la reprise, par l'EF, du wagon déchargé, celle-ci est obligée de renvoyer le wagon sur sa gare ou zone d'attache ou sur toute autre gare convenue préalablement.
 
-### Article 15 : Informations à fournir au détenteur
+### Article 15 : Informations à fournir au détenteur (applicable jusqu'au 31/03/2017)
 
 15.1 L'EF utilisatrice fournit au détenteur les informations nécessaires à l'exploitation et à l'entretien des wagons.
 
 15.2 Les EF fournissent aux détenteurs des wagons qu'elles utilisent, dans le cadre de leurs systèmes d'exploitation et de saisie, des informations relatives au kilométrage parcouru par les wagons.
+
+### Article 15 : Informations à fournir au détenteur (applicable à partir de 01/04/2017)
+
+Les EF utilisatrices doivent en temps voulu fournir au détenteur les informations sur l'utilisation de ses wagons, conformément aux lois et règlementations nationales et internationales en vigueur.
 
 ### Article 16 : Remise d'un wagon à des tiers
 
@@ -160,7 +166,9 @@ L'EF qui confie un wagon à un tiers sans y avoir été autorisé par le détent
 
 Le présent contrat s'applique aux wagons de détenteurs non adhérents au CUU, à partir du moment où ils ont été acceptés, à la remise ou à l'échange, par une première EF adhérente.
 
-Dans ce cas, l'EF qui a accepté le wagon est considérée comme détenteur de celui-ci vis-à-vis des autres parties au CUU, pour ce parcours, et pour celui du retour à vide qui lui fait suite. Une mention correspondante est portée en lettre wagon CUU.
+Dans ce cas, l'EF qui a accepté le wagon est considérée comme détenteur de celui-ci vis-à-vis des autres parties au CUU, pour ce parcours, et pour celui du retour à vide qui lui fait suite. Une mention correspondante est portée en lettre wagon CUV.
+
+Dans ce cas, l'EF qui a accepté le wagon est considérée comme détenteur de celui-ci vis-à-vis des autres parties au CUU, pour ce parcours, et pour celui du retour à vide qui lui fait suite. Une mention correspondante est portée en lettre wagon CUV.
 
 ---
 
@@ -195,7 +203,7 @@ Dans ce cas, l'EF qui a accepté le wagon est considérée comme détenteur de c
 
 19.4 A la fin des travaux de remise en état, et à défaut d'instructions particulières données par le détenteur, l'EF achemine le wagon vers sa gare destinataire initialement prévue.
 
-19.5 Dans tous les cas dans lesquels l'EF effectue elle-même ou fait effectuer des travaux de réparation en appliquant les dispositions de l'Annexe 10 ou de l'Annexe 13, elle le fait avec tout le soin qui s'impose en recourant à des ateliers et/ou à du personnel agréés et en utilisant des matériaux homologués. L'EF ou son auxiliaire d'exécution remet au détenteur une information sur le détail des travaux effectués, en utilisant la codification de l'annexe 10, appendice 6.
+19.5 Dans tous les cas dans lesquels l'EF effectue elle-même ou fait effectuer des travaux de réparation en appliquant les dispositions de l'Annexe 10 ou de l'Annexe 13, elle le fait avec tout le soin qui s'impose en recourant à des ateliers et/ou à du personnel agréés et en utilisant des matériaux homologués. Ateliers et / ou personnel agréés signifient que l'EF fait appel pour les travaux de réparation selon l'Annexe 10 à des ateliers et / ou du personnel qui sont couverts par le «Safety Management System» de l'EF. L'EF ou son auxiliaire d'exécution remet au détenteur une information sur le détail des travaux effectués, en utilisant la codification de l'annexe 10, appendice 6.
 
 19.6 La gestion des pièces de rechange est réglée dans l'Annexe 7.
 
@@ -260,7 +268,7 @@ pour autant qu'aucune faute lui est prouvée.
 
 24.1 Lorsque l'EF sous la garde de laquelle se trouve le wagon est déchargée de la responsabilité, tout utilisateur précédent de la chaîne d'utilisation en cours (parcours à charge ou à vide) répond vis-à-vis du détenteur des dommages aux wagons ainsi que de la perte ou des dommages aux accessoires selon l'article 22 si les EF qui lui ont succédé dans la chaîne d'utilisation ont pu s'exonérer en vertu de l'article 22.
 
-24.2 En dehors de la chaîne d'utilisation en cours, un utilisateur précédent ne répond vis-à-vis du détenteur que si le détenteur prouve qu'il a causé l'avarie et s'il ne peut pas se décharger selon l'article 22.
+24.2 En dehors de la chaîne d'utilisation en cours, un utilisateur précédent ne répond vis-à- vis du détenteur que si le détenteur prouve qu'il a causé l'avarie et s'il ne peut pas se décharger selon l'article 22.
 
 ### Article 25 : Obligation de minoration du dommage
 
@@ -276,19 +284,15 @@ L'EF utilisatrice ou l'atelier en tant que son auxiliaire d'exécution facture l
 
 ### Article 27 : Principe de responsabilité
 
-27.1 Le détenteur ou un utilisateur précédent soumis au présent contrat répond des dommages causés par le wagon lorsqu'une faute lui est imputable. Le responsable garantit l'EF utilisatrice contre toute action de tiers si aucune faute n'est imputable à l'EF utilisatrice.
+27.1 Le détenteur ou un utilisateur précédent soumis au présent contrat répond des dommages causés par le wagon lorsqu'une faute lui est imputable. Une faute du détenteur est présumée si celui-ci n'a pas rempli correctement les obligations qui lui incombent en vertu de l'article 7, à moins que le manquement à ces obligations n'ait pas été la cause ou l'une des causes du dommage.
 
-27.2 En cas de responsabilité partagée de l'EF utilisatrice, l'indemnité est supportée par chacun en fonction de sa part de responsabilité.
+27.2 Le responsable garantit l'EF utilisatrice contre toute action de tiers si aucune faute n'est imputable à l'EF utilisatrice.
 
-27.3 Lorsqu'un tiers est responsable ou coresponsable du dommage, les parties au contrat conviennent de rechercher prioritairement la responsabilité de ce tiers pour le règlement du dommage.
+27.3 En cas de responsabilité partagée de l'EF utilisatrice, l'indemnité est supportée par chacun en fonction de sa part de responsabilit é.
 
-27.4 Pour simplifier et pour accélérer la procédure dans le cas de dommages de moindre importance, l'EF utilisatrice peut, dans ses conditions générales de vente, indiquer le montant[1] par sinistre jusqu'à hauteur duquel elle renonce à faire valoir ses droits à l'encontre du détenteur ou de l'utilisateur précédent, même si ceux-ci en sont responsables. Ceci ne s'applique pas en cas de dol ou faute lourde de la part du détenteur ou de l'utilisateur précédent.
+27.4 Lorsqu'un tiers est responsable ou co-responsable du dommage, les parties recherchent prioritairement la responsabilité de ce tiers pour le règlement du dommage. En particulier, il appartient à la partie qui détient un contrat avec le tiers d'actionner en premier lieu celui-ci en dommages et intérêts.
 
-27.5 Une EF peut proposer de couvrir un détenteur dans sa propre assurance de responsabilité civile d'exploitation.
-
-27.6 Pour autant que la responsabilité du détenteur ne soit pas couverte dans le cadre des articles 27.4 et 27.5, le détenteur est tenu de justifier d'une assurance de responsabilité civile conformément aux législations nationales.
-
-[1] Il est recommandé aux EF de fixer ce montant à hauteur de 17 000 EUR.
+27.5 Sur demande le détenteur est tenu de justifier d'une assurance en responsabilité civile conforme aux législations en vigueur.
 
 ---
 
@@ -332,7 +336,7 @@ Sauf accord contraire conclu entre les parties, la juridiction compétente est c
 
 Le présent contrat est rédigé en anglais, en allemand et en français, chacune des trois versions ayant la même valeur contractuelle.
 
-Les correspondances entre deux membres du CUU de langues nationales différentes doivent être transmises dans une des langues officielles du CUU. Les champs du formulaire de l'annexe 4 doivent ainsi être rédigés dans au moins une de ces trois langues. Les factures peuvent aussi être émises dans la langue nationale du lieu d'émission.
+Les correspondances entre deux membres du CUU de langues nationales différentes doivent être transmises dans une des langues officielles du CUU. Les champs du formulaire de l'annexe 4 doivent ainsi être rédigés dans au moins une de ces trois langues. Les factures peuvent aussi être émises dans la langue nationale du lieu d'émission, en suivant les dispositions de l'appendice 6 de l'annexe 10 (codification des interventions).
 
 ### Article 35 : Entrée en vigueur
 
