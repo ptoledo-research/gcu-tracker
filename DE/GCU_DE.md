@@ -1,6 +1,6 @@
 # ALLGEMEINER VERTRAG FÜR DIE VERWENDUNG VON GÜTERWAGEN
 
-Ausgabe vom 1. Januar 2016
+Ausgabe vom 1. Januar 2017
 
 ---
 
@@ -8,7 +8,7 @@ Ausgabe vom 1. Januar 2016
 
 Die Verwendung von Güterwagen als Beförderungsmittel durch Eisenbahnverkehrsunternehmen (EVU)[*] erfordert die Schaffung von Vertragsbestimmungen, die die Rechte und Pflichten der Vertragspartner festlegen.
 
-Zum Zwecke der Steigerung der Effizienz und der Wettbewerbsfähigkeit des Schienengüterverkehrs vereinbaren die in der Anlage 1 genannten Halter und EVU die Anwendung der Bestimmungen des nachstehenden
+Zur Gewährleistung der Sicherheit sowie zur Steigerung der Effizienz und der Wettbewerbsfähigkeit des Schienengüterverkehrs vereinbaren die in der Anlage 1 genannten Halter und EVU die Anwendung der Bestimmungen des nachstehenden
 
 ALLGEMEINEN VERTRAGES FÜR DIE VERWENDUNG VON GÜTERWAGEN (AVV).
 
@@ -62,11 +62,15 @@ Wenn eine Vertragspartei mit der Bezahlung der nach Anlage 8, Abschnitt I Ziffer
 
 ### Artikel 7: Technische Zulassung und Instandhaltung der Wagen
 
-7.1 Der Halter hat dafür zu sorgen, dass seine Wagen nach den geltenden europäischen Vorschriften technisch zugelassen[*] sind und während ihrer Einsatzzeit technisch zugelassen bleiben.
+7.1 Der Halter hat dafür zu sorgen, dass seine Wagen den zum Zeitpunkt der Zulassung geltenden nationalen und internationalen Gesetzen und Vorschriften technisch zugelassen[*] sind und während ihrer Einsatzzeit technisch zugelassen bleiben.
 
-7.2 Der Halter hat den verwendenden EVU auf Verlangen den Nachweis zu erbringen, dass die Instandhaltung seiner Wagen den geltenden Regelwerken entspricht. Für Zwecke dieses Vertrages und gegenüber den übrigen Vertragsparteien wird der Halter eines Wagens als die für die Instandhaltung des Wagens zuständige Stelle angesehen und hat deren Verantwortlichkeiten.
+7.2 Der Halter hat dafür zu sorgen, dass seine Wagen entsprechend den geltenden Gesetzen, Vorschriften und verbindlichen Normen instand gehalten werden. Er hat insbesondere eine zertifizierte für die Instandhaltung zuständige Stelle (ECM) zu bestimmen und sicherzustellen, dass die ECM alle ihr obliegenden Aufgaben erledigt.
 
-7.3 Der Halter ermächtigt die EVU, alle erforderlichen Kontrollen, insbesondere die in Anlage 9 vorgesehenen, an seinen Wagen vorzunehmen.
+Der Halter stellt den verwendenden EVU auf Verlangen unverzüglich verlässliche Informationen über Instandhaltung (einschließlich Instandhaltungsunterlagen und Instandhaltungsnachweis) und Betriebsbeschränkungen zur Verfügung, die für den sicheren Betrieb notwendig und ausreichend sind.
+
+Für die Zwecke dieses Vertrages und gegenüber den übrigen Vertragsparteien wird der Halter als die ECM für seine Wagen angesehen und hat deren Verantwortlichkeiten.
+
+7.3 Der Halter gestattet den EVU, alle erforderlichen Kontrollen, insbesondere die in Anlage 9 vorgesehenen, an seinen Wagen vorzunehmen.
 
 7.4 Der Halter muss rechtzeitig vor dem Einsatz neuer oder umgebauter Güterwagen / Komponenten an Güterwagen den betroffenen Verwendern die für den sicheren Eisenbahnbetrieb nötigen Informationen in elektronischer Form bereitstellen. Diese Informationen umfassen die technischen Daten des Wagens, die Kurzbeschreibung von allfälligen Handlungsanweisungen für den Technischen Wagendienst und den Betrieb. Nötig sind die Informationen immer dann, wenn die Güterwagen /Komponenten nicht der Anlage 9 AVV entsprechen.
 
@@ -140,17 +144,21 @@ Jedes EVU hat die Wagen sorgfältig und pfleglich zu behandeln und die vorgeschr
 
 Diese Dokumente können in Papierform oder elektronischer Form erstellt werden.
 
-Der Wagenbrief und die beigegebenen Begleitdokumente sind in elektronischen Datenaufzeichnungen zu erstellen. Das Verfahren, das zwischen den Parteien des Beförderungsvertrages vereinbart wird, um den elektronischen Wagenbrief und die beigegebenen elektronischen Begleitdokumente zu erstellen, muss gewährleisten, dass die darin enthaltenen Angaben vom Zeitpunkt der Ausstellung vollständig und unversehrt sind. Das Verfahren, das zwischen den Parteien des Beförderungsvertrages vereinbart wird, um den elektronischen Wagenbrief zu ergänzen oder zu ändern, muss die vorgenommenen Veränderungen erkenntlich machen. Desgleichen muss es auch die ursprünglichen Angaben, die im elektronischen Wagenbrief enthalten sind, erhalten können. Der elektronische Wagenbrief ist zu authentifizieren. Die Authentifizierung kann durch die elektronische Signatur oder ein anderes geeignetes Verfahren erfolgen.
+Das Verfahren, das zwischen den Parteien des Beförderungsvertrages vereinbart wird, um den elektronischen Wagenbrief und die beigegebenen elektronischen Begleitdokumente zu erstellen, muss gewährleisten, dass die darin enthaltenen Angaben vom Zeitpunkt der Ausstellung vollständig und unversehrt sind. Das Verfahren, das zwischen den Parteien des Beförderungsvertrages vereinbart wird, um den elektronischen Wagenbrief zu ergänzen oder zu ändern, muss die vorgenommenen Veränderungen erkenntlich machen. Desgleichen muss es auch die ursprünglichen Angaben, die im elektronischen Wagenbrief enthalten sind, erhalten können. Der elektronische Wagenbrief ist zu authentifizieren. Die Authentifizierung kann durch die elektronische Signatur oder ein anderes geeignetes Verfahren erfolgen.
 
 Die Behandlungsmodalitäten dieser Dokumente in Papierform oder in elektronischer Form sind in dem vom Internationalen Eisenbahntransportkomitee (CIT) herausgegebenen Handbuch CUV-Wagenbrief (GLW-CUV) enthalten.
 
 14.3 Hat der Halter nicht spätestens bis zur Rücknahme eines entladenen Wagens durch das EVU Anweisungen erteilt, ist das EVU verpflichtet, den Wagen an seinen Heimatbahnhof oder eine geographische Zone oder an einen im Voraus vereinbarten Bahnhof zurückzusenden.
 
-### Artikel 15: Informationen an den Halter
+### Artikel 15: Informationen an den Halter (Gültig bis zum 31.03.2017)
 
 15.1 Das verwendende EVU liefert dem Halter Informationen, die für den Betrieb und die Instandhaltung der Wagen erforderlich sind.
 
 15.2 Die EVU liefern den Haltern der von ihnen verwendeten Wagen im Rahmen ihrer jeweiligen Betriebs- und Erfassungssysteme Informationen über die tatsächliche Laufleistung der Wagen.
+
+### Artikel 15: Informationen an den Halter (Gültig ab 01.04.2017)
+
+Die verwendenden EVU übermitteln dem Halter rechtzeitig die Informationen zum Betrieb seiner Wagen, gemäß den geltenden nationalen und internationalen Gesetzen und Vorschriften.
 
 ### Artikel 16: Übergabe eines Wagens an Dritte
 
@@ -195,7 +203,7 @@ In diesem Falle gilt das EVU, das den Wagen übernommen hat, für diesen Lauf un
 
 19.4 Nach Beendigung der Instandsetzungsarbeiten und sofern der Halter keine besonderen Anweisungen erteilt hat, sendet das EVU den Wagen an seinen ursprünglich vorgesehenen Bestimmungsbahnhof.
 
-19.5 In allen Fällen, in denen das EVU die Instandsetzungsarbeiten in Anwendung der Bestimmungen der Anlage 10 oder der Anlage 13 selbst ausführt oder ausführen lässt, muss es dies mit der gebotenen Sorgfalt tun und auf zugelassene Werkstätten und/oder Mitarbeiter zurückgreifen und zugelassene Materialien verwenden. Das EVU oder sein Erfüllungsgehilfe muss den Halter über die ausgeführten Arbeiten, unter Verwendung der Codierung laut Anlage 10, Anhang 6, unterrichten.
+19.5 In allen Fällen, in denen das EVU die Instandsetzungsarbeiten in Anwendung der Bestimmungen der Anlage 10 oder der Anlage 13 selbst ausführt oder ausführen lässt, muss es dies mit der gebotenen Sorgfalt tun und auf zugelassene Werkstätten und/oder Mitarbeiter zurückgreifen und zugelassene Materialien verwenden. Zugelassene Werkstätten und/oder Mitarbeiter bedeutet, dass das EVU für die Instandsetzungsarbeiten gemäß Anlage 10 Werkstätten und/oder Mitarbeiter beauftragt, welche mittels „Safety Management System“ des EVU abgesichert sind. Das EVU oder sein Erfüllungsgehilfe muss den Halter über die ausgeführten Arbeiten, unter Verwendung der Codierung laut Anlage 10, Anhang 6, unterrichten.
 
 19.6 Das Ersatzeilmanagement ist in Anlage 7 geregelt.
 
@@ -276,19 +284,15 @@ Das verwendende EVU oder die Werkstatt als sein Erfüllungsgehilfe stellt dem Ha
 
 ### Artikel 27: Haftungsprinzip
 
-27.1 Der Halter oder ein diesem Vertrag unterliegender Vorverwender des Wagens haftet für die durch den Wagen verursachten Schäden, sofern ihn ein Verschulden trifft. Der Schuldige stellt das verwendende EVU von Ansprüchen Dritter frei, wenn das verwendende EVU kein Verschulden trifft.
+27.1 Der Halter oder ein diesem Vertrag unterliegender Vorverwender des Wagens haftet für die durch den Wagen verursachten Schäden, sofern ihn ein Verschulden trifft. Ein Verschulden des Halters wird vermutet, wenn er seine Pflichten aus Artikel 7 nicht ordnungsgemäß erfüllt hat, es sei denn, dass die Pflichtverletzung den Schaden nicht verursacht oder nicht mitverursacht hat.
 
-27.2 Bei Mitverschulden des verwendenden EVU wird die Entschädigung von den Verantwortlichen gemäß ihrem jeweiligen Anteil an der Schadensverursachung getragen.
+27.2 Der Schuldige stellt das verwendende EVU von Ansprüchen Dritter frei, wenn das verwendende EVU kein Verschulden trifft.
 
-27.3 Ist ein Dritter für den Schaden allein oder mitverantwortlich, so werden die Vertragsparteien sich bei der Regulierung des Schadensfalles in erster Linie an den Dritten halten.
+27.3 Bei Mitverschulden des verwendenden EVU wird die Entschädigung von den Verantwortlichen gemäß ihrem jeweiligen Anteil an der Schadensverursachung getragen.
 
-27.4 Zur Vereinfachung und Beschleunigung der Abläufe kann das verwendende EVU von einer Kleinschadenregelung Gebrauch machen und in seinen allgemeinen Geschäftsbedingungen einen Betrag[1] per Schadenereignis nennen, bis zu dem Schäden nicht gegenüber dem Halter oder dem Vorverwender geltend gemacht werden, auch wenn diese für den Schaden verantwortlich sind. Dies gilt nicht, wenn dem Halter oder Vorverwender Vorsatz oder grobe Fahrlässigkeit zur Last fällt.
+27.4 Ist ein Dritter für den Schaden allein oder mitverantwortlich, so werden die Vertragsparteien sich bei der Regulierung des Schadensfalles in erster Linie an den Dritten halten. Insbesondere wird die Vertragspartei, die einen Vertrag mit dem Dritten hat, Schadensersatzansprüche vorrangig gegenüber dem Dritten geltend machen.
 
-27.5 Ein EVU kann die Mitversicherung von Haltern in seiner Betriebshaftpflichtversicherung ermöglichen.
-
-27.6 Soweit die Haftung des Halters nicht im Rahmen des Artikels 27.4 und 27.5 gedeckt ist, ist der Halter verpflichtet, eine Haftpflichtversicherung entsprechend den nationalen Gesetzgebungen nachzuweisen.
-
-[1] Den EVU wird empfohlen, diesen Betrag auf 17 000 EUR festzulegen.
+27.5 Der Halter ist verpflichtet, auf Verlangen das Bestehen einer Haftpflichtversicherung entsprechend den geltenden Gesetzen nachzuweisen.
 
 ---
 
@@ -332,7 +336,7 @@ Haben die Parteien nichts anderes vereinbart, sind die Gerichte am Sitz des Bekl
 
 Der vorliegende Vertrag ist in Englisch, Deutsch und Französisch abgefasst, wobei jede Fassung gleichermaßen verbindlich ist.
 
-Die Korrespondenz zwischen zwei AVV-Parteien mit unterschiedlichen Landessprachen muss in einer der offiziellen AVV-Sprachen erstellt werden. Die Felder des Formulars aus Anlage 4 müssen daher in mindestens einer der drei o.g. Sprachen abgefasst sein. Rechnungen können auch in der Landessprache des Ausgabeortes erstellt werden.
+Die Korrespondenz zwischen zwei AVV-Parteien mit unterschiedlichen Landessprachen muss in einer der offiziellen AVV-Sprachen erstellt werden. Die Felder des Formulars aus Anlage 4 müssen daher in mindestens einer der drei o.g. Sprachen abgefasst sein. Rechnungen können in der Landessprache des Ausgabeortes erstellt werden. Die Bestimmungen des Anhangs 6 der Anlage 10 (Codierung der Instandsetzungsschritte) bleiben unberührt.
 
 ### Artikel 35: Inkrafttreten
 
