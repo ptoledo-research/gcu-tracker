@@ -1,6 +1,6 @@
 # GENERAL CONTRACT OF USE FOR WAGONS
 
-Edition dated 1 January 2017
+Edition dated 1 January 2018
 
 ---
 
@@ -94,7 +94,7 @@ Without prejudice to the regulations in force, wagons shall carry the following 
 
 ---
 
-## CHAPTER III: OBLIGATIONS AND RIGHTS OF RUS
+## CHAPTER III: OBLIGATIONS AND RIGHTS OF RUs
 
 ### Article 10: Acceptance of wagons
 
@@ -150,13 +150,7 @@ The arrangements for handling these documents in paper or electronic format are 
 
 14.3 If the keeper has failed to issue instructions by the time the RU takes the wagon back after unloading at the latest, the RU shall be obliged to send the wagon back to its home station or region or to any other previously agreed station.
 
-### Article 15: Information to be supplied to the keeper (applicable until 31/03/2017)
-
-15.1 The user RU shall provide the keeper with all the information necessary for operation and maintenance of the wagons.
-
-15.2 The RUs shall provide the keepers of the wagons they use with information from their operating and data recording systems on the kilometric performance actually carried out by the wagons.
-
-### Article 15: Information to be supplied to the keeper (applicable as from 1/04/2017)
+### Article 15: Information to be supplied to the keeper
 
 User RUs shall supply the keeper with information on the use of his wagons in a timely manner, in accordance with the national and international laws and regulations in force.
 
@@ -262,7 +256,7 @@ provided that it cannot be shown to be at fault.
 
 23.1 In case of loss of the wagon or its accessories, the amount of compensation shall be calculated in accordance with Appendix 5.
 
-23.2 In case of damage to the wagon or its accessories, compensation shall be limited to the cost of repairs. Compensation for loss of use shall be granted in accordance with Article 13.3. When a request is sent to the keeper for spare parts to carry out repair work, the period of loss of use shall be suspended between the date of the request and the date on which the parts are received. Compensation may not exceed the amount that would be payable for loss.
+23.2 In case of damage to the wagon or its accessories, compensation shall be limited to the cost of repairs. Compensation for loss of use shall be granted in accordance with Article 13.3 and compensation for the change in operational value for damaged wheelsets in accordance with Appendix 6, Part II. When a request is sent to the keeper for spare parts to carry out repair work, the period of loss of use shall be suspended between the date of the request and the date on which the parts are received. The total amount of compensation (for loss of use and for reprofiling wheelsets) may not exceed the amount that would be payable for loss of the wagon.
 
 ### Article 24: Liability of previous users
 
