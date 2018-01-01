@@ -1,6 +1,6 @@
 # CONTRAT UNIFORME D'UTILISATION DES WAGONS
 
-Edition du 1 janvier 2017
+Edition du 1 janvier 2018
 
 ---
 
@@ -66,7 +66,9 @@ Un contractant qui, au bout de 6 mois et après s'être vu adresser un rappel de
 
 7.2 Le détenteur veille à ce que ses wagons soient entretenus conformément aux lois, réglementations et aux normes obligatoires en vigueur. Il doit en particulier désigner une entité chargée de l'entretien certifiée(ECE) et s'assurer que celle-ci assume toutes les tâches qui lui sont conférées.
 
-Le détenteur doit remettre sans délai aux EF utilisatrices qui le demandent des informations fiables concernant la maintenance (y compris le « dossier d'entretien » et le « registre d'entretien exécuté ») et les restrictions d'utilisation, nécessaires et suffisantes pour garantir la sécurité d'exploitation. Pour les besoins du présent contrat et vis-à-vis des autres contractants, le détenteur est considéré comme étant l'ECE de ses wagons, et comme en exerçant les responsabilités.
+Le détenteur doit remettre sans délai aux EF utilisatrices qui le demandent des informations fiables concernant la maintenance (y compris le « dossier d'entretien » et le « registre d'entretien exécuté ») et les restrictions d'utilisation, nécessaires et suffisantes pour garantir la sécurité d'exploitation.
+
+Pour les besoins du présent contrat et vis-à-vis des autres contractants, le détenteur est considéré comme étant l'ECE de ses wagons, et comme en exerçant les responsabilités.
 
 7.3 Le détenteur doit permettre aux EF d'effectuer toutes opérations de contrôle nécessaires sur ses wagons, notamment celles prévues par l'Annexe 9.
 
@@ -148,13 +150,7 @@ Les modalités relatives au traitement de ces documents sous forme papier ou d'e
 
 14.3 A défaut d'instructions données par le détenteur au plus tard lors de la reprise, par l'EF, du wagon déchargé, celle-ci est obligée de renvoyer le wagon sur sa gare ou zone d'attache ou sur toute autre gare convenue préalablement.
 
-### Article 15 : Informations à fournir au détenteur (applicable jusqu'au 31/03/2017)
-
-15.1 L'EF utilisatrice fournit au détenteur les informations nécessaires à l'exploitation et à l'entretien des wagons.
-
-15.2 Les EF fournissent aux détenteurs des wagons qu'elles utilisent, dans le cadre de leurs systèmes d'exploitation et de saisie, des informations relatives au kilométrage parcouru par les wagons.
-
-### Article 15 : Informations à fournir au détenteur (applicable à partir de 01/04/2017)
+### Article 15 : Informations à fournir au détenteur
 
 Les EF utilisatrices doivent en temps voulu fournir au détenteur les informations sur l'utilisation de ses wagons, conformément aux lois et règlementations nationales et internationales en vigueur.
 
@@ -165,8 +161,6 @@ L'EF qui confie un wagon à un tiers sans y avoir été autorisé par le détent
 ### Article 17 : Acceptation de wagons de détenteurs tiers
 
 Le présent contrat s'applique aux wagons de détenteurs non adhérents au CUU, à partir du moment où ils ont été acceptés, à la remise ou à l'échange, par une première EF adhérente.
-
-Dans ce cas, l'EF qui a accepté le wagon est considérée comme détenteur de celui-ci vis-à-vis des autres parties au CUU, pour ce parcours, et pour celui du retour à vide qui lui fait suite. Une mention correspondante est portée en lettre wagon CUV.
 
 Dans ce cas, l'EF qui a accepté le wagon est considérée comme détenteur de celui-ci vis-à-vis des autres parties au CUU, pour ce parcours, et pour celui du retour à vide qui lui fait suite. Une mention correspondante est portée en lettre wagon CUV.
 
@@ -228,7 +222,7 @@ Les dispositions du présent chapitre sont applicables de la même manière au t
 
 ---
 
-## CHAPITRE V : RESPONSABILITE EN CAS DE PERTE OU AVARIE D'UN WAGON
+## CHAPITRE V : RESPONSABILITE EN CAS DE PERTE OU D'AVARIE D'UN WAGON
 
 ### Article 22 : Responsabilité de l'EF utilisatrice
 
@@ -262,13 +256,13 @@ pour autant qu'aucune faute lui est prouvée.
 
 23.1 En cas de perte du wagon ou de ses accessoires, le montant de l'indemnité est calculé conformément à l'Annexe 5.
 
-23.2 En cas d'avarie du wagon ou de ses accessoires, l'indemnité est limitée aux frais de remise en état. Le dédommagement de la privation de jouissance est accordé conformément à l'article 13.3. En cas de demande de pièces de rechange adressée au détenteur pour des travaux de remise en état, la privation de jouissance est interrompue entre la date de la demande et la date de réception des pièces. L'indemnité ne peut dépasser le montant qui serait à payer en cas de perte.
+23.2 En cas d'avarie du wagon ou de ses accessoires, l'indemnité est limitée aux frais de remise en état. Le dédommagement de la privation de jouissance est accordé conformément à l'Article 13.3 et l'indemnité pour reprofilage d'un essieu monté selon l'Annexe 6, partie II. En cas de demande de pièces de rechange adressée au détenteur pour des travaux de remise en état, la privation de jouissance est interrompue entre la date de la demande et la date de réception des pièces. L'indemnité totale (indemnité de privation de jouissance et indemnité pour reprofilage d'un essieu monté comprises) ne peut pas dépasser le montant qui serait à payer en cas de perte du wagon.
 
 ### Article 24 : Responsabilité d'utilisateurs précédents
 
 24.1 Lorsque l'EF sous la garde de laquelle se trouve le wagon est déchargée de la responsabilité, tout utilisateur précédent de la chaîne d'utilisation en cours (parcours à charge ou à vide) répond vis-à-vis du détenteur des dommages aux wagons ainsi que de la perte ou des dommages aux accessoires selon l'article 22 si les EF qui lui ont succédé dans la chaîne d'utilisation ont pu s'exonérer en vertu de l'article 22.
 
-24.2 En dehors de la chaîne d'utilisation en cours, un utilisateur précédent ne répond vis-à- vis du détenteur que si le détenteur prouve qu'il a causé l'avarie et s'il ne peut pas se décharger selon l'article 22.
+24.2 En dehors de la chaîne d'utilisation en cours, un utilisateur précédent ne répond vis-à-vis du détenteur que si le détenteur prouve qu'il a causé l'avarie et s'il ne peut pas se décharger selon l'article 22.
 
 ### Article 25 : Obligation de minoration du dommage
 
@@ -288,7 +282,7 @@ L'EF utilisatrice ou l'atelier en tant que son auxiliaire d'exécution facture l
 
 27.2 Le responsable garantit l'EF utilisatrice contre toute action de tiers si aucune faute n'est imputable à l'EF utilisatrice.
 
-27.3 En cas de responsabilité partagée de l'EF utilisatrice, l'indemnité est supportée par chacun en fonction de sa part de responsabilit é.
+27.3 En cas de responsabilité partagée de l'EF utilisatrice, l'indemnité est supportée par chacun en fonction de sa part de responsabilité.
 
 27.4 Lorsqu'un tiers est responsable ou co-responsable du dommage, les parties recherchent prioritairement la responsabilité de ce tiers pour le règlement du dommage. En particulier, il appartient à la partie qui détient un contrat avec le tiers d'actionner en premier lieu celui-ci en dommages et intérêts.
 

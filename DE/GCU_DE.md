@@ -1,6 +1,6 @@
 # ALLGEMEINER VERTRAG FÜR DIE VERWENDUNG VON GÜTERWAGEN
 
-Ausgabe vom 1. Januar 2017
+Ausgabe vom 1. Januar 2018
 
 ---
 
@@ -150,13 +150,7 @@ Die Behandlungsmodalitäten dieser Dokumente in Papierform oder in elektronische
 
 14.3 Hat der Halter nicht spätestens bis zur Rücknahme eines entladenen Wagens durch das EVU Anweisungen erteilt, ist das EVU verpflichtet, den Wagen an seinen Heimatbahnhof oder eine geographische Zone oder an einen im Voraus vereinbarten Bahnhof zurückzusenden.
 
-### Artikel 15: Informationen an den Halter (Gültig bis zum 31.03.2017)
-
-15.1 Das verwendende EVU liefert dem Halter Informationen, die für den Betrieb und die Instandhaltung der Wagen erforderlich sind.
-
-15.2 Die EVU liefern den Haltern der von ihnen verwendeten Wagen im Rahmen ihrer jeweiligen Betriebs- und Erfassungssysteme Informationen über die tatsächliche Laufleistung der Wagen.
-
-### Artikel 15: Informationen an den Halter (Gültig ab 01.04.2017)
+### Artikel 15: Informationen an den Halter
 
 Die verwendenden EVU übermitteln dem Halter rechtzeitig die Informationen zum Betrieb seiner Wagen, gemäß den geltenden nationalen und internationalen Gesetzen und Vorschriften.
 
@@ -258,11 +252,11 @@ sofern ihm nicht Verschulden nachgewiesen wird.
 - Schäden, die den EVU zugeordnet sind und den Betrag von 850 EUR nicht übersteigen, werden vom verwendenden EVU getragen,
 - Schäden, die den EVU zugeordnet sind und den Betrag von 850 EUR übersteigen, werden nach Artikel 22.1 abgewickelt.
 
-### Artikel 23: Höhe der Entschädigung
+### Artikel 23: Entschädigungsbetrag
 
-23.1 Bei Verlust des Wagens oder seiner Bestandteile wird die Höhe der Entschädigung nach Anlage 5 berechnet.
+23.1 Im Falle des Verlustes des Wagens oder seiner Bestandteile wird der Entschädigungsbetrag gemäß Anlage 5 berechnet.
 
-23.2 Bei Beschädigung des Wagens oder seiner Bestandteile ist die Entschädigung auf die Instandsetzungskosten beschränkt. Ersatz für den Nutzungsausfall wird nach Artikel 13.3 gewährt. Werden für Instandsetzungsarbeiten Ersatzteile beim Halter angefordert, so wird der Nutzungsausfall zwischen dem Tag der Anforderung und dem Tag des Eintreffens der Teile unterbrochen. Die Entschädigung übersteigt nicht den Betrag, der im Falle des Verlustes zu zahlen wäre.
+23.2 Bei Beschädigung des Wagens oder seiner Bestandteile ist die Entschädigung auf die Instandsetzungskosten beschränkt. Ersatz für den Nutzungsausfall wird nach Artikel 13.3 und Ersatz für den Betriebswertverlust bei beschädigtem Radsatz nach Anlage 6, Teil II, gewährt. Werden für Instandsetzungsarbeiten Ersatzteile beim Halter angefordert, so wird der Nutzungsausfall zwischen dem Tag der Anforderung und dem Tag des Eintreffens der Teile unterbrochen. Die Gesamtentschädigung (für Nutzungsausfall und für Reprofilierung eines Radsatzes) kann nicht höher sein als der Betrag, der im Falle des Verlustes des Wagens zu zahlen wäre.
 
 ### Artikel 24: Haftung von Vorverwendern
 
