@@ -1,18 +1,16 @@
 # CONTRAT UNIFORME D'UTILISATION DES WAGONS
 
-Edition du 1 janvier 2018
+Edition du 1 janvier 2019
 
 ---
 
 ## PREAMBULE
 
-L'utilisation des wagons par les entreprises ferroviaires (EF)[*] comme moyen de transport exige la mise en place de dispositions contractuelles définissant les droits et obligations de chacune des parties.
+L'utilisation des wagons par les entreprises ferroviaires (EF)[^1] comme moyen de transport exige la mise en place de dispositions contractuelles définissant les droits et obligations de chacune des parties.
 
-Afin de garantir la sécurité et d'accroître l'efficacité et la compétitivité du fret ferroviaire, les détenteurs de wagons et EF dont les listes sont reprises en Annexe 1 conviennent d'appliquer les dispositions du présent
+Afin de garantir la sécurité et d'accroître l'efficacité et la compétitivité du fret ferroviaire, les détenteurs de wagons et EF dont les listes sont reprises en Annexe 1 conviennent d'appliquer les dispositions du présent.
 
-CONTRAT UNIFORME D'UTILISATION DES WAGONS (CUU).
-
-dans le présent texte, le signe [*] renvoie à l'Annexe 2 "Définitions".
+[^1]: dans le présent texte, le signe * renvoie à l'Annexe 2 "Définitions".
 
 ---
 
@@ -62,17 +60,17 @@ Un contractant qui, au bout de 6 mois et après s'être vu adresser un rappel de
 
 ### Article 7 : Admission technique et maintenance des wagons
 
-7.1 Le détenteur veille à ce que ses wagons soient admis techniquement[*] conformément aux lois et réglementations nationales et internationales en vigueur au moment de l'admission et restent techniquement admis tout au long de leur utilisation.
+7.1 Le détenteur veille à ce que ses wagons soient admis techniquement* conformément aux lois et réglementations nationales et internationales en vigueur au moment de l'admission et restent techniquement admis tout au long de leur utilisation.
 
 7.2 Le détenteur veille à ce que ses wagons soient entretenus conformément aux lois, réglementations et aux normes obligatoires en vigueur. Il doit en particulier désigner une entité chargée de l'entretien certifiée(ECE) et s'assurer que celle-ci assume toutes les tâches qui lui sont conférées.
 
-Le détenteur doit remettre sans délai aux EF utilisatrices qui le demandent des informations fiables concernant la maintenance (y compris le « dossier d'entretien » et le « registre d'entretien exécuté ») et les restrictions d'utilisation, nécessaires et suffisantes pour garantir la sécurité d'exploitation.
+Le détenteur doit remettre sans délai aux EF utilisatrices qui le demandent des informations fiables concernant la maintenance (y compris le « dossier d'entretien » et le « registre d'entretien exécuté ») et les restrictions d'utilisation, nécessaires et suffisantes pour garantir la sécurité d'exploitation. 
 
 Pour les besoins du présent contrat et vis-à-vis des autres contractants, le détenteur est considéré comme étant l'ECE de ses wagons, et comme en exerçant les responsabilités.
 
 7.3 Le détenteur doit permettre aux EF d'effectuer toutes opérations de contrôle nécessaires sur ses wagons, notamment celles prévues par l'Annexe 9.
 
-7.4 Avant l'utilisation de wagons / composants de wagons neufs ou transformés, le détenteur doit fournir le plus rapidement possible aux EF utilisatrices concernées sous forme électronique les informations utiles pour garantir la sécurité de l'exploitation. Ces informations comprennent les données techniques du wagon ainsi qu'un bref descriptif de toute consigne destinée aux visiteurs et agents d'exploitation. Ces informations sont toujours requises, si les wagons / composants ne sont pas conformes à l'annexe 9 du CUU.
+7.4 Le détenteur doit mettre à disposition des Entreprises Ferroviaires en temps utile sous forme électronique les informations nécessaires à l'exploitation en sécurité de ses wagons. La mise à disposition de ces informations, accompagnées le cas échéant de données supplémentaires, est régie par l'annexe 16.
 
 ### Article 8 : Inscriptions figurant sur le wagon. Identification du wagon
 
@@ -80,7 +78,7 @@ Sans préjudice des règlements en vigueur, les wagons portent les inscriptions 
 
 - l'indication du détenteur
 - inscriptions et signes sur les wagons selon Annexe 11
-- le cas échéant la gare ou la zone d'attache[*].
+- le cas échéant la gare ou la zone d'attache*.
 
 ### Article 9 : Droit de disposition du détenteur
 
@@ -98,7 +96,7 @@ Sans préjudice des règlements en vigueur, les wagons portent les inscriptions 
 
 ### Article 10 : Acceptation des wagons
 
-Sous réserve du respect par le détenteur des obligations mises à sa charge dans le chapitre II, les EF adhérentes acceptent les wagons dans le cadre de leur offre commerciale[*].
+Sous réserve du respect par le détenteur des obligations mises à sa charge dans le chapitre II, les EF adhérentes acceptent les wagons dans le cadre de leur offre commerciale*.
 
 ### Article 11 : Refus des wagons
 
@@ -195,9 +193,31 @@ Dans ce cas, l'EF qui a accepté le wagon est considérée comme détenteur de c
 
 19.3 Lorsque les dommages n'altèrent pas l'aptitude à circuler du wagon mais rendent toutefois difficile son utilisation, l'EF peut effectuer sans l'accord du détenteur des travaux de remise en état d'utilisation jusqu'à un montant de 850 EUR. L'EF peut, en concertation avec le détenteur, être autorisée à effectuer des travaux supplémentaires.
 
-19.4 A la fin des travaux de remise en état, et à défaut d'instructions particulières données par le détenteur, l'EF achemine le wagon vers sa gare destinataire initialement prévue.
+19.4 (valable avant le 01.07.2019)
+A la fin des travaux de remise en état, et à défaut d'instructions particulières données par le détenteur, l'EF achemine le wagon vers sa gare destinataire initialement prévue.
 
-19.5 Dans tous les cas dans lesquels l'EF effectue elle-même ou fait effectuer des travaux de réparation en appliquant les dispositions de l'Annexe 10 ou de l'Annexe 13, elle le fait avec tout le soin qui s'impose en recourant à des ateliers et/ou à du personnel agréés et en utilisant des matériaux homologués. Ateliers et / ou personnel agréés signifient que l'EF fait appel pour les travaux de réparation selon l'Annexe 10 à des ateliers et / ou du personnel qui sont couverts par le «Safety Management System» de l'EF. L'EF ou son auxiliaire d'exécution remet au détenteur une information sur le détail des travaux effectués, en utilisant la codification de l'annexe 10, appendice 6.
+19.4 (valable dès le 01.07.2019)
+L'EF qui a pris l'initiative des réparations selon l'annexe 10, vérifie à partir de la réponse de l'atelier, si et dans quelle mesure les travaux confiés ont été effectués. 
+
+Si, après réparation, des restrictions s'imposent à l'utilisation du wagon (par exemple aptitude à circuler, aptitude à être utilisé en service), celles-ci doivent être consignées par l'EF.
+
+A la fin des travaux de remise en état, et à défaut d'instructions particulières données par le détenteur, l'EF achemine le wagon vers sa gare destinataire initialement prévue.
+
+19.5 (valable avant le 01.07.2019)
+Dans tous les cas dans lesquels l'EF effectue elle-même ou fait effectuer des travaux de réparation en appliquant les dispositions de l'Annexe 10 ou de l'Annexe 13, elle le fait avec tout le soin qui s'impose en recourant à des ateliers et/ou à du personnel agréés et en utilisant des matériaux homologués. Ateliers et / ou personnel agréés signifient que l'EF fait appel pour les travaux de réparation selon l'Annexe 10 à des ateliers et / ou du personnel qui sont couverts par le «Safety Management System» de l'EF. L'EF ou son auxiliaire d'exécution remet au détenteur une information sur le détail des travaux effectués, en utilisant la codification de l'annexe 10, appendice 6.
+
+19.5 (valable dès le 01.07.2019)
+Dans les cas où l'EF met en œuvre elle-même des mesures en appliquant les dispositions de l'annexe 9, elle les exécute à l'aide d'un personnel qualifié et avec tout le soin qui s'impose. Par « personnel qualifié », on entend au sens de la disposition susmentionnée, le personnel qui dispose des compétences et des attributions prévues par le « Système de gestion de la sécurité » de l'EF pour exécuter les mesures requises pour remédier aux anomalies.
+
+Seuls des ateliers agréés sont habilités à réaliser les travaux de réparation en application des dispositions de l'annexe 10.
+
+Les ateliers agréés
+
+- a) disposent d'un certificat valable d'entité chargé de l'entretien qui comprend au minimum la fonction de fourniture des prestations d'entretien, et
+- b) sont enregistrés dans la banque de données pour l'interopérabilité et la sécurité de l'Agence ferroviaire de l'UE (ERADIS) et
+- c) appliquent ou font appliquer les annexes CUU 7, 9, 10 et 13 et tiennent leurs agents régulièrement informés des amendements apportés au CUU.
+
+L'EF ou son auxiliaire d'exécution remet au détenteur une information sur le détail des travaux effectués, en utilisant la codification de l'annexe 10, appendice 6.
 
 19.6 La gestion des pièces de rechange est réglée dans l'Annexe 7.
 
@@ -222,7 +242,7 @@ Les dispositions du présent chapitre sont applicables de la même manière au t
 
 ---
 
-## CHAPITRE V : RESPONSABILITE EN CAS DE PERTE OU D'AVARIE D'UN WAGON
+## CHAPITRE V : RESPONSABILITE EN CAS DE PERTE OU AVARIE D'UN WAGON
 
 ### Article 22 : Responsabilité de l'EF utilisatrice
 
