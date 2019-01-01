@@ -1,6 +1,6 @@
 # ALLGEMEINER VERTRAG FÜR DIE VERWENDUNG VON GÜTERWAGEN
 
-Ausgabe vom 1. Januar 2018
+Ausgabe vom 1. Januar 2019
 
 ---
 
@@ -8,9 +8,7 @@ Ausgabe vom 1. Januar 2018
 
 Die Verwendung von Güterwagen als Beförderungsmittel durch Eisenbahnverkehrsunternehmen (EVU)[*] erfordert die Schaffung von Vertragsbestimmungen, die die Rechte und Pflichten der Vertragspartner festlegen.
 
-Zur Gewährleistung der Sicherheit sowie zur Steigerung der Effizienz und der Wettbewerbsfähigkeit des Schienengüterverkehrs vereinbaren die in der Anlage 1 genannten Halter und EVU die Anwendung der Bestimmungen des nachstehenden
-
-ALLGEMEINEN VERTRAGES FÜR DIE VERWENDUNG VON GÜTERWAGEN (AVV).
+Zur Gewährleistung der Sicherheit sowie zur Steigerung der Effizienz und der Wettbewerbsfähigkeit des Schienengüterverkehrs vereinbaren die in der Anlage 1 genannten Halter und EVU die Anwendung der Bestimmungen des nachstehenden ALLGEMEINEN VERTRAGES FÜR DIE VERWENDUNG VON GÜTERWAGEN (AVV).
 
 im vorliegenden Text verweist das Zeichen [*] auf die Anlage 2 "Begriffsbestimmungen".
 
@@ -42,7 +40,7 @@ Die kommerziellen Bedingungen der Wagenverwendung sind nicht Gegenstand dieses V
 
 ### Artikel 3: Kündigung
 
-3.1 Jede Vertragspartei kann ihre Teilnahme an dem Vertrag durch schriftliche Erklärung gegenüber dem AVV-Büro mit einer Frist von mindestens sechs Monaten zum Ende eines Kalenderjahres kündigen. Das AVV-Büro veröffentlicht eine eingegangene Kündigung und das Datum ihres Wirksamwerdens für die Vertragsparteien der Liste aus Artikel 2.4, die monatlich vom AVV-Büro herausgegeben wird.
+3.1 Jede Vertragspartei kann ihre Teilnahme an dem Vertrag durch schriftliche Erklärung gegenüber dem AVV-Büro mit einer Frist von mindestens sechs Monaten zum Ende eines Kalenderjahres kündigen. Das AVV-Büro veröffentlicht eine eingegangene Kündigung und das Datum ihres Wirksamwerdens für die Vertragsparteien in der Liste aus Artikel 2.4, die monatlich vom AVV-Büro herausgegeben wird.
 
 3.2 Darüber hinaus kann jede Vertragspartei, die einem Antrag auf Änderung des Vertrages widersprochen hat, mit einer Frist von sechs Wochen seit Annahme des Änderungsantrages durch die Mehrheit der Vertragsparteien durch schriftliche Erklärung gegenüber dem AVV-Büro ihre Teilnahme an dem Vertrag mit Wirkung zum Inkrafttreten der Änderung kündigen.
 
@@ -52,7 +50,7 @@ Die Vertragsparteien des AVV geben sich zur Weiterentwicklung des Vertrages eine
 
 ### Artikel 5: Ausscheiden als Vertragspartei
 
-Wenn eine Vertragspartei mit der Bezahlung der nach Anlage 8, Abschnitt I Ziffer 12, auf sie entfallenden Vorauszahlungen und Kosten des AVV-Büros mit einem Betrag von mehr als 100 EUR trotz Zahlungsaufforderung länger als sechs Monate im Rückstand ist und nach einer erneuten Zahlungsaufforderung den ausstehenden Betrag nicht binnen zwei Monaten nach Absendung dieser Aufforderung ausgleicht, wird ihr Ausscheiden aus dem Kreis der Vertragsparteien im monatlichen Verzeichnis gemäß Artikel 2.4 bekannt gegeben. Damit ist sie Dritter im Sinne der Artikel 16 und 17. Das AVV-Büro veröffentlicht eine eingegangene Kündigung und das Datum ihres Wirksamwerdens für die Vertragsparteien der Liste aus Artikel 2.4, die monatlich vom AVV-Büro herausgegeben wird. Damit ist sie Dritter im Sinne der Artikel 16 und 17.
+Wenn eine Vertragspartei mit der Bezahlung der nach Anlage 8, Abschnitt I Ziffer 12, auf sie entfallenden Kosten des AVV-Büros mit einem Betrag von mehr als 100 EUR trotz Zahlungsaufforderung länger als sechs Monate im Rückstand ist und nach einer erneuten Zahlungsaufforderung den ausstehenden Betrag nicht binnen zwei Monaten nach Absendung dieser Aufforderung ausgleicht, wird ihr Ausscheiden aus dem Kreis der Vertragsparteien im monatlichen Verzeichnis gemäß Artikel 2.4 bekannt gegeben. Damit ist sie Dritter im Sinne der Artikel 16 und 17.
 
 ### Artikel 6: bleibt frei
 
@@ -72,7 +70,7 @@ Für die Zwecke dieses Vertrages und gegenüber den übrigen Vertragsparteien wi
 
 7.3 Der Halter gestattet den EVU, alle erforderlichen Kontrollen, insbesondere die in Anlage 9 vorgesehenen, an seinen Wagen vorzunehmen.
 
-7.4 Der Halter muss rechtzeitig vor dem Einsatz neuer oder umgebauter Güterwagen / Komponenten an Güterwagen den betroffenen Verwendern die für den sicheren Eisenbahnbetrieb nötigen Informationen in elektronischer Form bereitstellen. Diese Informationen umfassen die technischen Daten des Wagens, die Kurzbeschreibung von allfälligen Handlungsanweisungen für den Technischen Wagendienst und den Betrieb. Nötig sind die Informationen immer dann, wenn die Güterwagen /Komponenten nicht der Anlage 9 AVV entsprechen.
+7.4 Der Halter muss den Eisenbahnverkehrsunternehmen rechtzeitig die für den sicheren Eisenbahnbetrieb nötigen Informationen seiner Wagen in elektronischer Form bereitstellen. Die Bereitstellung dieser Informationen und ggf. zusätzlicher Daten ist in der Anlage 16 geregelt.
 
 ### Artikel 8: Wagenanschriften. Identifizierung der Wagen
 
@@ -195,9 +193,31 @@ In diesem Falle gilt das EVU, das den Wagen übernommen hat, für diesen Lauf un
 
 19.3 Wenn die Schäden die Lauffähigkeit des Wagens nicht beeinträchtigen, aber seine Verwendung erschweren, kann das EVU Arbeiten zur Wiederherstellung der Verwendungsfähigkeit bis zu einem Höchstbetrag von 850 EUR ohne Zustimmung des Halters ausführen. Das EVU kann durch Vereinbarung mit dem Halter ermächtigt werden, zusätzliche Arbeiten auszuführen.
 
-19.4 Nach Beendigung der Instandsetzungsarbeiten und sofern der Halter keine besonderen Anweisungen erteilt hat, sendet das EVU den Wagen an seinen ursprünglich vorgesehenen Bestimmungsbahnhof.
+19.4 (gültig vor dem 01.07.2019)
+Nach Beendigung der Instandsetzungsarbeiten und sofern der Halter keine besonderen Anweisungen erteilt hat, sendet das EVU den Wagen an seinen ursprünglich vorgesehenen Bestimmungsbahnhof.
 
-19.5 In allen Fällen, in denen das EVU die Instandsetzungsarbeiten in Anwendung der Bestimmungen der Anlage 10 oder der Anlage 13 selbst ausführt oder ausführen lässt, muss es dies mit der gebotenen Sorgfalt tun und auf zugelassene Werkstätten und/oder Mitarbeiter zurückgreifen und zugelassene Materialien verwenden. Zugelassene Werkstätten und/oder Mitarbeiter bedeutet, dass das EVU für die Instandsetzungsarbeiten gemäß Anlage 10 Werkstätten und/oder Mitarbeiter beauftragt, welche mittels „Safety Management System“ des EVU abgesichert sind. Das EVU oder sein Erfüllungsgehilfe muss den Halter über die ausgeführten Arbeiten, unter Verwendung der Codierung laut Anlage 10, Anhang 6, unterrichten.
+19.4 (gültig ab 01.07.2019)
+Das EVU, welches die Instandsetzung gemäß Anlage 10 veranlasst hat, prüft anhand der Rückmeldung der Werkstatt, ob und inwieweit die beauftragten Arbeiten durchgeführt worden sind.
+
+Sollten sich nach der Instandsetzung Nutzungseinschränkungen (z.B. Lauffähigkeit, Betriebstauglichkeit) ergeben, so sind diese vom EVU zu dokumentieren.
+
+Nach Beendigung der Instandsetzungsarbeiten und sofern der Halter keine besonderen Anweisungen erteilt hat, sendet das EVU den Wagen an seinen ursprünglich vorgesehenen Bestimmungsbahnhof.
+
+19.5 (gültig vor dem 01.07.2019)
+In allen Fällen, in denen das EVU die Instandsetzungsarbeiten in Anwendung der Bestimmungen der Anlage 10 oder der Anlage 13 selbst ausführt oder ausführen lässt, muss es dies mit der gebotenen Sorgfalt tun und auf zugelassene Werkstätten und/oder Mitarbeiter zurückgreifen und zugelassene Materialien verwenden. Zugelassene Werkstätten und/oder Mitarbeiter bedeutet, dass das EVU für die Instandsetzungsarbeiten gemäß Anlage 10 Werkstätten und/oder Mitarbeiter beauftragt, welche mittels „Safety Management System“ des EVU abgesichert sind. Das EVU oder sein Erfüllungsgehilfe muss den Halter über die ausgeführten Arbeiten, unter Verwendung der Codierung laut Anlage 10, Anhang 6, unterrichten.
+
+19.5 (gültig ab 01.07.2019)
+In den Fällen, in denen das EVU Maßnahmen in Anwendung der Bestimmungen der Anlage 9 selbst ausführt, muss es dies mit qualifiziertem Personal und der gebotenen Sorgfalt tun. Qualifiziertes Personal (Betriebspersonal) im Sinne der vorstehenden Bestimmung ist Personal, das über die im Sicherheitsmanagementsystem des EVU hinterlegten Befähigungen und Befugnisse verfügt, um die Abhilfemaßnahmen ausführen zu können.
+
+Die Instandsetzungsarbeiten in Anwendung der Bestimmungen der Anlage 10 dürfen nur durch zugelassene Werkstätten ausgeführt werden.
+
+Zugelassene Werkstätten sind Werkstätten, die
+
+- a) über eine gültige Instandhaltungsstellen-Bescheinigung verfügen, die mindestens die Instandhaltungserbringungsfunktion beinhaltet, und
+- b) in der Datenbank für Interoperabilität und Sicherheit der Europäischen Agentur für Eisenbahnen (ERADIS) verzeichnet sind und
+- c) in den Bestimmungen des AVVs Anlagen 7, 9, 10 und 13 unterwiesen sind und ihre Mitarbeiter regelmäßig über die Änderungen im AVV unterweisen.
+
+Das EVU oder sein Erfüllungsgehilfe muss den Halter über die ausgeführten Arbeiten, unter Verwendung der Codierung laut Anlage 10, Anhang 6, unterrichten.
 
 19.6 Das Ersatzeilmanagement ist in Anlage 7 geregelt.
 

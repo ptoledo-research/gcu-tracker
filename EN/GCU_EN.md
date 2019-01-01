@@ -1,18 +1,16 @@
 # GENERAL CONTRACT OF USE FOR WAGONS
 
-Edition dated 1 January 2018
+Edition dated 1 January 2019
 
 ---
 
 ## PREAMBLE
 
-The use of wagons by railway undertakings (RU)[*] as a means of transport necessitates the adoption of contractual provisions setting out the rights and obligations of each party.
+The use of wagons by railway undertakings (RU)[1] as a means of transport necessitates the adoption of contractual provisions setting out the rights and obligations of each party.
 
 In order to ensure the safety and to improve the efficiency and competitiveness of railway freight traffic, the wagon keepers and RUs listed in Appendix 1 hereby agree to apply the provisions of this
 
-GENERAL CONTRACT OF USE (GCU).
-
-Terms marked with an asterisk ([*]) are explained in Appendix 2 (Definitions).
+[1] Terms marked with an asterisk (*) are explained in Appendix 2 (Definitions)
 
 ---
 
@@ -54,7 +52,7 @@ The parties to the GCU shall adopt an Internal Regulation (Appendix 8) for the f
 
 If due amounts of more than 100 EUR owed by a signatory according to section I point 12 of Appendix 8 have been outstanding for more than six months and after an additional request for payment are not paid by the signatory within two months after the request has been sent, the discontinuance of its being a signatory shall be published in the monthly list according to article 2.4. From then on it shall be considered to be a third party according to articles 16 and 17.
 
-### Article 6: in abeyance
+### Article 6: In abeyance
 
 ---
 
@@ -72,7 +70,7 @@ For the purposes of this contract and vis-à-vis the other signatories, the keep
 
 7.3 The keeper must allow the RUs to conduct any inspections on wagons that may be necessary, in particular those referred to in Appendix 9.
 
-7.4 The keeper must provide the impacted user RUs with the information required for safe railway operations in electronic format as soon as possible before the use of new or retrofitted wagons / wagon components. This information shall include the technical data of the wagon and a brief description of any instructions destined for technical inspectors and operational staff. Information is always required if the wagons / components do not comply with Appendix 9 to the GCU.
+7.4 The keeper must provide the impacted user railway undertakings with the information on its wagons required for safe railway operations in electronic format as soon as possible. The provision of this information and additional data - where relevant - is provided for in Appendix 16.
 
 ### Article 8: Inscriptions and signs on the wagon. Identification of the wagon
 
@@ -102,7 +100,7 @@ Subject to compliance by the keeper with the obligations incumbent on him under 
 
 ### Article 11: Refusal of wagons
 
-An RU may refuse wagons if
+An RU may refuse wagons if:
 
 - their acceptance is prohibited by a competent authority;
 - it is temporarily impossible to accept them for operating reasons specific to the RU concerned;
@@ -195,9 +193,31 @@ In such cases, the RU which accepts the wagon is considered as its keeper vis-à
 
 19.3 When the damage does not affect the wagon's suitability to run, but makes its use difficult, the RU may carry out work to make the wagon fit for use again without the keeper's agreement, up to an amount of 850 EUR. By agreement with the keeper, the RU may be authorised to carry out additional work.
 
-19.4 On completion of the repairs and failing any specific instructions from the keeper, the RU shall forward the wagon to the destination station for which it was initially bound.
+19.4 (valid before 01 July 2019)
+On completion of the repairs and failing any specific instructions from the keeper, the RU shall forward the wagon to the destination station for which it was initially bound.
 
-19.5 In all cases where the RU carries out - or arranges to have carried out - repair work in application of the provisions of Appendix 10 or Appendix 13, it shall do so with all due care, making use of approved workshops and/or staff and approved materials. Approved workshops and/or staff mean that an RU has requested repair work in accordance with Appendix 10 from workshops and/or staff covered by the “safety management system” of the RU. The RU or its auxiliary performing the work shall provide detailed information of the work carried out, using the codes supplied in Appendix 10, Annexe 6.
+19.4 (valid from 01 July 2019)
+The RU that initiated the maintenance in accordance with Appendix 10 shall check whether and to what extent the work requested has been completed on the basis of information received from the workshop.
+
+Any restrictions on use (e.g. fitness to run, fitness for service) that become apparent after the repairs must be documented by the RU.
+
+On completion of the repairs and failing any specific instructions from the keeper, the RU shall forward the wagon to the destination station for which it was initially bound.
+
+19.5 (valid before 01 July 2019)
+In all cases where the RU carries out - or arranges to have carried out - repair work in application of the provisions of Appendix 10 or Appendix 13, it shall do so with all due care, making use of approved workshops and/or staff and approved materials. Approved workshops and/or staff mean that an RU has requested repair work in accordance with Appendix 10 from workshops and/or staff covered by the "safety management system" of the RU. The RU or its auxiliary performing the work shall provide detailed information of the work carried out, using the codes supplied in Appendix 10, Annexe 6.
+
+19.5 (valid from 01 July 2019)
+In cases where the RU carries out measures in application of the provisions of Appendix 9, it shall do so with qualified staff and all due care. In the context of the preceding provision, "qualified staff" (operations staff) means staff possessing the competences and authorisations to take corrective measures, described in the RU's safety management system (SMS).
+
+Repair work in application of the provisions of Appendix 10 may only be performed by approved workshops.
+
+Approved workshops are:
+
+- a) Workshops which have a valid certificate for an entity in charge of maintenance (ECM certificate) containing the maintenance delivery function as a minimum, and
+- b) are listed in the European Railway Agency Database of Interoperability and Safety (ERADIS) and
+- c) which are conversant with Appendices 7, 9, 10 and 13 to the GCU and instruct their employees on changes to the GCU on a regular basis.
+
+The RU or his auxiliary must inform the keeper of the work performed, using the codes provided in Appendix 10, Annex 6.
 
 19.6 Management of spare parts is covered in Appendix 7.
 
@@ -314,11 +334,11 @@ When a signatory fails by its own fault to meet an obligation which is due under
 
 ### Article 32: Competent jurisdiction
 
-Unless otherwise agreed between the parties, the competent jurisdiction shall be that in which the defendent is established.
+Unless otherwise agreed between the parties, the competent jurisdiction shall be that in which the defendant is established.
 
 ### Article 33: Limitation
 
-33.1 The period of limitation for actions based on chapter III shall be one year. The period of limitation for actions based on chapter III shall be one year. The period of limitation for actions based on chapters V and VI shall be three years.
+33.1 The period of limitation for actions based on chapter III shall be one year. The period of limitation for actions based on chapters V and VI shall be three years.
 
 33.2 The period of limitation shall run as follows:
 
