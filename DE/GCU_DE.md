@@ -1,6 +1,6 @@
 # ALLGEMEINER VERTRAG FÜR DIE VERWENDUNG VON GÜTERWAGEN
 
-Ausgabe vom 1. Januar 2019
+Ausgabe vom 1. Januar 2020
 
 ---
 
@@ -193,21 +193,13 @@ In diesem Falle gilt das EVU, das den Wagen übernommen hat, für diesen Lauf un
 
 19.3 Wenn die Schäden die Lauffähigkeit des Wagens nicht beeinträchtigen, aber seine Verwendung erschweren, kann das EVU Arbeiten zur Wiederherstellung der Verwendungsfähigkeit bis zu einem Höchstbetrag von 850 EUR ohne Zustimmung des Halters ausführen. Das EVU kann durch Vereinbarung mit dem Halter ermächtigt werden, zusätzliche Arbeiten auszuführen.
 
-19.4 (gültig vor dem 01.07.2019)
-Nach Beendigung der Instandsetzungsarbeiten und sofern der Halter keine besonderen Anweisungen erteilt hat, sendet das EVU den Wagen an seinen ursprünglich vorgesehenen Bestimmungsbahnhof.
-
-19.4 (gültig ab 01.07.2019)
-Das EVU, welches die Instandsetzung gemäß Anlage 10 veranlasst hat, prüft anhand der Rückmeldung der Werkstatt, ob und inwieweit die beauftragten Arbeiten durchgeführt worden sind.
+19.4 Das EVU, welches die Instandsetzung gemäß Anlage 10 veranlasst hat, prüft anhand der Rückmeldung der Werkstatt, ob und inwieweit die beauftragten Arbeiten durchgeführt worden sind.
 
 Sollten sich nach der Instandsetzung Nutzungseinschränkungen (z.B. Lauffähigkeit, Betriebstauglichkeit) ergeben, so sind diese vom EVU zu dokumentieren.
 
 Nach Beendigung der Instandsetzungsarbeiten und sofern der Halter keine besonderen Anweisungen erteilt hat, sendet das EVU den Wagen an seinen ursprünglich vorgesehenen Bestimmungsbahnhof.
 
-19.5 (gültig vor dem 01.07.2019)
-In allen Fällen, in denen das EVU die Instandsetzungsarbeiten in Anwendung der Bestimmungen der Anlage 10 oder der Anlage 13 selbst ausführt oder ausführen lässt, muss es dies mit der gebotenen Sorgfalt tun und auf zugelassene Werkstätten und/oder Mitarbeiter zurückgreifen und zugelassene Materialien verwenden. Zugelassene Werkstätten und/oder Mitarbeiter bedeutet, dass das EVU für die Instandsetzungsarbeiten gemäß Anlage 10 Werkstätten und/oder Mitarbeiter beauftragt, welche mittels „Safety Management System“ des EVU abgesichert sind. Das EVU oder sein Erfüllungsgehilfe muss den Halter über die ausgeführten Arbeiten, unter Verwendung der Codierung laut Anlage 10, Anhang 6, unterrichten.
-
-19.5 (gültig ab 01.07.2019)
-In den Fällen, in denen das EVU Maßnahmen in Anwendung der Bestimmungen der Anlage 9 selbst ausführt, muss es dies mit qualifiziertem Personal und der gebotenen Sorgfalt tun. Qualifiziertes Personal (Betriebspersonal) im Sinne der vorstehenden Bestimmung ist Personal, das über die im Sicherheitsmanagementsystem des EVU hinterlegten Befähigungen und Befugnisse verfügt, um die Abhilfemaßnahmen ausführen zu können.
+19.5 In den Fällen, in denen das EVU Maßnahmen in Anwendung der Bestimmungen der Anlage 9 selbst ausführt, muss es dies mit qualifiziertem Personal und der gebotenen Sorgfalt tun. Qualifiziertes Personal (Betriebspersonal) im Sinne der vorstehenden Bestimmung ist Personal, das über die im Sicherheitsmanagementsystem des EVU hinterlegten Befähigungen und Befugnisse verfügt, um die Abhilfemaßnahmen ausführen zu können.
 
 Die Instandsetzungsarbeiten in Anwendung der Bestimmungen der Anlage 10 dürfen nur durch zugelassene Werkstätten ausgeführt werden.
 
@@ -262,9 +254,7 @@ Ein Halter kann sich nicht auf den versteckten Mangel eines eigenen Wagens beruf
 22.3 Das EVU haftet nicht
 
 - für Verlust und Beschädigung loser Bestandteile, die an den Wagenlängsseiten nicht angeschrieben sind
-- für Verlust und Beschädigung von Zubehör (Abfüllschläuche, Werkzeuge etc.)
-
-sofern ihm nicht Verschulden nachgewiesen wird.
+- für Verlust und Beschädigung von Zubehör (Abfüllschläuche, Werkzeuge etc.) sofern ihm nicht Verschulden nachgewiesen wird.
 
 22.4 Zur Erleichterung der Schadensabwicklung und um dem normalen Verschleiß der Güterwagen, der Qualität ihrer Instandhaltung und ihrer Verwendung durch Dritte Rechnung zu tragen, wird der Schadenskatalog für Güterwagen gemäß Anlage 12 wie folgt angewendet:
 
@@ -324,9 +314,15 @@ Die Vertragsparteien haften für ihre Bediensteten und für andere Personen, der
 
 Die EVU sind verpflichtet dafür zu sorgen, dass Verlader die geltenden UIC-Verladerichtlinien einhalten.
 
-### Artikel 30: Abrechnungen und Zahlungen
+### Artikel 30: Rechnungslegung, Zahlung und Verzugszinsen
 
-Für alle Abrechnungen und Zahlungen ist der EURO (ISO-Kode: EUR) als Währungseinheit zu verwenden.
+30.1 Für alle Abrechnungen und Zahlungen ist der EURO (ISO-Kode: EUR) als Währungseinheit zu verwenden.
+
+30.2 Die Zahlungsfrist beträgt längstens sechzig (60) Kalendertage nach Erhalt der Rechnung ein-schließlich der entsprechenden Belege. Eine Rechnung gilt vom Schuldner als bezahlt an dem Tage der Gutschrift des vollständigen geschuldeten Betrages auf dem angegebenen Konto des Gläubigers.
+
+30.3 Bei Überschreitung der Zahlungsfrist wird dem Gläubiger das Recht eingeräumt, dem säumigen Schuldner Verzugszinsen ab dem einundsechzigsten (61.) Tag für den nicht bezahlten Betrag zu berechnen.
+
+30.4 Der Zinssatz per annum berechnet sich wie folgt: von der Europäischen Zentralbank auf ihre jüngsten Hauptrefinanzierungsoperationen angewendeter Zinssatz (MRO) zuzüglich acht Pro-zentpunkte. Als Berechnungsgrundlage gilt der jeweils am 1. Januar des Kalenderjahres, in dem die Rechnungsstellung erfolgte, gültige Zinssatz.
 
 ### Artikel 31: Schadensersatzpflicht
 

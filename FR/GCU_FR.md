@@ -1,16 +1,16 @@
 # CONTRAT UNIFORME D'UTILISATION DES WAGONS
 
-Edition du 1 janvier 2019
+Edition du 1 janvier 2020
 
 ---
 
 ## PREAMBULE
 
-L'utilisation des wagons par les entreprises ferroviaires (EF)[^1] comme moyen de transport exige la mise en place de dispositions contractuelles définissant les droits et obligations de chacune des parties.
+L'utilisation des wagons par les entreprises ferroviaires (EF)[*] comme moyen de transport exige la mise en place de dispositions contractuelles définissant les droits et obligations de chacune des parties.
 
 Afin de garantir la sécurité et d'accroître l'efficacité et la compétitivité du fret ferroviaire, les détenteurs de wagons et EF dont les listes sont reprises en Annexe 1 conviennent d'appliquer les dispositions du présent.
 
-[^1]: dans le présent texte, le signe * renvoie à l'Annexe 2 "Définitions".
+[*] dans le présent texte, le signe * renvoie à l'Annexe 2 "Définitions".
 
 ---
 
@@ -40,9 +40,9 @@ Les conditions commerciales d'utilisation de wagons n'entrent pas dans les dispo
 
 ### Article 3 : Dénonciation
 
-3.1. Chaque adhérent peut dénoncer le présent contrat pour la fin de chaque année civile moyennant un préavis d'au moins six mois par une déclaration écrite adressée au bureau CUU. Une dénonciation ainsi que la date à laquelle elle prend effet sont communiqués aux adhérents dans la liste selon l'article 2.4 publiée mensuellement par le Bureau CUU.
+3.1 Chaque adhérent peut dénoncer le présent contrat pour la fin de chaque année civile moyennant un préavis d'au moins six mois par une déclaration écrite adressée au bureau CUU. Une dénonciation ainsi que la date à laquelle elle prend effet sont communiqués aux adhérents dans la liste selon l'article 2.4 publiée mensuellement par le Bureau CUU.
 
-3.2. En outre, tout contractant ayant voté contre une proposition de modification peut dénoncer le contrat dès la mise en vigueur de cette modification, par une déclaration écrite adressée au Bureau CUU dans un délai de six semaines après l'adoption de la modification par la majorité des contractants.
+3.2 En outre, tout contractant ayant voté contre une proposition de modification peut dénoncer le contrat dès la mise en vigueur de cette modification, par une déclaration écrite adressée au Bureau CUU dans un délai de six semaines après l'adoption de la modification par la majorité des contractants.
 
 ### Article 4 : Actualisation du contrat
 
@@ -64,7 +64,7 @@ Un contractant qui, au bout de 6 mois et après s'être vu adresser un rappel de
 
 7.2 Le détenteur veille à ce que ses wagons soient entretenus conformément aux lois, réglementations et aux normes obligatoires en vigueur. Il doit en particulier désigner une entité chargée de l'entretien certifiée(ECE) et s'assurer que celle-ci assume toutes les tâches qui lui sont conférées.
 
-Le détenteur doit remettre sans délai aux EF utilisatrices qui le demandent des informations fiables concernant la maintenance (y compris le « dossier d'entretien » et le « registre d'entretien exécuté ») et les restrictions d'utilisation, nécessaires et suffisantes pour garantir la sécurité d'exploitation. 
+Le détenteur doit remettre sans délai aux EF utilisatrices qui le demandent des informations fiables concernant la maintenance (y compris le « dossier d'entretien » et le « registre d'entretien exécuté ») et les restrictions d'utilisation, nécessaires et suffisantes pour garantir la sécurité d'exploitation.
 
 Pour les besoins du présent contrat et vis-à-vis des autres contractants, le détenteur est considéré comme étant l'ECE de ses wagons, et comme en exerçant les responsabilités.
 
@@ -193,21 +193,13 @@ Dans ce cas, l'EF qui a accepté le wagon est considérée comme détenteur de c
 
 19.3 Lorsque les dommages n'altèrent pas l'aptitude à circuler du wagon mais rendent toutefois difficile son utilisation, l'EF peut effectuer sans l'accord du détenteur des travaux de remise en état d'utilisation jusqu'à un montant de 850 EUR. L'EF peut, en concertation avec le détenteur, être autorisée à effectuer des travaux supplémentaires.
 
-19.4 (valable avant le 01.07.2019)
-A la fin des travaux de remise en état, et à défaut d'instructions particulières données par le détenteur, l'EF achemine le wagon vers sa gare destinataire initialement prévue.
-
-19.4 (valable dès le 01.07.2019)
-L'EF qui a pris l'initiative des réparations selon l'annexe 10, vérifie à partir de la réponse de l'atelier, si et dans quelle mesure les travaux confiés ont été effectués. 
+19.4 L'EF qui a pris l'initiative des réparations selon l'annexe 10, vérifie à partir de la réponse de l'atelier, si et dans quelle mesure les travaux confiés ont été effectués.
 
 Si, après réparation, des restrictions s'imposent à l'utilisation du wagon (par exemple aptitude à circuler, aptitude à être utilisé en service), celles-ci doivent être consignées par l'EF.
 
 A la fin des travaux de remise en état, et à défaut d'instructions particulières données par le détenteur, l'EF achemine le wagon vers sa gare destinataire initialement prévue.
 
-19.5 (valable avant le 01.07.2019)
-Dans tous les cas dans lesquels l'EF effectue elle-même ou fait effectuer des travaux de réparation en appliquant les dispositions de l'Annexe 10 ou de l'Annexe 13, elle le fait avec tout le soin qui s'impose en recourant à des ateliers et/ou à du personnel agréés et en utilisant des matériaux homologués. Ateliers et / ou personnel agréés signifient que l'EF fait appel pour les travaux de réparation selon l'Annexe 10 à des ateliers et / ou du personnel qui sont couverts par le «Safety Management System» de l'EF. L'EF ou son auxiliaire d'exécution remet au détenteur une information sur le détail des travaux effectués, en utilisant la codification de l'annexe 10, appendice 6.
-
-19.5 (valable dès le 01.07.2019)
-Dans les cas où l'EF met en œuvre elle-même des mesures en appliquant les dispositions de l'annexe 9, elle les exécute à l'aide d'un personnel qualifié et avec tout le soin qui s'impose. Par « personnel qualifié », on entend au sens de la disposition susmentionnée, le personnel qui dispose des compétences et des attributions prévues par le « Système de gestion de la sécurité » de l'EF pour exécuter les mesures requises pour remédier aux anomalies.
+19.5 Dans les cas où l'EF met en œuvre elle-même des mesures en appliquant les dispositions de l'annexe 9, elle les exécute à l'aide d'un personnel qualifié et avec tout le soin qui s'impose. Par « personnel qualifié », on entend au sens de la disposition susmentionnée, le personnel qui dispose des compétences et des attributions prévues par le « Système de gestion de la sécurité » de l'EF pour exécuter les mesures requises pour remédier aux anomalies.
 
 Seuls des ateliers agréés sont habilités à réaliser les travaux de réparation en application des dispositions de l'annexe 10.
 
@@ -262,9 +254,7 @@ Le détenteur ne peut arguer de la présence d'un vice caché de son wagon pour 
 22.3 L'EF n'est pas responsable :
 
 - de la perte et de la détérioration d'accessoires amovibles qui ne sont pas inscrits sur les deux côtés du wagon
-- de la perte et de la détérioration d'agrès d'outillage (tuyaux de remplissage, outils, etc...)
-
-pour autant qu'aucune faute lui est prouvée.
+- de la perte et de la détérioration d'agrès d'outillage (tuyaux de remplissage, outils, etc...) pour autant qu'aucune faute lui est prouvée.
 
 22.4 Pour faciliter le traitement des avaries et pour tenir compte de l'usure normale du wagon, de la qualité de son entretien et de son utilisation par des tiers, le catalogue des avaries figurant à l'Annexe 12 est appliqué comme suit :
 
@@ -324,9 +314,15 @@ Les parties au contrat sont responsables de leurs agents et des autres personnes
 
 Les EF sont tenues de faire respecter par les expéditeurs les directives de chargement de l'UIC en vigueur.
 
-### Article 30 : Décomptes et paiements
+### Article 30 : Facturation, paiements et intérêts de retard
 
-L'EURO (code ISO : EUR) est à utiliser comme unité monétaire pour tous les décomptes et paiements.
+30.1 L'EURO (code ISO : EUR) est à utiliser comme unité monétaire pour tous les décomptes et paiements.
+
+30.2 Le délai de paiement maximum est de soixante (60) jours après la date de la réception de la facture accompagnée des justificatifs appropriés. Une facture est considérée comme payée le jour où le montant total dû est crédité sur le compte destiné du créancier.
+
+30.3 Passé ce délai de paiement le créancier a le droit de demander pour la partie non-payée du montant dû des intérêts de retard au débiteur, à compter du soixante-unième (61e) jour.
+
+30.4 Le taux d'intérêt par année se calcule comme suit : le taux d'intérêt appliqué par la Banque centrale européenne à ses opérations principales de refinancement les plus récentes (MRO), majoré de huit points de pourcentage. La base de calcul est le taux en vigueur le 1er janvier de l'année de l'établissement de la facture.
 
 ### Article 31 : Obligation à dommages-intérêts
 
@@ -354,4 +350,3 @@ Les correspondances entre deux membres du CUU de langues nationales différentes
 
 ### Article 35 : Entrée en vigueur
 
-Le présent contrat entre en vigueur le 01.07.2006.
