@@ -1,6 +1,6 @@
 # ALLGEMEINER VERTRAG FÜR DIE VERWENDUNG VON GÜTERWAGEN
 
-Ausgabe vom 1. Januar 2020
+Ausgabe vom 1. Januar 2021
 
 ---
 
