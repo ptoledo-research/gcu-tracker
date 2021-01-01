@@ -1,6 +1,6 @@
 # GENERAL CONTRACT OF USE FOR WAGONS
 
-Edition dated 1 January 2020
+Edition dated 1 January 2021
 
 ---
 
@@ -10,7 +10,7 @@ The use of wagons by railway undertakings (RU)[*] as a means of transport necess
 
 In order to ensure the safety and to improve the efficiency and competitiveness of railway freight traffic, the wagon keepers and RUs listed in Appendix 1 hereby agree to apply the provisions of this
 
-[*] Terms marked with an asterisk (*) are explained in Appendix 2 (Definitions)
+Terms marked with an asterisk ([*]) are explained in Appendix 2 (Definitions).
 
 ---
 

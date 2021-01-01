@@ -1,6 +1,6 @@
 # CONTRAT UNIFORME D'UTILISATION DES WAGONS
 
-Edition du 1 janvier 2020
+Edition du 1 janvier 2021
 
 ---
 
@@ -10,7 +10,7 @@ L'utilisation des wagons par les entreprises ferroviaires (EF)[*] comme moyen de
 
 Afin de garantir la sécurité et d'accroître l'efficacité et la compétitivité du fret ferroviaire, les détenteurs de wagons et EF dont les listes sont reprises en Annexe 1 conviennent d'appliquer les dispositions du présent.
 
-[*] dans le présent texte, le signe * renvoie à l'Annexe 2 "Définitions".
+dans le présent texte, le signe * renvoie à l'Annexe 2 "Définitions".
 
 ---
 
@@ -350,3 +350,4 @@ Les correspondances entre deux membres du CUU de langues nationales différentes
 
 ### Article 35 : Entrée en vigueur
 
+Le présent contrat entre en vigueur le 01.07.2006.
