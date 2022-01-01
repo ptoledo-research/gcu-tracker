@@ -1,6 +1,6 @@
 # ALLGEMEINER VERTRAG FÜR DIE VERWENDUNG VON GÜTERWAGEN
 
-Ausgabe vom 1. Januar 2021
+Ausgabe vom 1. Januar 2022
 
 ---
 
@@ -32,7 +32,7 @@ Die kommerziellen Bedingungen der Wagenverwendung sind nicht Gegenstand dieses V
 
 2.1 Der Vertrag geht im internationalen Eisenbahnverkehr den Einheitlichen Rechtsvorschriften CUV (Anhang D zum COTIF 1999) und in nationalen Eisenbahnverkehren den gegebenen falls anwendbaren nationalen Vorschriften vor, soweit dies jeweils zulässig ist.
 
-2.2 Ein Beitritt wird zum ersten Tag des nächsten Monats wirksam, wenn die Beitrittserklärung dem AVV-Büro mindestens 2 Wochen vorher zugegangen ist.
+2.2 Ein Beitritt wird zum ersten Tag des nächsten Monats wirksam, wenn die Beitrittserklärung dem AVV-Büro mindestens 15 Tage vorher zugegangen ist.
 
 2.3 Die Bestimmungen dieses multilateralen Vertrags gelten zwischen den Vertragsparteien, soweit sie untereinander nichts anderes vereinbart haben.
 
