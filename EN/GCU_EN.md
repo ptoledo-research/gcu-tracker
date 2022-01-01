@@ -1,6 +1,6 @@
 # GENERAL CONTRACT OF USE FOR WAGONS
 
-Edition dated 1 January 2021
+Edition dated 1 January 2022
 
 ---
 
