@@ -1,6 +1,6 @@
 # ALLGEMEINER VERTRAG FÜR DIE VERWENDUNG VON GÜTERWAGEN
 
-Ausgabe vom 1. Januar 2022
+Ausgabe vom 1. Januar 2023
 
 ---
 
@@ -60,7 +60,7 @@ Wenn eine Vertragspartei mit der Bezahlung der nach Anlage 8, Abschnitt I Ziffer
 
 ### Artikel 7: Technische Zulassung und Instandhaltung der Wagen
 
-7.1 Der Halter hat dafür zu sorgen, dass seine Wagen den zum Zeitpunkt der Zulassung geltenden nationalen und internationalen Gesetzen und Vorschriften technisch zugelassen[*] sind und während ihrer Einsatzzeit technisch zugelassen bleiben.
+7.1 Der Halter hat dafür zu sorgen, dass seine Wagen gemäß den zum Zeitpunkt der Zulassung geltenden nationalen und internationalen Gesetzen und Vorschriften technisch zugelassen[*] sind und während ihrer Einsatzzeit technisch zugelassen bleiben.
 
 7.2 Der Halter hat dafür zu sorgen, dass seine Wagen entsprechend den geltenden Gesetzen, Vorschriften und verbindlichen Normen instand gehalten werden. Er hat insbesondere eine zertifizierte für die Instandhaltung zuständige Stelle (ECM) zu bestimmen und sicherzustellen, dass die ECM alle ihr obliegenden Aufgaben erledigt.
 
