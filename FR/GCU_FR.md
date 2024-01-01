@@ -1,6 +1,6 @@
 # CONTRAT UNIFORME D'UTILISATION DES WAGONS
 
-Edition du 1 janvier 2023
+Edition du 1 janvier 2024
 
 ---
 
