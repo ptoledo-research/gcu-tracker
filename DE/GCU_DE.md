@@ -1,6 +1,6 @@
 # ALLGEMEINER VERTRAG FÜR DIE VERWENDUNG VON GÜTERWAGEN
 
-Ausgabe vom 1. Januar 2025
+Ausgabe vom 1. Januar 2026
 
 ---
 
@@ -56,21 +56,23 @@ Wenn eine Vertragspartei mit der Bezahlung der nach Anlage 8, Abschnitt I Ziffer
 
 ---
 
-## KAPITEL II: PFLICHTEN UND RECHTE DES HALTERS
+## KAPITEL II: RECHTE UND PFLICHTEN DES HALTERS
 
 ### Artikel 7: Technische Zulassung und Instandhaltung der Wagen
 
 7.1 Der Halter hat dafür zu sorgen, dass seine Wagen gemäß den zum Zeitpunkt der Zulassung geltenden nationalen und internationalen Gesetzen und Vorschriften technisch zugelassen[*] sind und während ihrer Einsatzzeit technisch zugelassen bleiben.
 
-7.2 Der Halter hat dafür zu sorgen, dass seine Wagen entsprechend den geltenden Gesetzen, Vorschriften und verbindlichen Normen instand gehalten werden. Er hat insbesondere eine zertifizierte für die Instandhaltung zuständige Stelle (ECM) zu bestimmen und sicherzustellen, dass die ECM alle ihr obliegenden Aufgaben erledigt.
+7.2 Der Halter hat dafür zu sorgen, dass seine Wagen entsprechend den geltenden Gesetzen, Vorschriften und verbindlichen Normen instand gehalten werden. Er hat insbesondere eine zertifizierte für die Instandhaltung zuständige Stelle (ECM) zu bestimmen und sicherzustellen, dass diese die Instandhaltungsvorschriften des AVV, insbesondere Anlage 10, in ihr Instandhaltungssystem integriert.
 
-Der Halter stellt den verwendenden EVU auf Verlangen unverzüglich verlässliche Informationen über Instandhaltung (einschließlich Instandhaltungsunterlagen und Instandhaltungsnachweis) und Betriebsbeschränkungen zur Verfügung, die für den sicheren Betrieb notwendig und ausreichend sind.
+7.3 Für die Zwecke dieses Vertrages und gegenüber den übrigen Vertragsparteien wird der Halter als für die Instandhaltung seine Wagen angesehen und hat deren Verantwortlichkeiten, auch wenn er eine von ihm rechtlich getrennte ECM bestimmt hat. Die ECM sind nicht Parteien dieses Vertrags.
 
-Für die Zwecke dieses Vertrages und gegenüber den übrigen Vertragsparteien wird der Halter als die ECM für seine Wagen angesehen und hat deren Verantwortlichkeiten.
+7.4 Der Halter muss den Eisenbahnverkehrsunternehmen rechtzeitig die für den sicheren Eisenbahnbetrieb nötigen Informationen seiner Wagen in elektronischer Form bereitstellen. Die Bereitstellung der technischen Wagendaten und ggf. zusätzlicher Daten ist in der Anlage 16 geregelt.
 
-7.3 Der Halter gestattet den EVU, alle erforderlichen Kontrollen, insbesondere die in Anlage 9 vorgesehenen, an seinen Wagen vorzunehmen.
+Der Halter stellt den verwendenden EVU auf Verlangen unverzüglich verlässliche Informationen über Instandhaltung (einschließlich Instandhaltungsunterlagen und Instandhaltungsnachweis) und Betriebsbeschränkungen zur Verfügung, die für den sicheren Betrieb notwendig und ausreichend sind und ggf. weitere Informationen, die für den sicheren Betrieb notwendig und ausreichend sind oder zur Aufklärung von Ereignissen beitragen.
 
-7.4 Der Halter muss den Eisenbahnverkehrsunternehmen rechtzeitig die für den sicheren Eisenbahnbetrieb nötigen Informationen seiner Wagen in elektronischer Form bereitstellen. Die Bereitstellung dieser Informationen und ggf. zusätzlicher Daten ist in der Anlage 16 geregelt.
+7.5 Im Namen seiner ECM ermächtigt der Halter das EVU - auf der Grundlage des für die ECM geltenden öffentlichen Rechts, das die Untervergabe von Instandhaltungsfunktionen regelt - für die Instandsetzung gemäß den Vorgaben von Anlage 10 zu sorgen. Die Verantwortung der ECM für das Ergebnis der untervergebenen Instandhaltungsfunktionen und für die Leistungsüberwachung bleibt davon unberührt.
+
+7.6 Der Halter gestattet den EVU, alle erforderlichen Kontrollen, an seinen Wagen vorzunehmen sowie erforderliche betriebliche Abhilfemaßnahmen gemäß Anlage 9 durchzuführen.
 
 ### Artikel 8: Wagenanschriften. Identifizierung der Wagen
 
@@ -92,7 +94,7 @@ Unbeschadet der geltenden Vorschriften tragen die Wagen folgende Anschriften:
 
 ---
 
-## KAPITEL III: PFLICHTEN UND RECHTE DES EVU
+## KAPITEL III: RECHTE UND PFLICHTEN DES EVU
 
 ### Artikel 10: Übernahme der Wagen
 
@@ -112,7 +114,9 @@ Seine eigenen Wagen darf ein EVU nicht zurückweisen, wenn diese leer und lauff�
 
 ### Artikel 12: Behandlung der Wagen
 
-Jedes EVU hat die Wagen sorgfältig und pfleglich zu behandeln und die vorgeschriebenen Kontrollen gemäß Anlage 9 vorzunehmen. Es hat insbesondere sicherheitsrelevante Kontrollen in demselben Umfang an allen Wagen, unabhängig von deren Halter, durchzuführen. Die Kosten dieser üblichen Kontrollen werden dem Halter nicht gesondert in Rechnung gestellt.
+12.1 Jedes EVU hat die Wagen sorgfältig und pfleglich zu behandeln und die gesetzlich vorgeschriebenen Kontrollen durchzuführen. Festgestellte Schäden sind gemäß Anlage 9 zu behandeln. Es hat insbesondere sicherheitsrelevante Kontrollen in demselben Umfang an allen Wagen, unabhängig von deren Halter, durchzuführen. Die Kosten dieser üblichen Kontrollen werden dem Halter nicht gesondert in Rechnung gestellt.
+
+12.2 Jedes EVU stellt sicher, dass die in diesem Vertrag festgelegten Verfahren und Vorschriften zur Wiederherstellung der Lauffähigkeit[*] in sein Sicherheitsmanagementsystem integriert sind.
 
 ### Artikel 13: Beförderungsfrist der Wagen und Haftung
 
@@ -150,7 +154,7 @@ Die Behandlungsmodalitäten dieser Dokumente in Papierform oder in elektronische
 
 ### Artikel 15: Informationen an den Halter
 
-Die verwendenden EVU übermitteln dem Halter rechtzeitig die Informationen zum Betrieb seiner Wagen, gemäß den geltenden nationalen und internationalen Gesetzen und Vorschriften.
+Die verwendenden EVU übermitteln dem Halter rechtzeitig die Informationen zum Betrieb seiner Wagen, über die Kommunikationsplattform (GCU-Broker[*]) gemäß den geltenden nationalen und internationalen Gesetzen und Vorschriften. Einzelheiten sind in den Anlagen 4 (Schadensprotokoll) und 15 (Laufleistungsmeldung) geregelt.
 
 ### Artikel 16: Übergabe eines Wagens an Dritte
 
@@ -187,33 +191,42 @@ In diesem Falle gilt das EVU, das den Wagen übernommen hat, für diesen Lauf un
 
 ### Artikel 19: Behandlung der Schäden
 
-19.1 Das EVU sorgt für die Herstellung der Lauffähigkeit des Wagens nach den Bestimmungen der Anlage 10. Wenn die Kosten den Betrag von 850 EUR übersteigen, ist vorher, außer bei Bremssohlenwechsel oder bei Anwendung von Anlage 13 durch das EVU, die Zustimmung des Halters einzuholen. Äußert sich der Halter nicht innerhalb von 2 Werktagen (ausgenommen Samstage), wird die Reparatur durchgeführt.
+19.1 Das verwendende EVU, das den Schaden feststellt und den Wagen aussetzt, sorgt für die Wiederherstellung der Lauffähigkeit des Wagens nach den Vorgaben der Anlagen 9 und 10 und gibt den Wagen wieder für den Betrieb frei. Bei Anwendung der Anlage 10 erfolgt die Instandsetzung auf Grundlage der Ermächtigung durch die ECM (Artikel 7.5).
 
-19.2 Wenn die Reparaturkosten die nach Anlage 5 berechnete Entschädigung überschreiten, gilt der Wagen als wirtschaftlich nicht reparabel.
+19.2 Wenn die Kosten den Betrag von 850 EUR übersteigen, ist vorher, außer bei Bremssohlenwechsel oder bei Anwendung von Anlage 13 durch das EVU, die Zustimmung des Halters einzuholen. Äußert sich der Halter nicht innerhalb von 2 Werktagen (ausgenommen Samstage), wird die Reparatur durchgeführt. Lehnt der Halter den Kostenvoranschlag für die Reparatur ab, sorgt er selbst für die Schadensbeseitigung.
 
-19.3 Wenn die Schäden die Lauffähigkeit des Wagens nicht beeinträchtigen, aber seine Verwendung erschweren, kann das EVU Arbeiten zur Wiederherstellung der Verwendungsfähigkeit bis zu einem Höchstbetrag von 850 EUR ohne Zustimmung des Halters ausführen. Das EVU kann durch Vereinbarung mit dem Halter ermächtigt werden, zusätzliche Arbeiten auszuführen.
+19.3 Wenn die Schäden die Lauffähigkeit des Wagens nicht beeinträchtigen, aber seine Verwendung erschweren, kann das EVU Arbeiten zur Wiederherstellung der Verwendungsfähigkeit bis zu einem Höchstbetrag von 850 EUR ohne Zustimmung des Halters nach den Vorgaben der Anlage 10 ausführen. Das EVU kann durch eine separate Vereinbarung mit dem Halter ermächtigt werden, zusätzliche Arbeiten auszuführen.
 
-19.4 Das EVU, welches die Instandsetzung gemäß Anlage 10 veranlasst hat, prüft anhand der Rückmeldung der Werkstatt, ob und inwieweit die beauftragten Arbeiten durchgeführt worden sind.
+19.4 Wenn die Reparaturkosten den nach Anlage 5 berechneten Restwert überschreiten, gilt der Wagen als wirtschaftlich nicht reparabel.
 
-Sollten sich nach der Instandsetzung Nutzungseinschränkungen (z.B. Lauffähigkeit, Betriebstauglichkeit) ergeben, so sind diese vom EVU zu dokumentieren.
+19.5 In den Fällen, in denen das EVU-Abhilfemaßnahmen in Anwendung der Bestimmungen der Anlage 9 selbst ausführt, muss es dies mit qualifiziertem Personal und der gebotenen Sorgfalt tun. Qualifiziertes Personal (Betriebspersonal) im Sinne der vorstehenden Bestimmung ist Personal, das über die im Sicherheitsmanagementsystem des EVU hinterlegten Befähigungen und Befugnisse verfügt, um die Abhilfemaßnahmen ausführen zu können.
 
-Nach Beendigung der Instandsetzungsarbeiten und sofern der Halter keine besonderen Anweisungen erteilt hat, sendet das EVU den Wagen an seinen ursprünglich vorgesehenen Bestimmungsbahnhof.
+Instandsetzungsarbeiten in Anwendung der Bestimmungen der Anlage 10 dürfen nur durch zugelassene Werkstätten ausgeführt werden.
 
-19.5 In den Fällen, in denen das EVU Maßnahmen in Anwendung der Bestimmungen der Anlage 9 selbst ausführt, muss es dies mit qualifiziertem Personal und der gebotenen Sorgfalt tun. Qualifiziertes Personal (Betriebspersonal) im Sinne der vorstehenden Bestimmung ist Personal, das über die im Sicherheitsmanagementsystem des EVU hinterlegten Befähigungen und Befugnisse verfügt, um die Abhilfemaßnahmen ausführen zu können.
+Diese zugelassenen Werkstätten:
 
-Die Instandsetzungsarbeiten in Anwendung der Bestimmungen der Anlage 10 dürfen nur durch zugelassene Werkstätten ausgeführt werden.
+- a) verfügen über eine gültige ECM-Zertifizierung für Instandhaltungsfunktionen gemäß ECM-Verordnung/gemäß geltendem öffentlichen Recht, die mindestens die Instandhaltungserbringungsfunktion beinhaltet, und
+- b) sind in der Datenbank der Europäischen Eisenbahnagentur für Interoperabilität und Sicherheit (ERADIS) verzeichnet und
+- c) sind in den Bestimmungen des AVVs Anlagen 7, 9 und 10 unterwiesen und unterweisen ihre Mitarbeiter regelmäßig über die Änderungen im AVV.
 
-Zugelassene Werkstätten sind Werkstätten, die
+19.6 Das EVU, das die Instandsetzung gemäß Anlage 10 veranlasst hat, stellt sicher, dass ihm die Werkstatt nach Abschluss der Arbeiten die Betriebsfreigabe[*], unter Verwendung der Codes gemäß Anlage 10, Anhang 6, bescheinigt.
 
-- a) über eine gültige Instandhaltungsstellen-Bescheinigung verfügen, die mindestens die Instandhaltungserbringungsfunktion beinhaltet, und
-- b) in der Datenbank für Interoperabilität und Sicherheit der Europäischen Agentur für Eisenbahnen (ERADIS) verzeichnet sind und
-- c) in den Bestimmungen des AVVs Anlagen 7, 9, 10 und 13 unterwiesen sind und ihre Mitarbeiter regelmäßig über die Änderungen im AVV unterweisen.
+Eine Kopie der Betriebsfreigabe[*] und etwaige zusätzliche Informationen sind dem Halter unverzüglich entweder vom EVU oder von der Werkstatt zuzusenden, sofern dies im Vertragsverhältnis zwischen EVU und Werkstatt vorgesehen ist.
 
-Das EVU oder sein Erfüllungsgehilfe muss den Halter über die ausgeführten Arbeiten, unter Verwendung der Codierung laut Anlage 10, Anhang 6, unterrichten.
+19.7 Trifft einer der folgenden Fälle zu, gilt der Wagen als außer Betrieb genommen und eine Mitteilung über die Wiederinbetriebnahme durch den Halter ist erforderlich:
 
-19.6 Das Ersatzeilmanagement ist in Anlage 7 geregelt.
+- das EVU hat einen Wagen gemäß Anlage 9, Code 2.2.5, Kategorie C, ausgesetzt,
+- das EVU hat einen Wagen gemäß Anlage 9, Code 2.2.5, Kategorie A ausgesetzt und die Werkstatt wendet Anlage 10, Modul M00.001 an, um zusätzliche Instandhaltungs-anweisungen vom Halter anzufordern,
+- das EVU beantragt die Lieferung von Ersatzteilen per Muster HR (Anlage 7 AVV),
+- die Werkstatt gibt in ihrer Betriebsfreigabe andere Beschränkungen für die Verwendung als die nach Anlage 9 zu treffenden Maßnahmen an.
 
-19.7 Die Kostentragung richtet sich nach Kapitel V.
+Der Halter übermittelt dem EVU eine Wiederinbetriebnahmebescheinigung auf Grundlage der Betriebsfreigabe[*].
+
+19.8 Nach Beendigung der Instandsetzungsarbeiten und sofern der Halter keine besonderen Anweisungen erteilt hat, sendet das EVU den Wagen an seinen ursprünglich vorgesehenen Bestimmungsbahnhof.
+
+19.9 Das Ersatzeilmanagement ist in Anlage 7 geregelt.
+
+19.10 Die Kostentragung richtet sich nach Kapitel V.
 
 ### Artikel 20: Behandlung verlorener Wagen und verlorener loser Bestandteile
 
