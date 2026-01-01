@@ -1,6 +1,6 @@
 # GENERAL CONTRACT OF USE FOR WAGONS
 
-Edition dated 1 January 2025
+Edition dated 1 January 2026
 
 ---
 
@@ -56,21 +56,23 @@ If due amounts of more than 100 EUR owed by a signatory according to section I p
 
 ---
 
-## CHAPTER II: OBLIGATIONS AND RIGHTS OF THE WAGON KEEPER
+## CHAPTER II: RIGHTS AND OBLIGATIONS OF THE WAGON KEEPER
 
 ### Article 7: Technical admission and maintenance of wagons
 
 7.1 The keeper shall ensure that his wagons are technically admitted[*] in accordance with the national and international laws and regulations in force at the time of admission and that they remain technically admitted throughout the period of their use.
 
-7.2 The keeper shall ensure that his wagons are maintained in accordance with the laws, regulations and mandatory standards in force. In particular, he shall appoint a certified Entity in Charge of Maintenance (ECM) and ensure that the latter performs all of its assigned tasks.
+7.2 The keeper shall ensure that his wagons are maintained in accordance with the laws, regulations and mandatory standards in force. In particular, he shall appoint a certified Entity in Charge of Maintenance (ECM) and ensure that the latter integrates the maintenance provisions of the GCU, in particular of Appendix 10, into its maintenance system.
 
-Upon request, the keeper shall make available to any user RU without delay reliable information about maintenance (including Maintenance File and Maintenance Record File) and restrictions affecting operations, necessary and sufficient to support safe operations.
+7.3 For the purposes of this contract and vis-à-vis the other signatories, the keeper is considered to be, and have the responsibilities of, the entity in charge of maintenance for his wagons, even if he has designated a legally separate ECM. ECMs are not parties to this agreement.
 
-For the purposes of this contract and vis-à-vis the other signatories, the keeper is considered to be, and have the responsibilities of, the ECM for his wagons.
+7.4 The keeper must provide the impacted user railway undertakings with the information on its wagons required for safe railway operations in electronic format as soon as possible. The provision of technical wagon data and additional data - where relevant - is provided for in Appendix 16.
 
-7.3 The keeper must allow the RUs to conduct any inspections on wagons that may be necessary, in particular those referred to in Appendix 9.
+Upon request, the keeper shall without delay make available to any user RU reliable maintenance information as well as restrictions affecting operations (including the Maintenance File and Maintenance Record File) and, if required, further information, which may be necessary and sufficient to support safe operations or clarify incidents.
 
-7.4 The keeper must provide the impacted user railway undertakings with the information on its wagons required for safe railway operations in electronic format as soon as possible. The provision of this information and additional data - where relevant - is provided for in Appendix 16.
+7.5 On behalf of their ECM, the keeper authorises the RU - on the basis of the public law applicable to the ECM that governs the subcontracting of maintenance functions - to carry out repairs in accordance with the requirements of Appendix 10. The ECM's responsibility for the outcome of the subcontracted maintenance functions and for performance monitoring remains unaffected.
+
+7.6 The keeper allows the RUs to conduct all necessary inspections on wagons as well as any required corrective actions in accordance with Appendix 9.
 
 ### Article 8: Inscriptions and signs on the wagon. Identification of the wagon
 
@@ -92,11 +94,11 @@ Without prejudice to the regulations in force, wagons shall carry the following 
 
 ---
 
-## CHAPTER III: OBLIGATIONS AND RIGHTS OF RUS
+## CHAPTER III: RIGHT AND OBLIGATIONS OF RUS
 
 ### Article 10: Acceptance of wagons
 
-Subject to compliance by the keeper with the obligations incumbent on him under the provisions of Chapter II, RUs shall accept wagons within the scope of their commercial services[*] offered.
+Subject to compliance by the keeper with the obligation’s incumbent on him under the provisions of Chapter II, RUs shall accept wagons within the scope of their commercial services[*] offered.
 
 ### Article 11: Refusal of wagons
 
@@ -112,7 +114,9 @@ An RU may not refuse its own wagons when they are empty and in running order.
 
 ### Article 12: Handling of wagons
 
-Each RU shall handle wagons with care and due diligence and shall carry out the inspections laid down in Appendix 9. Similarly, it shall carry out in particular all the safety-related inspections needed on wagons, irrespective of their keeper. The costs relating to these routine inspections shall not be separately invoiced to the keeper.
+12.1 Each RU shall handle wagons with care and due diligence and shall carry out the legally required inspections. Detected damages shall be handled in accordance with appendix 9. Similarly, it shall carry out in particular all the safety-related inspections needed on wagons, irrespective of their keeper. The costs relating to these routine inspections shall not be separately invoiced to the keeper.
+
+12.2 Each RU shall ensure that the procedures and regulations set out in this contract for restoring fitness to run[*] are integrated into its safety management system.
 
 ### Article 13: Wagon periods for carriage and liability
 
@@ -150,7 +154,7 @@ The arrangements for handling these documents in paper or electronic format are 
 
 ### Article 15: Information to be supplied to the keeper
 
-User RUs shall supply the keeper with information on the use of his wagons in a timely manner, in accordance with the national and international laws and regulations in force.
+User RUs shall supply the keeper with information on the use of his wagons in a timely manner, via the communication platform (GCU Broker[*]), in accordance with the national and international laws and regulations in force. Details are set out in Appendices 4 (Wagon damage report) and 15 (Wagon Performance Message (WPM)).
 
 ### Article 16: Handover of a wagon to third parties
 
@@ -187,33 +191,42 @@ In such cases, the RU which accepts the wagon is considered as its keeper vis-à
 
 ### Article 19: Handling of damage
 
-19.1 The RU shall arrange for the wagon to be put back to running order in accordance with the provisions of Appendix 10. If the cost of repairs is more than 850 EUR, the agreement of the keeper must first be sought, except in the case of brake block replacements or if Appendix 13 is applied by the RU. If the keeper does not respond after 2 working days (not including Saturdays) the repair work shall go ahead.
+19.1 The user RU, which detects the damage and detaches the wagon, shall arrange for the wagon to have its fitness to run restored in accordance with specifications of Appendices 9 and 10 and put the wagon back into service. When Appendix 10 is used, the repair is carried out based on an authorisation by the ECM (Article 7.5).
 
 19.2 If the cost of repairing the damaged wagon is greater than the compensation calculated according to Appendix 5, the wagon shall be considered beyond repair from an economic point of view.
 
-19.3 When the damage does not affect the wagon's suitability to run, but makes its use difficult, the RU may carry out work to make the wagon fit for use again without the keeper's agreement, up to an amount of 850 EUR. By agreement with the keeper, the RU may be authorised to carry out additional work.
+19.3 When the damage does not affect the wagon's fitness to run, but makes its use difficult, the RU may carry out work to restore the fitness for use[*] of the wagon again without the keeper's agreement, up to an amount of 850 EUR in accordance with the specifications of Appendix 10. By separate agreement with the keeper, the RU may be authorised to carry out additional work.
 
-19.4 The RU that initiated the maintenance in accordance with Appendix 10 shall check whether and to what extent the work requested has been completed on the basis of information received from the workshop.
+19.4 If the cost of repairing the wagon is exceeding the residual value calculated according to Appendix 5, the wagon shall be considered beyond repair from an economic point of view.
 
-Any restrictions on use (e.g. fitness to run, fitness for service) that become apparent after the repairs must be documented by the RU.
-
-On completion of the repairs and failing any specific instructions from the keeper, the RU shall forward the wagon to the destination station for which it was initially bound.
-
-19.5 In cases where the RU carries out measures in application of the provisions of Appendix 9, it shall do so with qualified staff and all due care. In the context of the preceding provision, “qualified staff” (operations staff) means staff possessing the competences and authorisations to take corrective measures, described in the RU’s safety management system (SMS).
+19.5 In cases where the RU carries out corrective measures in application of the provisions of Appendix 9, it shall do so with qualified staff and all due care. In the context of the preceding provision, “qualified staff” (operations staff) means staff possessing the competences and authorisations to take corrective measures, described in the RU’s safety management system (SMS).
 
 Repair work in application of the provisions of Appendix 10 may only be performed by approved workshops.
 
-Approved workshops are:
+These approved workshops:
 
-- a) Workshops which have a valid certificate for an entity in charge of maintenance (ECM certificate) containing the maintenance delivery function as a minimum, and
-- b) are listed in the European Railway Agency Database of Interoperability and Safety (ERADIS) and
-- c) which are conversant with Appendices 7, 9, 10 and 13 to the GCU and instruct their employees on changes to the GCU on a regular basis.
+- a) hold a valid ECM certification for maintenance functions in accordance with the ECM Regulation/in accordance with applicable public law, which includes at least the maintenance delivery function, and
+- b) are listed in the European Agency Database of Interoperability and Safety (ERADIS) and
+- c) are conversant with Appendices 7, 9 and 10 to the GCU and instruct their employees on changes to the GCU on a regular basis.
 
-The RU or his auxiliary must inform the keeper of the work performed, using the codes provided in Appendix 10, Annex 6.
+19.6 The RU that has arranged the repair in accordance with Appendix 10 shall ensure that the workshop provides the notice of release to service[*] to the RU after completion of the work to put the wagon back into service, using the codes according to Appendix 10, Annex 6.
 
-19.6 Management of spare parts is covered in Appendix 7.
+A copy of the notice of release to service and any additional information shall be sent to the keeper without delay either by the RU or by the workshop if so provided in the contractual relationship between the RU and the workshop.
 
-19.7 Coverage of the cost of repair work is dealt with in Chapter V.
+19.7 If one of the following cases applies, the wagon is considered out of operation and a notice of return to operation provided by the keeper is necessary:
+
+- the RU has detached a wagon in accordance with Appendix 9, no. 2.2.5, Variation C
+- the RU has detached a wagon in accordance with Appendix 9, no. 2.2.5, Variation A and the workshop applies Appendix 10, module M00.001 to request additional maintenance instructions from the keeper
+- the RU requests the delivery of parts using the model HR (App. 7 GCU)
+- the workshop in its notice of release to service indicates restrictions for use different from the actions to be taken according to Appendix 9
+
+The keeper shall provide to the RU a notice of return to operation on the basis of the notice of release to service.
+
+19.8 On completion of the repairs and failing any specific instructions from the keeper, the RU shall forward the wagon to the destination station for which it was initially bound.
+
+19.9 Management of spare parts is covered in Appendix 7.
+
+19.10 Coverage of the cost of repair work is dealt with in Chapter V.
 
 ### Article 20: Handling of lost wagons and removable accessories
 
